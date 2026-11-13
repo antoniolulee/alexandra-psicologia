@@ -265,6 +265,11 @@ blog:
       pilar_label: "Ver Apoyo en Infertilidad y FIV"
       heading: "¿Vives un proceso de reproducción asistida?"
       copy: "No tienes que cargar sola con la incertidumbre de cada ciclo. Solicita una primera llamada gratuita para explorar cómo acompañarte."
+    parto_emdr:
+      pilar_url: "/terapia-emdr/"
+      pilar_label: "Ver Terapia EMDR Online"
+      heading: "¿Tu parto dejó una huella traumática?"
+      copy: "No tienes que revivir el malestar en soledad. Con terapia EMDR online y enfoque clínico perinatal podemos reprocesar lo vivido a tu ritmo desde casa."
     perinatal:
       pilar_url: "/psicologia-perinatal/"
       pilar_label: "Ver Psicología Perinatal Online"

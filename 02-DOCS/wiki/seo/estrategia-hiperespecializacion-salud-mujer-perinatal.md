@@ -55,9 +55,9 @@ El mercado de la **psicología perinatal y reproductiva online en España** pres
 Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articulos-salud-perinatal.md` manteniendo estricto cumplimiento del enlazado en silo (`02-DOCS/wiki/seo/arquitectura-enlaces-topic-clusters.md`).
 
 ### Sub-Vertical 1: Infertilidad, Reproducción Asistida y Duelo Genético (`/infertilidad/`)
-1. Desgaste emocional y psicológico en tratamientos de FIV e Inseminación Artificial.
-2. Ansiedad en la betaespera: estrategias clínicas para gestionar los 12 días de espera.
-3. El duelo genético en ovodonación y donación de embriones: dudas sobre el vínculo.
+1. **Desgaste emocional y psicológico en tratamientos de FIV e Inseminación Artificial** *(Publicado: `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*.
+2. **Ansiedad en la betaespera: estrategias clínicas para gestionar los 12 días de espera** *(Publicado en `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*.
+3. **El duelo genético en ovodonación y donación de embriones: dudas sobre el vínculo** *(Publicado en `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*.
 4. Infertilidad secundaria: el dolor incomprendido cuando no llega el segundo hijo.
 5. Fallos de implantación de repetición y embarazos bioquímicos: trauma acumulativo.
 6. Cuándo parar los tratamientos de fertilidad: cierre del proyecto reproductivo y pareja.
@@ -78,13 +78,13 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 17. Hiperémesis gravídica y malestar físico severo en el embarazo: impacto emocional.
 
 ### Sub-Vertical 4: Trauma Obstétrico y Terapia EMDR en la Mujer (`/terapia-emdr/` + `/psicologia-perinatal/`)
-18. Superar un parto traumático y el estrés postraumático (TEPT) posparto con terapia EMDR.
-19. Violencia obstétrica: secuelas psicológicas y reconstrucción de la seguridad corporal.
+18. **Superar un parto traumático y el estrés postraumático (TEPT) posparto con terapia EMDR** *(Publicado: `/blog/parto-traumatico-tept-posparto-terapia-emdr/`)*.
+19. **Violencia obstétrica: secuelas psicológicas y reconstrucción de la seguridad corporal** *(Abordado en `/blog/parto-traumatico-tept-posparto-terapia-emdr/`)*.
 20. Duelo por cesárea de urgencia no deseada e ingreso del recién nacido en UCIN.
 
 ### Sub-Vertical 5: Posparto, Puerperio y Salud Mental de la Mujer (`/psicologia-perinatal/` + `/trauma-apego/`)
 21. **Baby blues vs. depresión posparto: diferencias, duración y cuándo pedir ayuda** *(Publicado: `/blog/baby-blues-vs-depresion-posparto-diferencias/`)*.
-22. Pensamientos intrusivos en el posparto (TOC perinatal y fobias de impulsión): miedo a hacer daño al bebé.
+22. **Pensamientos intrusivos en el posparto (TOC perinatal y fobias de impulsión): miedo a hacer daño al bebé** *(Publicado: `/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/`)*.
 23. Matrescencia y crisis de identidad: el duelo por la mujer que eras antes de ser madre.
 24. Cuando la maternidad despierta tus heridas de infancia: apego inseguro y miedo a repetir patrones.
 25. Dificultades de vínculo, ira posparto (*Mom Rage*) y tristeza durante el destete.

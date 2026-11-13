@@ -55,7 +55,7 @@ Este documento define la estructura definitiva de **Topic Clusters (Hub & Spoke)
 | *Baby blues vs. depresión posparto: diferencias, duración y cuándo pedir ayuda* | Informacional (Sintomática) | `/psicologia-perinatal/` ("salud perinatal online") | `/terapia-emdr/` ("terapia EMDR online") |
 | *Pensamientos intrusivos en el posparto: miedo a hacer daño a tu bebé* | Psicoeducación clínica | `/psicologia-perinatal/` ("psicóloga postparto online") | `/trauma-apego/` ("regulación del sistema nervioso") |
 | *El desgaste psicológico en reproducción asistida (FIV y ovodonación)* **(Publicado: `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)** | Afrontamiento | `/infertilidad/` ("apoyo psicológico en infertilidad y reproducción asistida") | `/duelo-gestacional/` ("duelo gestacional y perinatal") |
-| *Superar un parto traumático y violencia obstétrica con EMDR* | Trauma / Solución | `/terapia-emdr/` ("especialista en trauma EMDR online") | `/psicologia-perinatal/` ("acompañamiento perinatal") |
+| *Superar un parto traumático y violencia obstétrica con EMDR* **(Publicado: `/blog/parto-traumatico-tept-posparto-terapia-emdr/`)** | Trauma / Solución | `/terapia-emdr/` ("terapia EMDR online para el trauma") | `/psicologia-perinatal/` ("acompañamiento en psicología perinatal online") |
 
 ---
 
@@ -100,6 +100,7 @@ Este documento define la estructura definitiva de **Topic Clusters (Hub & Spoke)
 
 | Post Actual | Enlaces Integrados |
 |---|---|
+| `2026-11-13-parto-traumatico-tept-posparto-terapia-emdr.md` | Artículo Trauma Obstétrico y Parto Traumático (Bloque 3): tabla comparativa (*Duelo por expectativas vs. Depresión Posparto vs. TEPT Posparto*), BLUF 45-65 palabras, 4 FAQs (`FAQPage` Schema), 6 referencias (Beck, Yildiz et al., Dekel et al., Chiorino et al., Baas et al., OMS), disclaimer sanitario y enlaces a `/terapia-emdr/`, `/psicologia-perinatal/`, `/duelo-gestacional/`, `/trauma-apego/` y artículos hermanos. |
 | `2026-11-13-impacto-psicologico-reproduccion-asistida-fiv.md` | Artículo Reproducción Asistida (Bloque 3): tabla comparativa (*Fases de la reproducción asistida y desafíos emocionales*), BLUF 45-65 palabras, 4 FAQs (`FAQPage` Schema), referencias SEF/ESHRE/PubMed/APA, disclaimer sanitario y enlaces a `/infertilidad/`, `/psicologia-perinatal/`, `/duelo-gestacional/`, `/terapia-emdr/`, `/trauma-apego/` y `/blog/duelo-perinatal-gestacional-fases-apoyo/`. |
 | `2026-11-13-pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe.md` | Artículo 3 Perinatal: tabla comparativa (*TOC Posparto (egodistónico) vs. Psicosis Posparto (egosintónico)*), BLUF 45-65 palabras, 4 FAQs (`FAQPage` Schema), disclaimer sanitario y enlaces a `/psicologia-perinatal/`, `/trauma-apego/`, `/terapia-emdr/` y `/blog/baby-blues-vs-depresion-posparto-diferencias/`. |
 | `2026-11-13-baby-blues-vs-depresion-posparto-diferencias.md` | Artículo 2 Perinatal: tabla comparativa (*Baby Blues vs. Depresión Posparto vs. Psicosis Puerperal*), BLUF 45-65 palabras, 4 FAQs (`FAQPage` Schema), disclaimer sanitario y enlaces a `/psicologia-perinatal/`, `/trauma-apego/`, `/terapia-emdr/` y `/blog/duelo-perinatal-gestacional-fases-apoyo/`. |
