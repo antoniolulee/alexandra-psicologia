@@ -24,32 +24,53 @@ contact:
 # NAVEGACIÓN
 # ============================================
 nav:
-  - text: "Inicio"
-    url: "/"
   - text: "Sobre Mí"
     url: "/#sobre-mi"
   - text: "Especialidades"
     url: "/#especialidades"
+  - text: "Cómo funciona"
+    url: "/#como-funciona"
   - text: "Blog"
     url: "/blog/"
-  - text: "Testimonios"
-    url: "/#testimonios"
   - text: "FAQ"
     url: "/#faq"
-cta_text: "Solicita Valoración"
+# Texto único de CTA a WhatsApp en todo el sitio (coherencia de conversión)
+cta_text: "Pedir valoración gratuita"
 
 # ============================================
 # HERO
 # ============================================
 hero:
-  title_emotional: "Recupera tu bienestar emocional"
-  title_professional: "Psicóloga Clínica especialista Online"
-  subtitle: "Entiendo tu sufrimiento. Juntos, lo transformamos."
+  title_emotional: "Acompañamiento psicológico en maternidad, fertilidad y trauma"
+  title_professional: "Psicóloga Clínica especialista · 100% online"
+  subtitle: "Entiendo tu sufrimiento. Juntas, lo transformamos."
   credentials: "Especialista en Psicología Clínica vía PIR (Colegiada CV-13539)"
-  cta_primary: "Agenda tu primera sesión"
-  cta_secondary: "Conoce mi metodología"
+  cta_primary: "Pedir valoración gratuita"
+  cta_secondary: "¿Cómo funciona?"
+  microcopy: "Respuesta personal en menos de 24h · Llamada de valoración de 15 min sin coste · 100% confidencial"
   image: "/assets/images/alexandra-hero.webp"
   frame_style: "rotate"  # Options: rotate, rotate-alt, simple, none
+
+# ============================================
+# CÓMO FUNCIONA (HOME)
+# ============================================
+como_funciona:
+  title: "¿Cómo damos el primer paso?"
+  subtitle: "Sin formularios ni compromisos previos. Así es tu primera toma de contacto."
+  steps:
+    - title: "Me escribes por WhatsApp"
+      description: "Un mensaje breve basta. No necesitas tenerlo todo claro ni explicarlo en detalle."
+    - title: "Valoración telefónica gratuita (15 min)"
+      description: "Te respondo personalmente para agendar una llamada sin coste, escucharte y resolver tus dudas."
+    - title: "Tu primera sesión online a tu ritmo"
+      description: "Sesiones de 50 min por videollamada cifrada desde la comodidad y privacidad de tu casa."
+
+# ============================================
+# CTA FINAL (HOME)
+# ============================================
+cta_final:
+  title: "No tienes que atravesarlo sola"
+  subtitle: "Escríbeme un mensaje breve y valoramos juntas, sin compromiso, cómo puedo acompañarte."
 
 # ============================================
 # TRUST BAR (MEDIOS)

@@ -3,7 +3,7 @@
   <div class="max-w-7xl mx-auto px-6">
     <div class="text-center mb-16">
       <span
-        class="inline-block text-accent dark:text-dark-accent font-heading text-sm tracking-widest uppercase mb-4">{{
+        class="inline-block text-accent-strong dark:text-dark-accent font-heading text-sm tracking-widest uppercase mb-4">{{
         site.data.sobre_mi.experiencia.badge }}</span>
       <h2 class="font-heading text-3xl md:text-4xl text-text dark:text-dark-text mb-4">
         {{ site.data.sobre_mi.experiencia.title }}
@@ -18,7 +18,7 @@
       <div class="p-8 bg-surface dark:bg-dark-surface rounded-lg border border-border dark:border-dark-border">
         <div class="flex items-start gap-6 mb-6">
           <div
-            class="w-14 h-14 flex-shrink-0 flex items-center justify-center rounded-full {% if column.color == 'primary' %}bg-primary/10 dark:bg-dark-primary/10 text-primary dark:text-dark-primary{% else %}bg-accent/10 dark:bg-dark-accent/10 text-accent dark:text-dark-accent{% endif %}">
+            class="w-14 h-14 flex-shrink-0 flex items-center justify-center rounded-full {% if column.color == 'primary' %}bg-primary/10 dark:bg-dark-primary/10 text-primary dark:text-dark-primary{% else %}bg-accent/10 dark:bg-dark-accent/10 text-accent-strong dark:text-dark-accent{% endif %}">
             {% include icon.html name=column.icon class="w-6 h-6" stroke_width="1.5" %}
           </div>
           <div>

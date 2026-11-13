@@ -10,7 +10,7 @@
     <!-- Cabecera Editorial de Sección -->
     <div class="text-center mb-12">
       <span
-        class="inline-block px-4 py-1.5 bg-accent/10 dark:bg-dark-accent/10 text-accent dark:text-dark-accent text-xs sm:text-sm font-medium tracking-wide uppercase rounded-full mb-4">
+        class="inline-block px-4 py-1.5 bg-accent/10 dark:bg-dark-accent/10 text-accent-strong dark:text-dark-accent text-xs sm:text-sm font-medium tracking-wide uppercase rounded-full mb-4">
         {{ eval_data.badge }}
       </span>
       <h2 id="autoevaluacion-heading"
@@ -130,7 +130,7 @@
           <!-- Aviso de validación accesible -->
           <div role="status" aria-live="polite" class="mt-5">
             <p x-show="validationError" x-cloak
-              class="flex items-center gap-2 text-sm font-medium text-accent dark:text-dark-accent bg-accent/10 dark:bg-dark-accent/15 px-4 py-3 rounded-lg border border-accent/30 dark:border-dark-accent/30">
+              class="flex items-center gap-2 text-sm font-medium text-accent-strong dark:text-dark-accent bg-accent/10 dark:bg-dark-accent/15 px-4 py-3 rounded-lg border border-accent/30 dark:border-dark-accent/30">
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
@@ -183,7 +183,7 @@
           <!-- Aviso prioritario de crisis si seleccionó alerta aguda -->
           <div x-show="answers.interferencia === 'alerta_aguda'" x-cloak role="alert"
             class="p-5 rounded-lg border border-accent dark:border-dark-accent bg-accent/10 dark:bg-dark-accent/15 text-text dark:text-dark-text">
-            <p class="font-bold text-sm sm:text-base text-accent dark:text-dark-accent mb-1">
+            <p class="font-bold text-sm sm:text-base text-accent-strong dark:text-dark-accent mb-1">
               {{ eval_data.crisis_title }}
             </p>
             <p class="text-sm leading-relaxed mb-3">
@@ -228,7 +228,7 @@
             </div>
 
             <div>
-              <p class="text-xs font-bold uppercase tracking-wider text-accent dark:text-dark-accent mb-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-accent-strong dark:text-dark-accent mb-3">
                 Lecturas psicoeducativas relacionadas
               </p>
               <div class="space-y-3">
@@ -255,10 +255,10 @@
               <span>← Volver a empezar</span>
             </button>
 
-            <a :href="whatsappUrl()" target="_blank" rel="noopener noreferrer"
+            <a :href="whatsappUrl()" target="_blank" rel="noopener noreferrer" data-cta="autoevaluacion"
               class="min-h-[48px] inline-flex items-center justify-center gap-3 px-7 py-3.5 bg-primary dark:bg-dark-primary text-white dark:text-dark-secondary text-sm font-bold tracking-wide uppercase rounded-md hover:bg-primary-hover dark:hover:bg-dark-primary-hover transition-all duration-300 shadow-sm hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:focus-visible:outline-dark-primary">
               {% include icons/whatsapp.svg class="w-5 h-5 flex-shrink-0" %}
-              <span>Consultar disponibilidad por WhatsApp</span>
+              <span>{{ site.data.site.cta_text }}</span>
             </a>
           </div>
         </div>

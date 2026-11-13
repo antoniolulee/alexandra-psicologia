@@ -30,7 +30,7 @@ layout: default
       </a>
 
       <a href="https://wa.me/{{ site.data.seo.schema.telephone | remove: '+' }}?text={{ site.data.site.contact.whatsapp_msg | url_encode }}"
-        target="_blank" rel="noopener noreferrer"
+        target="_blank" rel="noopener noreferrer" data-cta="404"
         class="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-primary dark:border-dark-primary text-primary dark:text-dark-primary text-sm tracking-wide uppercase rounded-md hover:bg-primary/5 dark:hover:bg-dark-primary/10 transition-all duration-300">
         {% include icons/whatsapp.svg class="w-4 h-4" %}
         {{ datos.actions.contact.text }}
@@ -38,7 +38,7 @@ layout: default
     </div>
 
     <!-- Signature -->
-    <p class="mt-12 font-accent text-3xl text-accent dark:text-dark-accent">
+    <p class="mt-12 font-accent text-3xl text-accent-strong dark:text-dark-accent">
       {{ site.data.site.identity.name | split: " " | first }}
     </p>
 

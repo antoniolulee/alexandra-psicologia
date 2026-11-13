@@ -15,6 +15,8 @@
   {% assign default_wa_msg = site.data.site.contact.whatsapp_msg %}
   {% if page.data_key and site.data.especialidades[page.data_key].hero.whatsapp_msg %}
   {% assign default_wa_msg = site.data.especialidades[page.data_key].hero.whatsapp_msg %}
+  {% elsif page.layout == "post" %}
+  {% assign default_wa_msg = "Hola Alexandra, he leído tu artículo '" | append: page.title | append: "' y me gustaría solicitar una primera valoración online." %}
   {% endif %}
   {% include cta.html whatsapp_msg=default_wa_msg %}
   {% include cookie-consent.html %}

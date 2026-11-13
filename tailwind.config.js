@@ -20,6 +20,7 @@ module.exports = {
         'surface': '#f0efe8',
         'accent': '#b8860b',         // Dorado mate
         'accent-hover': '#9a7209',
+        'accent-strong': '#8a6508',  // Dorado para TEXTO en modo claro (≈5:1 sobre crema, WCAG AA)
         'text': '#2d2d2d',           // Texto principal
         'text-muted': '#555555',     // Texto secundario (mejor contraste WCAG AA)
         'border': '#e5e5e5',

@@ -3,7 +3,7 @@
   <div class="max-w-7xl mx-auto px-6">
     <div class="text-center mb-16">
       <span
-        class="inline-block text-accent dark:text-dark-accent font-heading text-sm tracking-widest uppercase mb-4">{{
+        class="inline-block text-accent-strong dark:text-dark-accent font-heading text-sm tracking-widest uppercase mb-4">{{
         site.data.sobre_mi.trayectoria.badge }}</span>
       <h2
         class="font-heading text-3xl md:text-4xl lg:text-5xl text-text dark:text-dark-text leading-heading tracking-heading mb-4">
@@ -26,7 +26,7 @@
           {% include icon.html name=card.icon class="w-6 h-6" stroke_width="1.5" %}
         </div>
         <h3 class="font-heading text-xl text-text dark:text-dark-text mb-2">{{ card.title }}</h3>
-        <p class="text-accent dark:text-dark-accent text-sm font-medium mb-3">{{ card.institution }}</p>
+        <p class="text-accent-strong dark:text-dark-accent text-sm font-medium mb-3">{{ card.institution }}</p>
         <p class="text-text-muted dark:text-dark-text-muted text-sm leading-relaxed">
           {{ card.description }}
         </p>
@@ -38,7 +38,7 @@
     <div class="mt-12 flex flex-wrap justify-center gap-6 text-sm text-text-muted dark:text-dark-text-muted">
       {% for credential in site.data.sobre_mi.trayectoria.credentials %}
       <div class="flex items-center gap-2">
-        <svg class="w-4 h-4 text-accent dark:text-dark-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 text-accent-strong dark:text-dark-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
         </svg>
         <span>{{ credential }}</span>

@@ -2,3 +2,16 @@
 <!-- IMPORTANT: Plugins must be loaded BEFORE Alpine core -->
 <script defer src="/assets/js/alpine-collapse.min.js"></script>
 <script defer src="/assets/js/alpine.min.js"></script>
+
+<!-- Medición de conversiones WhatsApp (solo envía si GA4 está cargado tras consentimiento) -->
+<script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href*="wa.me/"]');
+    if (!link || typeof window.gtag !== 'function') return;
+    window.gtag('event', 'generate_lead', {
+      method: 'whatsapp',
+      cta_location: link.getAttribute('data-cta') || 'sin-etiqueta',
+      page_path: window.location.pathname
+    });
+  }, { capture: true });
+</script>

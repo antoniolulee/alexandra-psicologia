@@ -79,7 +79,8 @@
   page.seo_description | default: page.description | default: site.data.seo.meta.description %}
   {% assign seo_keywords = include.seo_keywords | default: page_data.seo.keywords | default: page.seo_keywords |
   default: site.data.seo.meta.keywords %}
-  {% assign og_image = include.og_image | default: page_data.hero.image | default: page.og_image | default: page.image | default:
+  {% assign og_image = include.og_image | default: page_data.hero.image | default: page.og_image | default: page.image |
+  default:
   site.data.seo.og.image %}
 
   <title>{% if seo_title %}{{ seo_title }}{% else %}{{ site.data.seo.meta.title }}{% endif %}</title>
@@ -156,7 +157,8 @@
         document.head.appendChild(script);
 
         window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        var gtag = window.gtag;
         gtag('js', new Date());
         gtag('config', '{{ site.data.seo.analytics.ga4_id }}', { cookie_expires: 63072000 });
       }
