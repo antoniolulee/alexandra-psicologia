@@ -59,7 +59,7 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 2. **Ansiedad en la betaespera: estrategias clínicas para gestionar los 12 días de espera** *(Publicado en `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*.
 3. **El duelo genético en ovodonación y donación de embriones: dudas sobre el vínculo** *(Publicado en `/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*.
 4. Infertilidad secundaria: el dolor incomprendido cuando no llega el segundo hijo.
-5. Fallos de implantación de repetición y embarazos bioquímicos: trauma acumulativo.
+5. **Fallos de implantación de repetición y embarazos bioquímicos: trauma acumulativo** *(Publicado: `/blog/fallos-implantacion-embarazos-bioquimicos-trauma/`)*.
 6. Cuándo parar los tratamientos de fertilidad: cierre del proyecto reproductivo y pareja.
 7. Maternidad en solitario por elección y Método ROPA: preparación emocional.
 
@@ -67,12 +67,12 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 8. **Duelo perinatal y gestacional: fases, validación y apoyo clínico** *(Publicado: `/blog/duelo-perinatal-gestacional-fases-apoyo/`)*.
 9. Duelo desautorizado: por qué duele tanto un aborto espontáneo en el primer trimestre.
 10. Interrupción del embarazo por motivos médicos (IVET): transitar la culpa tras un diagnóstico adverso.
-11. Embarazo arcoíris: gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida.
+11. **Embarazo arcoíris: gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida** *(Publicado: `/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/`)*.
 12. Inhibición de la lactancia y subida de leche tras una pérdida gestacional o neonatal (*Pecho lleno, brazos vacíos*).
 13. El duelo perinatal en la pareja (ritmos asincrónicos) y cómo explicarlo a los hijos mayores.
 
 ### Sub-Vertical 3: Embarazo, Salud Mental Prenatal y Parto (`/psicologia-perinatal/`)
-14. Tocofobia o pánico al parto: causas, tipos y preparación psicológica para dar a luz.
+14. **Tocofobia o pánico al parto: causas, tipos y preparación psicológica para dar a luz** *(Publicado: `/blog/tocofobia-panico-al-parto-causas-tratamiento/`)*.
 15. Depresión y ansiedad en el embarazo: cuando la gestación no se vive con ilusión.
 16. Embarazo de alto riesgo y reposo absoluto: sostener la incertidumbre desde casa.
 17. Hiperémesis gravídica y malestar físico severo en el embarazo: impacto emocional.
