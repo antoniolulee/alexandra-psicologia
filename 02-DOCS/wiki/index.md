@@ -24,6 +24,7 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | Search Console API | `02-DOCS/wiki/seo/search-console-api.md` | Guía técnica y credenciales de la API de Search Console con Service Account |
 | Benchmark SEO Salud Perinatal | `02-DOCS/wiki/seo/benchmark-articulos-salud-perinatal.md` | Análisis de competidores, matriz de keywords y plan de 10 artículos para dominar el vertical perinatal |
 | Estrategia Hiperespecialización Mujer y Perinatal | `02-DOCS/wiki/seo/estrategia-hiperespecializacion-salud-mujer-perinatal.md` | Investigación de mercado, análisis competitivo, matriz SEO de 25 temáticas y plan CRO integral |
+| Estrategia SEO Españolas en Europa (Londres/Berlín) | `02-DOCS/wiki/seo/estrategia-captacion-espanolas-europa.md` | Estrategia 100% orgánica (sin SEM), arquitectura `hreflang`/`areaServed`, 3 landings internacionales y hoja de ruta editorial expat |
 
 ## Subagentes Especializados (Antigravity & Workspace)
 | Subagente | Definición Persistente | Rol y Misión |

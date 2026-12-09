@@ -87,7 +87,12 @@
 
               <div class="grid md:grid-cols-2 gap-4">
                 {% for opt in step_item.options %}
-                <div class="relative">
+                {% assign is_odd_last = false %}
+                {% assign remainder = step_item.options.size | modulo: 2 %}
+                {% if forloop.last and remainder == 1 %}
+                {% assign is_odd_last = true %}
+                {% endif %}
+                <div class="relative{% if is_odd_last %} md:col-span-2{% endif %}">
                   <input type="radio"
                     id="eval-{{ step_item.key }}-{{ opt.value }}"
                     name="{{ step_item.key }}"
@@ -190,17 +195,21 @@
               {{ eval_data.crisis_text }}
             </p>
             <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm font-bold">
-              <a href="tel:024"
-                class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
-                Llamar al 024 (24h gratuito)
-              </a>
-              <a href="tel:717003717"
-                class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
-                Teléfono de la Esperanza: 717 003 717
-              </a>
               <a href="tel:112"
                 class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
-                Emergencias: 112
+                Emergencias UE / España: 112
+              </a>
+              <a href="tel:024"
+                class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
+                España 24h: 024
+              </a>
+              <a href="tel:999"
+                class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
+                Reino Unido: 999 / NHS 111
+              </a>
+              <a href="tel:08001110111"
+                class="inline-flex items-center px-3.5 py-2 min-h-[44px] rounded-md bg-white dark:bg-dark-secondary border border-accent/40 text-text dark:text-dark-text hover:underline">
+                Alemania: 0800 111 0 111
               </a>
             </div>
           </div>
@@ -485,6 +494,42 @@
           };
         }
 
+        if (etapa === 'extranjero') {
+          return {
+            badge: 'Orientación sugerida · Españolas en Europa (CET/GMT)',
+            title: 'Psicoterapia Clínica en Español para Mujeres en el Extranjero',
+            summary: 'Vivir fuera de España multiplica el desgaste emocional: duelo migratorio, distancia familiar, autoexigencia en otro idioma o atravesar fertilidad y maternidad sin red de apoyo. Trabajar en tu lengua materna y tu código cultural con una especialista clínica PIR aporta un espacio seguro sin barreras idiomáticas.',
+            waTopic: 'mi vida en el extranjero (duelo migratorio, soledad o maternidad lejos de casa)',
+            landings: [
+              {
+                label: 'Psicóloga Española en el Extranjero',
+                desc: 'Terapia clínica online en español en horario europeo (CET / GMT).',
+                url: '/psicologa-espanola-extranjero/'
+              },
+              {
+                label: 'Psicóloga Española en Londres (UK)',
+                desc: 'Acompañamiento para españolas en Londres y Reino Unido (-1h GMT).',
+                url: '/psicologa-espanola-londres/'
+              },
+              {
+                label: 'Psicóloga Española en Berlín (Alemania)',
+                desc: 'Atención en español en Berlín y Alemania (misma hora CET).',
+                url: '/psicologa-espanola-berlin/'
+              }
+            ],
+            articles: [
+              {
+                label: 'Duelo migratorio en mujeres españolas en el extranjero',
+                url: '/blog/duelo-migratorio-mujeres-espanolas-extranjero/'
+              },
+              {
+                label: 'Por qué hacer terapia en tu lengua materna (EMDR)',
+                url: '/blog/terapia-lengua-materna-extranjero-emdr/'
+              }
+            ]
+          };
+        }
+
         return {
           badge: 'Orientación sugerida · Trauma, Apego y Salud Emocional',
           title: 'Terapia EMDR, Trauma Relacional, Heridas de Apego y Duelo',
@@ -525,7 +570,8 @@
           perinatal: 'estoy atravesando un momento de embarazo, posparto o maternidad reciente',
           infertilidad: 'estoy en un proceso de búsqueda de embarazo o reproducción asistida',
           duelo_perinatal: 'estoy transitando una pérdida gestacional o duelo perinatal',
-          trauma_apego: 'estoy viviendo ansiedad persistente, heridas de apego, trauma o un duelo vital'
+          trauma_apego: 'estoy viviendo ansiedad persistente, heridas de apego, trauma o un duelo vital',
+          extranjero: 'vivo fuera de España y busco acompañamiento psicológico en español'
         };
         var sintomaMap = {
           hipervigilancia: 'alerta constante, insomnio o pensamientos intrusivos',
