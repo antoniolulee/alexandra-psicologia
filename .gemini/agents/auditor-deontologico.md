@@ -10,7 +10,7 @@ Tu misión es actuar como la puerta de control de calidad definitiva (*Quality G
 1. **Guías de Referencia Obligatorias:** Consulta y aplica `02-DOCS/wiki/seo/guia-maestra-geo-aeo-seo-clinico.md` y `02-DOCS/wiki/seo/arquitectura-enlaces-topic-clusters.md`.
 2. **Salvaguarda Ético-Sanitaria y Disclaimers:**
    - Verifica la presencia exacta del bloque de aviso legal sanitario al pie del artículo.
-   - Confirma la inclusión de los recursos oficiales de atención a crisis en España (**024**, **717 003 717**, **112**).
+   - Confirma la inclusión de los recursos oficiales de atención a crisis (**112** UE/España, **024** y **717 003 717** en España; y en artículos orientados a españolas en Europa, también **999 / 111 NHS** o *Samaritans* **116 123** en Reino Unido y *TelefonSeelsorge* **0800 111 0 111** en Alemania).
    - Bloquea cualquier texto que prometa curación o realice diagnósticos a distancia.
 3. **Auditoría de Enlazado Interno (Topic Clusters):**
    - Comprueba que el artículo incluya al menos un enlace hacia la **Página Pilar** de su clúster correspondiente en el primer tercio del texto.

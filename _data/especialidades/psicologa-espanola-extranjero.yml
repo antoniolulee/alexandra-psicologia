@@ -1,0 +1,144 @@
+---
+# ============================================
+# PSICÓLOGA ESPAÑOLA EN EL EXTRANJERO - Hub Europeo SEO & CRO
+# ============================================
+
+seo:
+  title: "Psicóloga Española en el Extranjero | Terapia Online Europa | Alexandra Barroso"
+  description: "Psicóloga Clínica vía PIR (CV-13539) para mujeres españolas en Europa (Londres, Berlín, UE). Terapia online en tu lengua materna: duelo migratorio, fertilidad, perinatal y EMDR."
+  breadcrumb: "Psicóloga Española en el Extranjero"
+  keywords:
+    - "psicóloga española online extranjero"
+    - "psicóloga para españoles en el extranjero"
+    - "terapia online en español europa"
+    - "duelo migratorio psicóloga online"
+    - "psicóloga clínica española europa"
+    - "maternidad en el extranjero psicóloga"
+    - "terapia EMDR en español extranjero"
+  area_served:
+    - "@type": "Place"
+      name: "Europa"
+    - "@type": "Country"
+      name: "Reino Unido"
+    - "@type": "Country"
+      name: "Alemania"
+    - "@type": "Country"
+      name: "Irlanda"
+    - "@type": "Country"
+      name: "Países Bajos"
+    - "@type": "Country"
+      name: "Suiza"
+    - "@type": "Country"
+      name: "Bélgica"
+    - "@type": "Country"
+      name: "Francia"
+
+hero:
+  badge: "Psicoterapia Clínica PIR en Español · Europa (CET / GMT)"
+  headline: "Terapia en tu lengua materna y tu código cultural, vivas donde vivas"
+  headline_seo: "Psicóloga Clínica Española Online para Mujeres en el Extranjero"
+  subtitle: "Acompañamiento especializado en duelo migratorio, ansiedad, apego, fertilidad, maternidad sin tribu y terapia EMDR en horario compatible europeo (Londres, Berlín, Dublín, Ámsterdam, Zúrich y resto de Europa)."
+  image: "/assets/images/alexandra-hero.webp"
+  cta_text: "Pedir valoración gratuita"
+  microcopy: "Horario compatible Europa (CET / GMT) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  whatsapp_msg: "Hola Alexandra, soy española viviendo en el extranjero y me gustaría solicitar una primera valoración gratuita online."
+
+que_es:
+  title: "¿Por qué hacer psicoterapia en tu lengua materna cuando vives fuera de España?"
+  bluf: "La terapia psicológica para españolas en el extranjero ofrece atención clínica en lengua materna y con el mismo código sociocultural, eliminando la distancia emocional que produce expresarse en un segundo idioma. Permite abordar con rigor PIR el duelo migratorio, la soledad, el trauma con EMDR y la fertilidad o maternidad lejos de la red familiar."
+  content: |
+    Aunque domines el inglés, el alemán o el francés en tu trabajo diario, el procesamiento emocional profundo —tu infancia, tus vínculos familiares, la culpa por estar lejos o el impacto de un embarazo o un tratamiento de fertilidad— está codificado en tu **lengua materna**. En psicoterapia, tener que traducir matices afectivos o explicar referentes culturales españoles añade una carga cognitiva que frena el trabajo clínico.
+
+    ### Comparativa de opciones terapéuticas viviendo en Europa
+
+    | Opción | Idioma y código cultural | Nivel clínico y espera | Adaptación al contexto migratorio |
+    |---|---|---|---|
+    | **Sistema público local (NHS / Krankenkasse)** | Idioma del país; protocolos breves o rígidos | Listas de espera de meses y escasa oferta en español | No contempla matices familiares ni culturales españoles |
+    | **Macro-plataformas online generalistas** | Español, pero con asignación algorítmica | Rotación frecuente y perfiles habitualmente junior | Enfoque genérico sin especialización perinatal ni EMDR |
+    | **Consulta Boutique PIR (Alexandra Barroso)** | Español nativo y contexto sociocultural compartido | **Especialista Clínica vía PIR (+15 años exp.)** sin esperas | Hiperespecialización en mujer, fertilidad, perinatal, EMDR y duelo migratorio |
+
+    ### Ciudades europeas donde más acompaño a pacientes españolas
+
+    Si resides en una de las dos capitales con mayor comunidad de pacientes en mi consulta, puedes consultar la información específica sobre husos horarios, sistemas sanitarios y contexto local:
+
+    - **[Psicóloga española online en Londres y Reino Unido](/psicologa-espanola-londres/):** Diferencia de solo `-1h` (`GMT/BST`), alternativa clínica a las listas del NHS y acompañamiento en maternidad o fertilidad desde UK.
+    - **[Psicóloga española online en Berlín y Alemania](/psicologa-espanola-berlin/):** Exactamente el mismo huso horario (`CET/CEST`), sin esperas de *Krankenkasse* y con enfoque en duelo migratorio, inviernos largos y maternidad lejos de casa.
+    - También acompaño habitualmente a mujeres españolas en **Dublín, Ámsterdam, Zúrich, Ginebra, Bruselas, París, Múnich y Luxemburgo**, manteniendo total sincronía horaria.
+
+cuando_acudir:
+  title: "¿Cuándo ayuda contar con una psicóloga española en el extranjero?"
+  subtitle: "Situaciones frecuentes en mujeres españolas que viven en Europa:"
+  cta_title: "No tienes que sostenerlo todo sola lejos de casa"
+  cta_subtitle: "Escríbeme por WhatsApp (compatible con cualquier prefijo europeo) y agendamos tu valoración gratuita de 15 minutos."
+  items:
+    - title: "Duelo migratorio y vida partida"
+      description: "Sensación de no pertenecer del todo al país donde vives ni sentirte igual cuando vuelves de visita a España."
+      icon: "globe"
+    - title: "Culpa por la distancia familiar"
+      description: "Angustia al ver envejecer a tus padres a distancia, perderte celebraciones o afrontar enfermedades familiares desde otro país."
+      icon: "cloud"
+    - title: "Maternidad y posparto sin tribu"
+      description: "Afrontar embarazo, parto o puerperio en otro sistema sanitario y sin apoyo familiar cercano."
+      icon: "baby"
+    - title: "Fertilidad y FIV entre dos países"
+      description: "Desgaste emocional en reproducción asistida en tu país de residencia o viajando a clínicas de España para cada ciclo."
+      icon: "refresh"
+    - title: "Autoexigencia y desgaste laboral"
+      description: "Síndrome de la impostora, agotamiento mental por rendir en otro idioma y presión por justificar el esfuerzo de haber emigrado."
+      icon: "briefcase"
+    - title: "Pareja intercultural y rupturas"
+      description: "Choques culturales en la pareja o vértigo ante una separación cuando tu red de apoyo en el país depende de ese vínculo."
+      icon: "link"
+    - title: "Soledad y vínculos efímeros"
+      description: "Cansancio emocional en ciudades de alta rotación expat donde cuesta construir amistades profundas y estables."
+      icon: "moon"
+    - title: "Trauma, apego y ansiedad (EMDR)"
+      description: "Heridas de infancia, bloqueos emocionales o partos traumáticos que requieren reprocesamiento clínico seguro en tu idioma."
+      icon: "heart"
+
+enfoque:
+  title: "Mi enfoque clínico para mujeres españolas en Europa"
+  content: |
+    Trabajo como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)** con más de 15 años de trayectoria y formación hospitalaria en el Sistema Nacional de Salud. Mi práctica combina rigor diagnóstico diferencial con una consulta boutique 1 a 1 cercana y sin intermediarios.
+
+    ### Integración clínica adaptada a tu realidad en el extranjero
+
+    - **[Salud Perinatal y Posparto Online](/psicologia-perinatal/):** Sostén especializado si estás embarazada o criando en otro país sin red familiar y necesitas diferenciar con criterio clínico entre *baby blues*, depresión posparto o pensamientos intrusivos.
+    - **[Infertilidad y Reproducción Asistida](/infertilidad/) y [Duelo Gestacional](/duelo-gestacional/):** Acompañamiento experto para sobrellevar ciclos de FIV, betaesperas o pérdidas gestacionales en soledad lejos de tu entorno.
+    - **[Terapia EMDR Online](/terapia-emdr/) y [Trauma y Apego](/trauma-apego/):** Reprocesamiento de trauma relacional, heridas de apego, duelos a distancia o trauma obstétrico vivido en hospitales extranjeros, siempre en tu lengua materna.
+    - **Psicoterapia integradora para el duelo migratorio:** Validación de la ambivalencia migratoria, regulación de la ansiedad y reconstrucción de tu identidad y red emocional en Europa.
+
+prueba_social:
+  quote: "Hacer terapia en tu lengua materna te permite dejar de traducir lo que sientes y trabajar directamente en lo que necesitas sanar, sin listas de espera ni barreras culturales."
+  highlights:
+    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) con más de 15 años de experiencia."
+    - "Experiencia real acompañando a mujeres españolas en Londres, Berlín y otras capitales europeas."
+    - "Agenda sincronizada con husos europeos (CET / GMT) y valoración inicial gratuita por WhatsApp o videollamada."
+
+articulos_relacionados:
+  - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
+    description: "Por qué aparece el duelo migratorio incluso cuando te va bien fuera y cómo elaborarlo sin culpa."
+    url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
+  - title: "Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán"
+    description: "Neurociencia de la memoria emocional en lengua materna y eficacia clínica del EMDR en español."
+    url: "/blog/terapia-lengua-materna-extranjero-emdr/"
+  - title: "Ser madre en el extranjero sin tribu ni familia cerca: posparto y salud mental"
+    description: "Cómo sostener el embarazo, el choque sanitario y el puerperio lejos de tu red familiar."
+    url: "/blog/maternidad-en-el-extranjero-sin-tribu-posparto/"
+
+faq:
+  title: "Preguntas Frecuentes sobre Terapia Online desde el Extranjero"
+  subtitle: "Horarios, idioma, modalidad de valoración y sesiones desde Europa"
+  items:
+    - question: "¿Cómo cuadramos el horario si vivo en otro país de Europa?"
+      answer: "Al centrar la consulta en husos horarios europeos, la coordinación es inmediata: en Alemania, Francia, Países Bajos, Bélgica, Suiza o Italia tenemos exactamente la misma hora (CET/CEST), y con Reino Unido, Irlanda o Portugal solo existe una hora de diferencia (GMT/BST)."
+    - question: "¿Cómo se hace la primera valoración gratuita si tengo un número extranjero?"
+      answer: "Al pulsar el botón de WhatsApp te pones en contacto directamente conmigo desde tu número habitual (+44, +49, +41, +31, etc.). La valoración inicial de 15 minutos la realizamos por llamada de WhatsApp o por videollamada cifrada (Google Meet / Zoom), sin ningún coste de llamada internacional."
+    - question: "¿Por qué elegir una psicóloga española clínica PIR en lugar de un terapeuta local?"
+      answer: "La residencia hospitalaria PIR de 4 años en España equivale al máximo nivel de Psicología Clínica en Europa. Además de evitar meses de lista de espera local, te permite realizar terapia profunda o EMDR en tu lengua materna y con alguien que entiende sin explicaciones tu contexto familiar y cultural español."
+    - question: "¿Cómo funcionan el pago y las facturas desde Reino Unido, Alemania o Suiza?"
+      answer: "Puedes abonar cada sesión mediante enlace seguro con tarjeta (compatible con euros, libras o francos suizos) o por transferencia bancaria SEPA. Siempre recibes factura sanitaria oficial con NIF y número de colegiada (CV-13539)."
+
+cta_final:
+  title: "Tu espacio terapéutico en español, estés en la ciudad europea que estés"
+  subtitle: "Escríbeme por WhatsApp y agendamos una valoración gratuita de 15 minutos en tu horario."

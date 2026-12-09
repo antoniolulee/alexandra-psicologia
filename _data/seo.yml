@@ -25,8 +25,8 @@ analytics:
 # Meta Tags Principales
 meta:
   title: "Alexandra Barroso | Psicóloga Clínica Online Colegiada"
-  # Estrategia: Autoridad clínica PIR + Especialización 2 Super-Verticales + Alcance España
-  description: "Psicóloga clínica colegiada (PIR). Terapia online en toda España especializada en Psicología Perinatal, Duelo Gestacional, Terapia EMDR para Adultos, Trauma y Apego."
+  # Estrategia: Autoridad clínica PIR + Fertilidad/Perinatal/EMDR + Mujeres españolas en Europa (Londres, Berlín) y España
+  description: "Psicóloga clínica colegiada (PIR). Terapia online en español para mujeres en Europa (Londres, Berlín, UE) y España: Fertilidad, Psicología Perinatal, Duelo Gestacional, EMDR y Duelo Migratorio."
   keywords:
     - "psicología perinatal"
     - "salud perinatal online"
@@ -39,7 +39,11 @@ meta:
     - "especialista en trauma EMDR"
     - "psicóloga especialista en trauma y apego"
     - "psicóloga clínica PIR online"
-    - "terapia online españa"
+    - "psicóloga española online extranjero"
+    - "psicóloga española en londres online"
+    - "psicóloga española en berlín online"
+    - "terapia online en español europa"
+    - "duelo migratorio psicóloga"
 
 # Open Graph (Facebook, LinkedIn, WhatsApp)
 og:
@@ -59,7 +63,7 @@ twitter:
 schema:
   type: "Psychologist"
   name: "Alexandra Barroso"
-  description: "Psicóloga clínica colegiada especializada en terapia online para adultos. Experta en Psicología Perinatal, EMDR, Trauma y Apego."
+  description: "Psicóloga clínica colegiada vía PIR especializada en terapia online en español para mujeres en Europa (Londres, Berlín, UE) y España. Experta en Fertilidad, Psicología Perinatal, Duelo Gestacional, EMDR, Trauma, Apego y Duelo Migratorio."
   url: "https://alexandrabarroso.com"
   telephone: "+34644873567"
   email: "contacto@alexandrabarroso.com"
@@ -79,6 +83,9 @@ schema:
     - "Especialista en Trauma EMDR"
     - "Trauma y Apego"
     - "Duelo Complejo"
+    - "Duelo Migratorio"
+    - "Psicoterapia para Españoles en el Extranjero"
+    - "Maternidad en el Extranjero"
 
   # Dirección física real (Valencia) para Google My Business y confianza
   # Aunque el servicio sea online, Google necesita ubicar al profesional en un sitio.
@@ -95,10 +102,20 @@ schema:
   
   priceRange: "€€"
   
-  # CRÍTICO: Definir que el servicio es para toda España
-  areaServed: 
-    "@type": "Country"
-    name: "España"
+  # CRÍTICO: Alcance internacional europeo en español (Reino Unido, Alemania, Europa y España)
+  areaServed:
+    - "@type": "Country"
+      name: "Reino Unido"
+    - "@type": "City"
+      name: "Londres"
+    - "@type": "Country"
+      name: "Alemania"
+    - "@type": "City"
+      name: "Berlín"
+    - "@type": "Country"
+      name: "España"
+    - "@type": "Place"
+      name: "Europa"
   
   # Propiedad específica para indicar servicio online (si es soportado por Google)
   availableService:

@@ -1,0 +1,133 @@
+---
+# ============================================
+# PSICÓLOGA ESPAÑOLA EN BERLÍN (ALEMANIA) - Landing Geo-SEO & CRO
+# ============================================
+
+seo:
+  title: "Psicóloga Española en Berlín Online | Terapia Alemania | Alexandra Barroso"
+  description: "Psicóloga Clínica vía PIR (CV-13539) online en español para mujeres en Berlín y Alemania. Mismo huso horario (CET), sin esperas de Krankenkasse. Fertilidad, perinatal, EMDR y duelo migratorio."
+  breadcrumb: "Psicóloga Española en Berlín"
+  keywords:
+    - "psicóloga española en berlín online"
+    - "psicólogo en español berlín"
+    - "terapia online en español alemania"
+    - "psicóloga en español alemania"
+    - "psicóloga perinatal español berlín"
+    - "terapia emdr en español berlín"
+  area_served:
+    - "@type": "City"
+      name: "Berlín"
+    - "@type": "Country"
+      name: "Alemania"
+
+hero:
+  badge: "Españolas en Berlín y Alemania · Mismo Huso Horario (CET)"
+  headline: "Psicoterapia clínica en español desde Berlín, sin meses de espera"
+  headline_seo: "Psicóloga Clínica Española Online para Mujeres en Berlín y Alemania"
+  subtitle: "Atención 1 a 1 con Psicóloga Especialista Clínica (vía PIR) y terapeuta EMDR para mujeres españolas en Berlín y Alemania: duelo migratorio, soledad, fertilidad, maternidad lejos de casa y trauma."
+  image: "/assets/images/alexandra-hero.webp"
+  cta_text: "Pedir valoración gratuita"
+  microcopy: "Misma hora que Berlín y Alemania (CET/CEST) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  whatsapp_msg: "Hola Alexandra, soy española viviendo en Berlín / Alemania y me gustaría solicitar una primera valoración gratuita online."
+
+que_es:
+  title: "¿Por qué tantas españolas en Berlín optan por terapia clínica online en español?"
+  bluf: "La terapia online con una psicóloga clínica española (vía PIR) permite a las mujeres residentes en Berlín y Alemania iniciar un proceso terapéutico riguroso en su lengua materna y en el mismo huso horario (CET/CEST), evitando las esperas de 6 a 12 meses de la Krankenkasse y la escasez de especialistas clínicos hispanohablantes."
+  content: |
+    Conseguir plaza con un psicoterapeuta en Berlín o en otras ciudades alemanas (Múnich, Hamburgo, Fráncfort, Colonia) a través del seguro público (*Krankenkasse*) suele convertirse en una carrera de obstáculos burocráticos y llamadas sin respuesta durante meses. Si además buscas hacerlo en **español** y con formación clínica profunda en **salud mental de la mujer, fertilidad o EMDR**, la oferta presencial es prácticamente inexistente.
+
+    ### Comparativa real para pacientes españolas en Alemania
+
+    | Aspecto | Plaza Krankenkasse (*Kassenplatz*) | Consulta privada en Berlín (*Selbstzahler*) | Alexandra Barroso (Online PIR) |
+    |---|---|---|---|
+    | **Tiempo de espera** | Habitualmente 6 a 12 meses | Variable; muy poca disponibilidad en español | **Inicio ágil tras valoración gratuita** |
+    | **Idioma y matices** | Alemán (ocasionalmente inglés) | Alemán / inglés principalmente | **Español nativo y código sociocultural compartido** |
+    | **Huso horario** | CET / CEST | CET / CEST | **Exactamente la misma hora (`CET/CEST`)** |
+    | **Especialización** | Generalista según plaza disponible | Muy fragmentada (`100€–150€/sesión`) | **Clínica PIR + EMDR + Fertilidad, Perinatal y Duelo Migratorio** |
+
+    ### La vivencia emocional en Berlín: idioma, inviernos y maternidad lejos de casa
+
+    Acompaño regularmente a pacientes españolas residentes en Berlín y Alemania que comparten desafíos muy concretos:
+
+    - **Barrera del idioma y fatiga cultural:** El desgaste invisible de desenvolverse entre el inglés laboral y la burocracia en alemán, unido a inviernos largos con pocas horas de luz que agravan el desánimo o la ansiedad.
+    - **Maternidad en Alemania (*Elternzeit* y *Hebamme*):** Vivir el embarazo, el parto en un hospital alemán o la baja maternal lejos de tu familia puede despertar una intensa soledad o ansiedad posparto. Nuestro trabajo en [psicología perinatal online](/psicologia-perinatal/) y [terapia EMDR](/terapia-emdr/) te ofrece un refugio clínico en tu idioma.
+    - **Fertilidad y reproducción asistida:** Acompañamiento especializado en [infertilidad y FIV](/infertilidad/) o [duelo gestacional](/duelo-gestacional/), tanto si sigues el tratamiento en Alemania como si viajas a España.
+
+    Puedes consultar también nuestro [hub general para españolas en Europa](/psicologa-espanola-extranjero/) o la página específica para [españolas en Londres y Reino Unido](/psicologa-espanola-londres/).
+
+cuando_acudir:
+  title: "Motivos frecuentes de consulta desde Berlín y Alemania"
+  subtitle: "Situaciones habituales en mujeres españolas residentes en Alemania:"
+  cta_title: "No esperes meses en listas de espera para cuidarte"
+  cta_subtitle: "Escríbeme por WhatsApp desde tu número alemán (+49) y agendamos tu valoración gratuita de 15 minutos en tu mismo horario."
+  items:
+    - title: "Bloqueo por listas de espera"
+      description: "Frustración tras meses buscando plaza en español en la Krankenkasse sin encontrar apoyo clínico cualificado."
+      icon: "alert"
+    - title: "Duelo migratorio y arraigo"
+      description: "Dudas sobre quedarte en Alemania o volver a España, nostalgia familiar y sensación de vida en pausa."
+      icon: "globe"
+    - title: "Inviernos largos y desánimo"
+      description: "Caída del estado de ánimo, apatía, aislamiento social y sobrecarga emocional durante los meses oscuros."
+      icon: "moon"
+    - title: "Maternidad y Elternzeit sin red"
+      description: "Afrontar embarazo, parto en hospital alemán o posparto lejos de tu familia y tus referentes culturales."
+      icon: "baby"
+    - title: "Fertilidad, FIV y pérdidas"
+      description: "Sostén clínico durante ciclos de reproducción asistida, betaesperas o duelos gestacionales vividos a distancia."
+      icon: "refresh"
+    - title: "Vínculos y rupturas en Berlín"
+      description: "Apego ansioso, relaciones en entornos internacionales muy cambiantes o separaciones sin red de apoyo local."
+      icon: "link"
+    - title: "Trauma y EMDR en español"
+      description: "Reprocesamiento de trauma relacional, heridas de infancia o experiencias médicas/obstétricas en tu lengua materna."
+      icon: "heart"
+    - title: "Autoexigencia profesional"
+      description: "Estrés sostenido, perfeccionismo y desgaste por sostener una carrera exigente en otro país y otro idioma."
+      icon: "briefcase"
+
+enfoque:
+  title: "Cómo trabajamos juntas desde Berlín o cualquier ciudad de Alemania"
+  content: |
+    Trabajo desde la **Psicología Clínica (vía PIR · Colegiada CV-13539)** con un enfoque integrador, humano y basado en evidencia, equivalente en exigencia formativa a la especialidad clínica hospitalaria alemana (*Psychologische Psychotherapeutin*), en formato 100% online y sin intermediarios.
+
+    ### Claves del proceso terapéutico desde Alemania
+
+    - **Misma hora, cero complicaciones:** Al compartir el huso `CET/CEST` con España, adaptamos las sesiones de 50 minutos a tu horario laboral o al ritmo de tu bebé durante la *Elternzeit*.
+    - **Lengua materna para trabajar lo profundo:** Tanto en psicoterapia integradora como en [terapia EMDR online](/terapia-emdr/) o [trauma y apego](/trauma-apego/), hablar en español permite acceder a tus emociones sin filtros lingüísticos.
+    - **Especialización en salud mental de la mujer:** Continuidad clínica en [psicología perinatal](/psicologia-perinatal/), [infertilidad](/infertilidad/), [duelo gestacional](/duelo-gestacional/) y duelo migratorio.
+
+prueba_social:
+  quote: "Encontrar una psicóloga clínica española en Berlín con la que no tengas que esperar meses ni traducir lo que te duele devuelve el alivio desde la primera conversación."
+  highlights:
+    - "Experiencia clínica directa acompañando a pacientes españolas residentes en Berlín y otras ciudades de Alemania."
+    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
+    - "Exactamente el mismo huso horario (CET/CEST) y pago sencillo en euros por tarjeta o transferencia SEPA."
+
+articulos_relacionados:
+  - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
+    description: "Señales del duelo migratorio complicado y pautas clínicas para habitar tu presente en Alemania."
+    url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
+  - title: "Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán"
+    description: "Por qué trabajar trauma, apego y EMDR en español desbloquea la conexión emocional."
+    url: "/blog/terapia-lengua-materna-extranjero-emdr/"
+  - title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España)"
+    description: "Cómo gestionar el desgaste emocional y la betaespera compaginando vida en Alemania y tratamientos."
+    url: "/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/"
+
+faq:
+  title: "Preguntas Frecuentes desde Berlín y Alemania"
+  subtitle: "Horarios CET, modalidad online, pagos SEPA y valoración gratuita"
+  items:
+    - question: "¿Tenemos la misma hora entre Berlín y tu consulta?"
+      answer: "Sí, exactamente la misma hora todo el año (CET en invierno y CEST en verano). No hay ningún desfase horario para organizar tus sesiones semanales o quincenales."
+    - question: "¿Cómo funciona la primera valoración gratuita desde Alemania?"
+      answer: "Puedes escribirme directamente por WhatsApp desde tu número alemán (+49) o español. Agendamos una breve valoración gratuita de 15 minutos por WhatsApp o videollamada cifrada para escucharte y valorar juntas el enfoque más adecuado."
+    - question: "¿Puedo pagar en euros por transferencia SEPA o tarjeta desde Alemania?"
+      answer: "Sí. Al estar ambos países en la zona euro, puedes abonar las sesiones mediante transferencia SEPA sin comisiones o mediante enlace seguro con tarjeta, recibiendo siempre tu factura sanitaria oficial con NIF y número de colegiada (CV-13539)."
+    - question: "¿Esta terapia sustituye a la espera de la Krankenkasse?"
+      answer: "Se trata de una consulta privada online independiente del seguro público alemán, lo que te permite empezar de inmediato en español y con una especialista clínica vía PIR sin esperar 6 o 12 meses. Si dispones de seguro privado internacional con reembolso, entrego siempre factura sanitaria oficial."
+
+cta_final:
+  title: "Empieza tu proceso terapéutico en español desde Berlín"
+  subtitle: "Escríbeme por WhatsApp y agendamos tu valoración gratuita de 15 minutos en tu mismo horario."

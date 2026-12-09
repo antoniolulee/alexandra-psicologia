@@ -109,8 +109,8 @@ pasos_whatsapp:
   steps:
     - title: "Me escribes por WhatsApp"
       description: "Al pulsar el botón se abre un mensaje pre-escrito adaptado a esta especialidad. Sin formularios largos ni llamadas en frío."
-    - title: "Valoración telefónica gratuita (15 min)"
-      description: "Te respondo personalmente para agendar una breve llamada sin coste, escucharte y resolver tus dudas antes de empezar."
+    - title: "Valoración gratuita por WhatsApp o videollamada (15 min)"
+      description: "Te respondo personalmente para agendar una breve toma de contacto sin coste, escucharte y resolver tus dudas antes de empezar."
     - title: "Tu primera sesión online a tu ritmo"
       description: "Sesiones de 50 min por videollamada segura desde tu espacio privado (en posparto, tu bebé es siempre bienvenido en sesión)."
 
@@ -146,6 +146,8 @@ faq:
       answer: "Las sesiones de 50 minutos se realizan por videollamada cifrada desde tu hogar, evitando desplazamientos con el recién nacido. Tu bebé es bienvenido en la sesión: puedes amamantar, portear o atender sus necesidades mientras trabajamos juntas a tu ritmo."
     - question: "¿Cómo ayuda la terapia EMDR en un parto traumático o pérdida gestacional?"
       answer: "La terapia EMDR permite reprocesar de forma segura los recuerdos médicos o emocionales que quedaron bloqueados tras una cesárea de urgencia, violencia obstétrica o una muerte perinatal, reduciendo los flashbacks, la hipervigilancia y el miedo ante futuros embarazos."
+    - question: "¿Acompañas embarazos y pospartos de mujeres españolas que viven en el extranjero?"
+      answer: "Sí. Acompaño regularmente a madres españolas residentes en Londres, Berlín y otras capitales europeas que viven la maternidad lejos de su red familiar o en otro sistema sanitario, con total compatibilidad horaria (CET / GMT) y siempre en español."
 
 cta_final:
   title: "No tienes que poder con todo tú sola"

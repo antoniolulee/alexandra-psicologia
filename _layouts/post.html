@@ -120,6 +120,8 @@ layout: default
     {% assign cta_data = ctas.infertilidad %}
     {% elsif page.tags contains "parto-traumatico" %}
     {% assign cta_data = ctas.parto_emdr %}
+    {% elsif page.categories contains "Españolas en el Extranjero" or page.tags contains "duelo-migratorio" %}
+    {% assign cta_data = ctas.extranjero %}
     {% elsif page.categories contains "Salud Perinatal" %}
     {% assign cta_data = ctas.perinatal %}
     {% elsif page.categories contains "Relaciones" or page.tags contains "trauma-apego" %}

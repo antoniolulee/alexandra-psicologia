@@ -110,9 +110,14 @@
   <meta name="twitter:description" content="{{ seo_description }}">
   <meta name="twitter:image" content="{{ site.url }}{{ og_image }}">
 
-  <!-- Canonical URL -->
+  <!-- Canonical URL & International Hreflang (Español global: Europa y España) -->
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% unless page.robots contains 'noindex' %}
+  <link rel="alternate" hreflang="es" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
+  {% endunless %}
 
+  {% assign schema_area_served = page_data.seo.area_served | default: site.data.seo.schema.areaServed %}
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
@@ -137,7 +142,7 @@
     "priceRange": {{ site.data.seo.schema.priceRange | jsonify }},
     "medicalSpecialty": {{ site.data.seo.schema.medicalSpecialty | jsonify }},
     "knowsAbout": {{ site.data.seo.schema.knowsAbout | jsonify }},
-    "areaServed": {{ site.data.seo.schema.areaServed | jsonify }},
+    "areaServed": {{ schema_area_served | jsonify }},
     "availableService": {{ site.data.seo.schema.availableService | jsonify }},
     "availableLanguage": {{ site.data.seo.schema.availableLanguage | jsonify }},
     "sameAs": {{ site.data.seo.schema.sameAs | jsonify }}

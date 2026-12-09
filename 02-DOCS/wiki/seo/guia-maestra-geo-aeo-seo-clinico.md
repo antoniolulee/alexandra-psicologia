@@ -37,7 +37,7 @@ La psicología sanitaria pertenece a la categoría más sensible de búsqueda: *
 Todo artículo divulgativo o clínico debe incorporar obligatoriamente el siguiente bloque de aviso legal sanitario:
 
 ```markdown
-> **Aviso informativo y sanitario:** El contenido de este artículo tiene fines exclusivamente divulgativos y psicoeducativos. No sustituye la evaluación, diagnóstico ni tratamiento psicológico individualizado por parte de un profesional sanitario colegiado. Si te encuentras en una situación de crisis emocional o necesitas atención urgente, recurre a los servicios públicos de emergencia: **024** (Línea de atención a la conducta suicida en España), **717 003 717** (Teléfono de la Esperanza) o acude al centro sanitario / urgencias más cercano (**112**).
+> **Aviso informativo y sanitario:** El contenido de este artículo tiene fines exclusivamente divulgativos y psicoeducativos. No sustituye la evaluación, diagnóstico ni tratamiento psicológico individualizado por parte de un profesional sanitario colegiado. Si te encuentras en una situación de crisis emocional o necesitas atención urgente, recurre a los servicios públicos de emergencia: **112** (Emergencias en la Unión Europea y España), **024** / **717 003 717** (España), **999 / 111 NHS** o *Samaritans* **116 123** (Reino Unido), o *TelefonSeelsorge* **0800 111 0 111** (Alemania).
 ```
 
 ---

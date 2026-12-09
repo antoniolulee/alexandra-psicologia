@@ -4,7 +4,7 @@
 identity:
   name: "Alexandra Barroso"
   title: "Psicóloga Clínica"
-  tagline: "Psicóloga Clínica Online experta en Salud Perinatal, Duelo Gestacional y Trauma (EMDR). Terapia personalizada sin desplazamientos."
+  tagline: "Psicóloga Clínica Online (PIR) experta en Fertilidad, Salud Perinatal, Trauma (EMDR) y acompañamiento en español a mujeres en Europa y España."
   subtitle: "Psicoterapia integradora que se adapta a ti"
   credentials: "Psicóloga Colegiada CV-13539 · Universidad Complutense de Madrid"
   location: "Valencia, España"
@@ -42,12 +42,12 @@ cta_text: "Pedir valoración gratuita"
 # ============================================
 hero:
   title_emotional: "Acompañamiento psicológico en maternidad, fertilidad y trauma"
-  title_professional: "Psicóloga Clínica especialista · 100% online"
-  subtitle: "Entiendo tu sufrimiento. Juntas, lo transformamos."
+  title_professional: "Psicóloga Clínica especialista · 100% online en Europa y España"
+  subtitle: "Terapia en tu lengua materna y tu código cultural, estés en España, Londres, Berlín o cualquier capital europea."
   credentials: "Especialista en Psicología Clínica vía PIR (Colegiada CV-13539)"
   cta_primary: "Pedir valoración gratuita"
   cta_secondary: "¿Cómo funciona?"
-  microcopy: "Respuesta personal en menos de 24h · Llamada de valoración de 15 min sin coste · 100% confidencial"
+  microcopy: "Respuesta personal en menos de 24h · Valoración gratuita por WhatsApp o videollamada (15 min) · Horario CET/GMT"
   image: "/assets/images/alexandra-hero.webp"
   frame_style: "rotate"  # Options: rotate, rotate-alt, simple, none
 
@@ -56,14 +56,14 @@ hero:
 # ============================================
 como_funciona:
   title: "¿Cómo damos el primer paso?"
-  subtitle: "Sin formularios ni compromisos previos. Así es tu primera toma de contacto."
+  subtitle: "Sin formularios ni compromisos previos. Así es tu primera toma de contacto, estés en España o en el extranjero."
   steps:
     - title: "Me escribes por WhatsApp"
-      description: "Un mensaje breve basta. No necesitas tenerlo todo claro ni explicarlo en detalle."
-    - title: "Valoración telefónica gratuita (15 min)"
-      description: "Te respondo personalmente para agendar una llamada sin coste, escucharte y resolver tus dudas."
+      description: "Un mensaje breve basta (desde cualquier prefijo europeo o español). No necesitas tenerlo todo claro ni explicarlo en detalle."
+    - title: "Valoración gratuita por WhatsApp o videollamada (15 min)"
+      description: "Te respondo personalmente para agendar una breve toma de contacto sin coste, escucharte y resolver tus dudas."
     - title: "Tu primera sesión online a tu ritmo"
-      description: "Sesiones de 50 min por videollamada cifrada desde la comodidad y privacidad de tu casa."
+      description: "Sesiones de 50 min por videollamada cifrada desde la comodidad de tu casa, en horario compatible europeo (CET / GMT)."
 
 # ============================================
 # CTA FINAL (HOME)
@@ -104,7 +104,7 @@ about:
 # ============================================
 for_whom:
   title: "¿En qué momento vital te encuentras?"
-  subtitle: "Acompañamiento psicológico hiperespecializado en salud mental de la mujer, etapa perinatal y trauma"
+  subtitle: "Acompañamiento psicológico hiperespecializado en fertilidad, salud mental de la mujer, etapa perinatal, trauma y vida en el extranjero"
   profiles:
     - icon: "refresh"
       title: "Búsqueda y Reproducción Asistida"
@@ -126,6 +126,17 @@ for_whom:
       description: "Reprocesamiento clínico con terapia EMDR online para secuelas de parto traumático, violencia obstétrica, heridas de infancia y apego."
       url: "/terapia-emdr/"
       cta_label: "Terapia EMDR online"
+  expat_highlight:
+    badge: "Españolas en Europa · Husos CET y GMT"
+    title: "¿Vives fuera de España y buscas terapia en tu lengua materna?"
+    description: "Acompaño a mujeres españolas residentes en Londres, Berlín y otras capitales europeas que atraviesan duelo migratorio, soledad, crisis vitales, maternidad sin red familiar o tratamientos de fertilidad lejos de casa."
+    links:
+      - label: "Terapia para españolas en el extranjero"
+        url: "/psicologa-espanola-extranjero/"
+      - label: "Londres y Reino Unido"
+        url: "/psicologa-espanola-londres/"
+      - label: "Berlín y Alemania"
+        url: "/psicologa-espanola-berlin/"
 
 
 # ============================================
@@ -156,12 +167,14 @@ faq:
       answer: "Absolutamente. Numerosos estudios científicos demuestran que la terapia online tiene la misma efectividad que la presencial. Además, ofrece ventajas como mayor flexibilidad horaria, eliminación de desplazamientos y la comodidad de realizarla desde tu espacio seguro."
     - question: "¿Cuánto dura una sesión?"
       answer: "Las sesiones tienen una duración de 50 minutos."
+    - question: "¿Atiendes a españolas que vivimos en Reino Unido, Alemania u otros países de Europa?"
+      answer: "Sí. Acompaño habitualmente a mujeres españolas que viven en Londres, Berlín y otras capitales europeas (Dublín, Ámsterdam, Zúrich, Bruselas o París). Al operar en horario europeo (misma hora en Alemania/Europa Central y solo una hora de diferencia con Reino Unido), resulta muy sencillo cuadrar las sesiones en español, compartiendo lengua materna y código sociocultural."
     - question: "¿Cómo funciona el pago?"
-      answer: "El pago se realiza por transferencia bancaria o mediante un enlace seguro con tarjeta de crédito/débito. Recibirás la factura correspondiente tras cada sesión."
+      answer: "El pago se realiza por transferencia bancaria (SEPA) o mediante un enlace seguro con tarjeta de crédito/débito compatible con divisas europeas (€, £, CHF). Recibirás siempre tu factura sanitaria oficial con NIF y número de colegiada (CV-13539) tras cada sesión."
     - question: "¿Qué diferencia hay con otras plataformas de psicología online?"
       answer: "A diferencia de las plataformas masivas donde te asignan un profesional según disponibilidad, aquí trabajarás directamente conmigo. No hay intermediarios, algoritmos ni rotación de psicólogos. Es un servicio boutique donde priorizo la calidad sobre la cantidad."
     - question: "¿Cómo es la primera sesión?"
-      answer: "El proceso comienza con una **llamada telefónica gratuita de valoración (15 minutos)** donde me cuentas tu situación y valoro si soy la profesional adecuada para ti. Si es así, agendaremos la primera sesión online de 50 minutos para iniciar el tratamiento. Si no, te derivaré al especialista que mejor pueda ayudarte."
+      answer: "El proceso comienza con una **valoración gratuita de 15 minutos por WhatsApp o videollamada** donde me cuentas tu situación y valoro si soy la profesional adecuada para ti. Si es así, agendaremos la primera sesión online de 50 minutos para iniciar el tratamiento. Si no, te derivaré al especialista que mejor pueda ayudarte."
     - question: "¿Qué necesito para las sesiones online?"
       answer: "Solo necesitas un dispositivo con cámara y micrófono (ordenador, tablet o móvil), conexión a internet estable, y un espacio privado donde te sientas cómoda. Utilizamos plataformas seguras y cifradas para garantizar la confidencialidad."
     - question: "¿Con qué frecuencia tendremos las sesiones?"
@@ -178,7 +191,7 @@ faq:
 # ============================================
 specialties:
   title: "Áreas de Especialización"
-  subtitle: "Dos pilares clínicos hiperespecializados para acompañarte con rigor y cercanía"
+  subtitle: "Hiperespecialización clínica en salud de la mujer, trauma EMDR y terapia en español para residentes en Europa"
   categories:
     - title: "Salud Perinatal y Reproductiva"
       items:
@@ -202,6 +215,17 @@ specialties:
         - name: "Duelo Complejo y Crisis Vitales"
           url: "/duelo/"
           desc: "Acompañamiento psicológico online para elaborar pérdidas significativas, duelos traumáticos o bloqueos vitales."
+    - title: "Españolas en el Extranjero (Europa)"
+      items:
+        - name: "Psicóloga Española en el Extranjero"
+          url: "/psicologa-espanola-extranjero/"
+          desc: "Psicoterapia clínica en tu lengua materna para duelo migratorio, soledad, fertilidad y maternidad lejos de casa en Europa."
+        - name: "Psicóloga Española Online en Londres"
+          url: "/psicologa-espanola-londres/"
+          desc: "Atención en español para mujeres residentes en Londres y Reino Unido (horario GMT -1h), sin listas de espera del NHS."
+        - name: "Psicóloga Española Online en Berlín"
+          url: "/psicologa-espanola-berlin/"
+          desc: "Psicoterapia clínica PIR en español para residentes en Berlín y Alemania (mismo huso horario CET), sin esperas de Krankenkasse."
 
 # ============================================
 # LEGAL (Datos del responsable)
@@ -219,7 +243,7 @@ legal:
 # ============================================
 footer:
   copyright: "Alexandra Barroso - Psicóloga Clínica"
-  location_seo: "Servicio de Psicología Clínica Online desde Valencia para toda España y habla hispana"
+  location_seo: "Consulta de Psicología Clínica Online (PIR) en español para mujeres en Europa (Londres, Berlín, UE) y España"
   legal_links:
     - text: "Aviso Legal"
       url: "/legal/"
@@ -234,7 +258,7 @@ footer:
 # DEFAULTS DE ESPECIALIDADES
 # ============================================
 especialidad_defaults:
-  hero_microcopy: "Respuesta personal por WhatsApp en menos de 24h · 1.ª valoración telefónica gratuita · 100% confidencial"
+  hero_microcopy: "Respuesta personal por WhatsApp en menos de 24h · 1.ª valoración gratuita por WhatsApp o videollamada · Horario CET/GMT"
   cuando_acudir_cta_title: "¿Te identificas con alguna de estas situaciones?"
   cuando_acudir_cta_subtitle: "No necesitas tener todo claro ni explicarlo en detalle hoy. Escríbeme un mensaje breve por WhatsApp y vemos juntas cómo acompañarte a tu ritmo."
   credenciales_bar:
@@ -244,18 +268,18 @@ especialidad_defaults:
       text: "Colegiada CV-13539 · +15 años exp."
     - icon: "hospital"
       text: "Hospital Arnau de Vilanova y Vithas"
-    - icon: "user"
-      text: "Atención boutique 1 a 1, sin algoritmos"
+    - icon: "globe"
+      text: "100% online · España y Europa (CET/GMT)"
   pasos_whatsapp:
     title: "¿Cómo damos el primer paso por WhatsApp?"
-    subtitle: "Sin formularios fríos ni compromisos previos: así funciona tu primera toma de contacto."
+    subtitle: "Sin formularios fríos ni compromisos previos: así funciona tu primera toma de contacto, estés en España o en el extranjero."
     steps:
       - title: "Me escribes por WhatsApp"
-        description: "Al pulsar el botón se abre un mensaje pre-escrito adaptado a esta especialidad. Sin formularios largos ni llamadas en frío."
-      - title: "Valoración telefónica gratuita (15 min)"
-        description: "Te respondo personalmente para agendar una breve llamada sin coste, escucharte y resolver tus dudas antes de empezar."
+        description: "Al pulsar el botón se abre un mensaje pre-escrito adaptado a esta especialidad (compatible con cualquier prefijo europeo o español)."
+      - title: "Valoración gratuita por WhatsApp o videollamada (15 min)"
+        description: "Te respondo personalmente para agendar una breve toma de contacto sin coste, escucharte y resolver tus dudas antes de empezar."
       - title: "Tu primera sesión online a tu ritmo"
-        description: "Sesiones de 50 min por videollamada cifrada desde la comodidad y privacidad de tu hogar."
+        description: "Sesiones de 50 min por videollamada cifrada desde la comodidad de tu hogar, en horario compatible europeo (CET / GMT)."
   prueba_social_highlights:
     - "Más de 15 años de trayectoria clínica y experiencia hospitalaria (Hospital Arnau de Vilanova y Vithas)."
     - "Atención directa 1 a 1 por videollamada cifrada, sin plataformas masivas ni rotación de profesionales."
@@ -270,12 +294,19 @@ blog:
       label: "Todos los artículos"
     - slug: "salud-perinatal"
       label: "Salud Perinatal y Posparto"
+    - slug: "espanolas-en-el-extranjero"
+      label: "Españolas en el Extranjero"
     - slug: "relaciones"
       label: "Trauma, Apego y Relaciones"
     - slug: "bienestar-emocional"
       label: "Bienestar Emocional"
-  author_bio: "Más de 15 años de experiencia clínica y formación hospitalaria (Hospital Arnau de Vilanova y Hospital Vithas). Especializada en psicoterapia online para la mujer: psicología perinatal, duelo gestacional, reproducción asistida, trauma y EMDR."
+  author_bio: "Más de 15 años de experiencia clínica y formación hospitalaria (Hospital Arnau de Vilanova y Hospital Vithas). Especializada en psicoterapia online en español para mujeres en Europa (Londres, Berlín, UE) y España: fertilidad, psicología perinatal, duelo gestacional, trauma y EMDR."
   cluster_ctas:
+    extranjero:
+      pilar_url: "/psicologa-espanola-extranjero/"
+      pilar_label: "Ver Terapia en el Extranjero"
+      heading: "¿Vives fuera de España y buscas terapia en tu lengua materna?"
+      copy: "Acompaño a mujeres españolas en Londres, Berlín y toda Europa en horario compatible (CET/GMT). Podemos hablar en una valoración gratuita de 15 minutos por WhatsApp o videollamada."
     duelo:
       pilar_url: "/duelo-gestacional/"
       pilar_label: "Ver Terapia de Duelo Gestacional"
