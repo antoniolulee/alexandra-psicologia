@@ -43,8 +43,8 @@ Todos los artículos se producirán siguiendo el pipeline `redactor-clinico` →
 | 2 | *Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán (EMDR y memoria emocional)* **(Publicado: `/blog/terapia-lengua-materna-extranjero-emdr/`)** | `terapia en lengua materna extranjero` | `/terapia-emdr/` + `/psicologa-espanola-extranjero/` |
 | 3 | *Ser madre en el extranjero sin tribu ni familia cerca: posparto, soledad y choque sanitario* **(Publicado: `/blog/maternidad-en-el-extranjero-sin-tribu-posparto/`)** | `maternidad en el extranjero psicóloga` | `/psicologia-perinatal/` + `/psicologa-espanola-londres/` |
 | 4 | *Reproducción asistida y FIV viviendo en el extranjero (o viajando a España): gestionar la betaespera a distancia* **(Publicado: `/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/`)** | `psicóloga fertilidad FIV extranjero` | `/infertilidad/` + `/psicologa-espanola-extranjero/` |
-| 5 | *Ruptura y crisis de pareja viviendo en el extranjero: reconstruir tu red emocional en otro país* *(Pendiente)* | `ruptura pareja en el extranjero psicóloga` | `/trauma-apego/` + `/psicologa-espanola-berlin/` |
-| 6 | *Síndrome de la impostora y autoexigencia al trabajar en otro idioma en Londres o Berlín* *(Pendiente)* | `ansiedad trabajar en otro idioma extranjero` | `/psicologa-espanola-londres/` + `/psicologa-espanola-berlin/` |
+| 5 | *Ruptura y crisis de pareja viviendo en el extranjero: reconstruir tu red emocional en otro país* **(Publicado: `/blog/ruptura-pareja-viviendo-en-el-extranjero/`)** | `ruptura pareja en el extranjero psicóloga` | `/trauma-apego/` + `/psicologa-espanola-berlin/` |
+| 6 | *Síndrome de la impostora y autoexigencia al trabajar en otro idioma en Londres o Berlín* **(Publicado: `/blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/`)** | `ansiedad trabajar en otro idioma extranjero` | `/psicologa-espanola-londres/` + `/psicologa-espanola-berlin/` |
 
 ---
 
