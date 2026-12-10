@@ -125,9 +125,15 @@ articulos_relacionados:
   - title: "Duelo perinatal y gestacional: cómo transitar la pérdida de un bebé y validar el dolor que nadie nombra"
     description: "Guía clínica sobre fases del duelo, duelo desautorizado, rituales de despedida y señales de duelo complicado."
     url: "/blog/duelo-perinatal-gestacional-fases-apoyo/"
-  - title: "Baby blues vs. depresión posparto: diferencias clave y cuándo pedir ayuda"
-    description: "Cómo distinguir la labilidad emocional inicial de un cuadro clínico que requiere acompañamiento perinatal."
-    url: "/blog/baby-blues-vs-depresion-posparto-diferencias/"
+  - title: "Duelo desautorizado: por qué duele tanto un aborto espontáneo en el primer trimestre"
+    description: "Por qué la regla del silencio de las 12 semanas amplifica la soledad tras un aborto temprano y cómo validar tu pérdida."
+    url: "/blog/duelo-desautorizado-aborto-espontaneo-primer-trimestre/"
+  - title: "Interrupción del embarazo por motivos médicos (IVET): cómo transitar el duelo y la culpa"
+    description: "Acompañamiento clínico sin juicios para elaborar la decisión médica, la culpa paradójica y el trauma hospitalario tras una IVET."
+    url: "/blog/interrupcion-embarazo-motivos-medicos-ivet-duelo/"
+  - title: "Embarazo arcoíris: gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida"
+    description: "Claves clínicas para regular la ansiedad ecográfica y diferenciar la nueva gestación de la pérdida anterior."
+    url: "/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/"
 
 faq:
   title: "Preguntas Frecuentes sobre Duelo Gestacional y Perinatal"

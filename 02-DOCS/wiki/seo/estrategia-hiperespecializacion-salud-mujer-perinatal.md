@@ -65,8 +65,8 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 
 ### Sub-Vertical 2: Duelo Gestacional, Perinatal y Neonatal (`/duelo-gestacional/`)
 8. **Duelo perinatal y gestacional: fases, validación y apoyo clínico** *(Publicado: `/blog/duelo-perinatal-gestacional-fases-apoyo/`)*.
-9. Duelo desautorizado: por qué duele tanto un aborto espontáneo en el primer trimestre.
-10. Interrupción del embarazo por motivos médicos (IVET): transitar la culpa tras un diagnóstico adverso.
+9. **Duelo desautorizado: por qué duele tanto un aborto espontáneo en el primer trimestre** *(Publicado: `/blog/duelo-desautorizado-aborto-espontaneo-primer-trimestre/`)*.
+10. **Interrupción del embarazo por motivos médicos (IVET): transitar la culpa tras un diagnóstico adverso** *(Publicado: `/blog/interrupcion-embarazo-motivos-medicos-ivet-duelo/`)*.
 11. **Embarazo arcoíris: gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida** *(Publicado: `/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/`)*.
 12. Inhibición de la lactancia y subida de leche tras una pérdida gestacional o neonatal (*Pecho lleno, brazos vacíos*).
 13. El duelo perinatal en la pareja (ritmos asincrónicos) y cómo explicarlo a los hijos mayores.
@@ -85,7 +85,7 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 ### Sub-Vertical 5: Posparto, Puerperio y Salud Mental de la Mujer (`/psicologia-perinatal/` + `/trauma-apego/`)
 21. **Baby blues vs. depresión posparto: diferencias, duración y cuándo pedir ayuda** *(Publicado: `/blog/baby-blues-vs-depresion-posparto-diferencias/`)*.
 22. **Pensamientos intrusivos en el posparto (TOC perinatal y fobias de impulsión): miedo a hacer daño al bebé** *(Publicado: `/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/`)*.
-23. Matrescencia y crisis de identidad: el duelo por la mujer que eras antes de ser madre.
+23. **Matrescencia y crisis de identidad: el duelo por la mujer que eras antes de ser madre** *(Publicado: `/blog/matrescencia-crisis-identidad-posparto-duelo/`)*.
 24. Cuando la maternidad despierta tus heridas de infancia: apego inseguro y miedo a repetir patrones.
 25. Dificultades de vínculo, ira posparto (*Mom Rage*) y tristeza durante el destete.
 
