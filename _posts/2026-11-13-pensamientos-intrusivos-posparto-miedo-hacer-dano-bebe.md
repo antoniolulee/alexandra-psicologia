@@ -1,7 +1,7 @@
 ---
 title: "Pensamientos intrusivos en el posparto: por qué tienes miedo a hacer daño a tu bebé (y por qué no lo harás)"
-seo_title: "Pensamientos Intrusivos Posparto y Miedo a Hacer Daño al Bebé | Alexandra Barroso"
-seo_description: "¿Tienes pensamientos intrusivos en el posparto o miedo a hacer daño a tu bebé? Descubre por qué ocurren las fobias de impulsión, el TOC posparto y cómo aliviarlos."
+seo_title: "Pensamientos Intrusivos Posparto y Fobias de Impulsión | PIR"
+seo_description: "¿Miedo a hacer daño a tu bebé? Los pensamientos intrusivos posparto (fobias de impulsión) no son deseo real. Qué son, diferencias con psicosis y tratamiento."
 seo_keywords:
   - "pensamientos intrusivos posparto"
   - "miedo a hacer daño a mi bebe pensamientos"
@@ -117,7 +117,7 @@ Superar las **fobias de impulsión posparto** no consiste en conseguir que tu me
 1. **Defusión cognitiva y etiquetado clínico:** En lugar de debatir si eres buena o mala madre cuando aparece la imagen, aprendes a nombrarla como un evento biológico pasajero (*"esto es solo un pensamiento intrusivo de mi sistema de alerta, no una intención ni una orden"*).
 2. **Desmontaje gradual de la evitación y las compulsiones:** Mediante técnicas de Exposición con Prevención de Respuesta (EPR) adaptadas al puerperio, recuperas poco a poco las tareas cotidianas que estabas evitando —bañar a tu bebé, portearlo o quedarte a solas con él— sin recurrir a rituales de comprobación ni búsqueda compulsiva de reaseguración.
 3. **Regulación de la ventana de tolerancia e historia vincular:** La hiperexigencia materna y las heridas previas de control suelen amplificar el miedo al error. Integrar un trabajo profundo de [terapia para el trauma y el apego](/trauma-apego/) ayuda a sostener la vulnerabilidad del posparto sin castigarte por sentir miedo.
-4. **Reprocesamiento del trauma obstétrico o de escenas temidas:** Cuando el pánico actual se ve alimentado por un parto traumático, una urgencia neonatal o el recuerdo bloqueado de la primera crisis de intrusiones, utilizamos la [desensibilización con terapia EMDR online](/terapia-emdr/) para procesar la carga somática atrapada en la amígdala y devolver al sistema nervioso su sensación basal de seguridad.
+4. **Reprocesamiento del trauma obstétrico o de escenas temidas:** Cuando el pánico actual se ve alimentado por un [parto traumático o TEPT posparto](/blog/parto-traumatico-tept-posparto-terapia-emdr/), una urgencia neonatal o el recuerdo bloqueado de la primera crisis de intrusiones, utilizamos la [desensibilización con terapia EMDR online](/terapia-emdr/) para procesar la carga somática atrapada en la amígdala y devolver al sistema nervioso su sensación basal de seguridad.
 
 ---
 
@@ -143,7 +143,7 @@ No, en una consulta de psicología perinatal especializada diferenciamos con rig
 
 ---
 
-*No tienes que cargar en silencio con el miedo a tu propia mente ni esperar a que la ansiedad te impida disfrutar de tu bebé. Si necesitas un espacio clínico confidencial, riguroso y libre de juicios donde comprender lo que te ocurre y recuperar la calma, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/) o [solicitar una primera sesión de valoración online](/) desde la tranquilidad de tu casa.*
+*No tienes que cargar en silencio con el miedo a tu propia mente ni esperar a que la ansiedad te impida disfrutar de tu bebé. Si necesitas un espacio clínico confidencial, riguroso y libre de juicios donde comprender lo que te ocurre y recuperar la calma, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/#autoevaluacion).*
 
 ---
 

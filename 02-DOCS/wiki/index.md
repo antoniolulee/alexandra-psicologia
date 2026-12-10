@@ -18,7 +18,8 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 ## SEO, GEO/AEO y Estrategia de Contenidos
 | Documento | Ruta | Descripción |
 |---|---|---|
-| Auditoría Search Console (Real) | `02-DOCS/wiki/seo/auditoria-search-console-2026-11-11.md` | Diagnóstico de rendimiento real (3 meses), clics, impresiones y oportunidades quick-wins |
+| Auditoría Search Console (Nov 2026) | `02-DOCS/wiki/seo/auditoria-search-console-2026-11-11.md` | Diagnóstico de rendimiento real (3 meses), clics, impresiones y oportunidades quick-wins |
+| Auditoría Search Console (Dic 2026) | `02-DOCS/wiki/seo/auditoria-search-console-2026-12-10.md` | Evolución 12 meses hasta 8 dic (salto ×3 tras 13 nov), 35 % internacional, quick wins pos. 6–19 y alertas técnicas |
 | Guía Maestra GEO/AEO y SEO Clínico | `02-DOCS/wiki/seo/guia-maestra-geo-aeo-seo-clinico.md` | Estándar normativo E-E-A-T, citabilidad por IA y contratos para subagentes |
 | Topic Clusters & Enlaces Internos | `02-DOCS/wiki/seo/arquitectura-enlaces-topic-clusters.md` | Arquitectura de silos y enlazado interno para los 2 Super-Verticales (Opción A + Vía 1) |
 | Search Console API | `02-DOCS/wiki/seo/search-console-api.md` | Guía técnica y credenciales de la API de Search Console con Service Account |
@@ -53,3 +54,4 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | FTD Autoevaluación Interactiva Alpine.js | `02-DOCS/wiki/ftd/bloque-4-autoevaluacion-interactiva-alpine.md` | Bloque 4: herramienta interactiva no diagnóstica en Alpine.js (`#autoevaluacion`) con orientación hacia los Super-Verticales y WhatsApp pre-rellenado |
 | FTD Refactorización y Simplificación | `02-DOCS/wiki/ftd/refactorizacion-simplificacion-arquitectura.md` | Fases 1, 2 y 3 de limpieza de código muerto, desacoplamiento de datos y unificación de layouts/includes |
 | FTD Imágenes Temáticas Blog | `02-DOCS/wiki/ftd/imagenes-tematicas-articulos-blog.md` | Sustitución de foto de autora por 7 fotografías temáticas libres de copyright (`1200x675` WebP) en `_posts/` y `og_image` en `_includes/head.html` |
+| FTD Auditoría GSC Dic y Quick Wins | `02-DOCS/wiki/ftd/auditoria-gsc-dic-y-quick-wins.md` | Registro de auditoría GSC 2026-12-10, redirección URL antigua, optimización CTR/enlazado en 3 posts pos. 6–19 y señal Valencia + Online |

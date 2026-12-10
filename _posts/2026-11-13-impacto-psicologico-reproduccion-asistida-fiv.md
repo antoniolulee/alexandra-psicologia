@@ -1,7 +1,7 @@
 ---
 title: "El impacto psicológico de la reproducción asistida: cómo sostener tu salud mental en la FIV, la betaespera y el duelo genético"
-seo_title: "Impacto Psicológico en Reproducción Asistida, FIV y Betaespera | Alexandra Barroso"
-seo_description: "¿Atraviesas un tratamiento de FIV, inseminación u ovodonación? Comprende el desgaste emocional, la ansiedad en la betaespera y el duelo genético con apoyo clínico PIR."
+seo_title: "Apoyo Psicológico en FIV, Betaespera y Ovodonación | PIR"
+seo_description: "Desgaste emocional en reproducción asistida y FIV: cómo gestionar la betaespera, el duelo genético en ovodonación y los negativos. Psicóloga Clínica PIR."
 seo_keywords:
   - "psicologia reproduccion asistida"
   - "impacto psicologico fiv"
@@ -38,7 +38,7 @@ Como **Psicóloga Especialista en Psicología Clínica (vía PIR, Colegiada CV-1
 > - **Sin culpa emocional:** La evidencia científica descarta que el estrés o la ansiedad ordinaria provoquen el fracaso de una fecundación in vitro (FIV).
 > - **Desgaste cíclico acumulativo:** La montaña rusa hormonal de la estimulación y el péndulo mensual entre ilusión y pérdida activan de forma sostenida el sistema de alerta cerebral.
 > - **Betaespera e hipervigilancia:** La medicación con progesterona reproduce síntomas idénticos a los de una gestación temprana, convirtiendo la autoobservación corporal en una trampa ansiosa.
-> - **Duelo invisible y duelo genético:** Cada ciclo negativo, aborto bioquímico o transición hacia la ovodonación merece elaboración terapéutica específica y segura.
+> - **Duelo invisible y duelo genético:** Cada ciclo negativo, [fallo de implantación o embarazo bioquímico](/blog/fallos-implantacion-embarazos-bioquimicos-trauma/) o transición hacia la ovodonación merece elaboración terapéutica específica y segura.
 
 ---
 
@@ -127,7 +127,7 @@ Una psicóloga especialista independiente de tu clínica te ofrece un espacio co
 
 ---
 
-*No tienes que atravesar otra betaespera, otro resultado negativo ni una decisión sobre ovodonación sintiendo que debes poder con todo en silencio. Si buscas un acompañamiento clínico riguroso, cálido y adaptado a los tiempos imprevistos de tu tratamiento, puedes conocer mi área de [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/) o [solicitar una primera sesión de valoración online](/) para conversar con calma.*
+*No tienes que atravesar otra betaespera, otro resultado negativo ni una decisión sobre ovodonación sintiendo que debes poder con todo en silencio. Si buscas un acompañamiento clínico riguroso, cálido y adaptado a los tiempos imprevistos de tu tratamiento, puedes conocer mi área de [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/#autoevaluacion).*
 
 ---
 

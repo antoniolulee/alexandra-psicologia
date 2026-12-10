@@ -1,7 +1,7 @@
 ---
 title: "Baby blues vs. depresión posparto: diferencias clave, duración y cuándo pedir ayuda profesional"
-seo_title: "Baby Blues vs Depresión Posparto: Diferencias y Síntomas | Alexandra Barroso"
-seo_description: "¿Dudas entre baby blues y depresión posparto? Conoce sus diferencias clave, duración, síntomas, la escala de Edimburgo (EPDS) y cuándo pedir ayuda online."
+seo_title: "Baby Blues vs. Depresión Posparto: Diferencias y Duración"
+seo_description: "¿Tristeza posparto o depresión? Diferencias clave entre baby blues (hasta 14 días) y depresión posparto, síntomas, escala de Edimburgo y cuándo pedir ayuda."
 seo_keywords:
   - "baby blues vs depresion posparto"
   - "depresion postparto sintomas"
@@ -117,7 +117,7 @@ La depresión posparto es un trastorno clínico altamente tratable cuando se int
 
 - **Psicoeducación y desculpabilización activa:** Comprender qué ocurre en tu cerebro puerperal reduce de inmediato el pánico a "estar volviéndote loca" y desmonta los pensamientos automáticos de insuficiencia materna.
 - **Reorganización cognitiva y red de apoyo:** Identificamos las creencias rígidas de autoexigencia y diseñamos límites concretos con la pareja y la familia para garantizar ventanas reales de descanso y descarga mental.
-- **Reprocesamiento del trauma obstétrico:** Cuando la depresión posparto viene precedida de un parto instrumentalizado con miedo vital, separación neonatal o vivencias de violencia obstétrica, integramos la [terapia EMDR online](/terapia-emdr/) para desensibilizar las escenas traumáticas bloqueadas en el sistema nervioso.
+- **Reprocesamiento del trauma obstétrico:** Cuando la depresión posparto viene precedida de un [parto traumático o secuelas de violencia obstétrica](/blog/parto-traumatico-tept-posparto-terapia-emdr/) o se acompaña de [pensamientos intrusivos en el posparto](/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/), integramos la [terapia EMDR online](/terapia-emdr/) para desensibilizar las escenas traumáticas bloqueadas en el sistema nervioso.
 - **Trabajo coordinado cuando es necesario:** Si la intensidad clínica requiere valorar apoyo farmacológico compatible con la lactancia materna, coordinamos la atención con psiquiatría perinatal de referencia.
 
 ---
@@ -144,7 +144,7 @@ La terapia psicológica posparto online se realiza por videollamada segura desde
 
 ---
 
-*Si han pasado más de dos semanas desde el parto y sientes que la tristeza, la culpa o el agotamiento no te dejan respirar, no tienes que sostenerlo sola ni esperar a tocar fondo. Puedes conocer mi enfoque especializado en [salud perinatal online y psicoterapia posparto](/psicologia-perinatal/) o [solicitar una primera sesión de valoración online](/) para acompañarte con cercanía y rigor clínico desde casa.*
+*Si han pasado más de dos semanas desde el parto y sientes que la tristeza, la culpa o el agotamiento no te dejan respirar, no tienes que sostenerlo sola ni esperar a tocar fondo. Puedes conocer mi enfoque especializado en [salud perinatal online y psicoterapia posparto](/psicologia-perinatal/) o realizar la [autoevaluación orientativa para pedir tu primera valoración gratuita](/#autoevaluacion).*
 
 ---
 
