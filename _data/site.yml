@@ -141,6 +141,8 @@ for_whom:
         url: "/psicologa-espanola-francia/"
       - label: "Ámsterdam y Países Bajos"
         url: "/psicologa-espanola-paises-bajos/"
+      - label: "Suiza (Zúrich y Ginebra)"
+        url: "/psicologa-espanola-suiza/"
 
 
 # ============================================
@@ -173,8 +175,8 @@ faq:
       answer: "Las sesiones tienen una duración de 50 minutos."
     - question: "¿Atiendes a españolas que vivimos en Reino Unido, Alemania u otros países de Europa?"
       answer: "Sí. Acompaño habitualmente a mujeres españolas que viven en Londres, Berlín y otras capitales europeas (Dublín, Ámsterdam, Zúrich, Bruselas o París). Al operar en horario europeo (misma hora en Alemania/Europa Central y solo una hora de diferencia con Reino Unido), resulta muy sencillo cuadrar las sesiones en español, compartiendo lengua materna y código sociocultural."
-    - question: "¿Cómo funciona el pago?"
-      answer: "El pago se realiza por transferencia bancaria (SEPA) o mediante un enlace seguro con tarjeta de crédito/débito compatible con divisas europeas (€, £, CHF). Recibirás siempre tu factura sanitaria oficial con NIF y número de colegiada (CV-13539) tras cada sesión."
+    - question: "¿Cómo funciona el pago y sirve la factura para seguros de reembolso?"
+      answer: "El pago se realiza por transferencia bancaria (SEPA) o mediante enlace seguro con tarjeta compatible con divisas europeas (€, £, CHF). Tras cada sesión recibes factura sanitaria oficial de Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) con NIF, apta para presentar ante seguros privados de reembolso en España y pólizas internacionales (como Cigna Global, Bupa, Allianz Care o AXA) según las condiciones particulares de tu póliza."
     - question: "¿Qué diferencia hay con otras plataformas de psicología online?"
       answer: "A diferencia de las plataformas masivas donde te asignan un profesional según disponibilidad, aquí trabajarás directamente conmigo. No hay intermediarios, algoritmos ni rotación de psicólogos. Es un servicio boutique donde priorizo la calidad sobre la cantidad."
     - question: "¿Cómo es la primera sesión?"
@@ -236,6 +238,9 @@ specialties:
         - name: "Psicóloga Española Online en Países Bajos"
           url: "/psicologa-espanola-paises-bajos/"
           desc: "Psicoterapia en español desde Ámsterdam y Países Bajos (CET), sin esperas de huisarts/GGZ ni barreras culturales."
+        - name: "Psicóloga Española Online en Suiza"
+          url: "/psicologa-espanola-suiza/"
+          desc: "Terapia clínica PIR confidencial en español desde Zúrich y Ginebra (CET), sin esperas ni trámites de Anordnung."
 
 # ============================================
 # LEGAL (Datos del responsable)

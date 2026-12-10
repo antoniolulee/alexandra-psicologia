@@ -97,16 +97,18 @@ Psicóloga Clínica (PIR · CV-13539) y Terapeuta EMDR | Salud Perinatal, Fertil
 ```text
 Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) con más de 15 años de experiencia clínica y hospitalaria, y terapeuta EMDR acreditada.
 
-Tras 4 años de residencia hospitalaria PIR en el Hospital Arnau de Vilanova (Valencia) y mi etapa como adjunta en Salud Mental en el Hospital Vithas Valencia al Mar, hoy acompaño en consulta boutique 100 % online a mujeres en España y españolas residentes en Europa (Reino Unido, Alemania, Francia y horario CET/GMT).
+Tras 4 años de residencia hospitalaria PIR en el Hospital Arnau de Vilanova (Valencia) y mi etapa como adjunta en Salud Mental en el Hospital Vithas Valencia al Mar, hoy acompaño en consulta boutique 1 a 1 y 100 % online a mujeres en España y españolas residentes en Europa (Suiza, Reino Unido, Alemania, Francia, Países Bajos · horario CET/GMT).
 
 En qué te puedo ayudar (o cuándo derivarme pacientes):
-• Salud Perinatal: ansiedad en el embarazo, tocofobia, depresión posparto y pensamientos intrusivos / fobias de impulsión (TOC perinatal).
-• Infertilidad y Reproducción Asistida: apoyo psicológico independiente de tu clínica durante ciclos de FIV, betaespera, fallos de implantación y duelo genético en ovodonación.
-• Duelo Gestacional y Perinatal: aborto espontáneo, IVET, muerte neonatal y embarazo arcoíris.
-• Trauma, Apego y EMDR: parto traumático (TEPT posparto), violencia obstétrica, duelo y trauma relacional.
-• Mujeres españolas en el extranjero: terapia en lengua materna para duelo migratorio, maternidad sin tribu y FIV a distancia.
+• Salud Perinatal y Liderazgo/Matrescencia: crisis de identidad tras ser madre, reincorporación laboral tras bajas cortas, ansiedad en el embarazo, depresión posparto y pensamientos intrusivos (TOC perinatal).
+• Infertilidad y Reproducción Asistida: espacio clínico 100 % independiente de tu clínica de fertilidad para sostener ciclos de FIV, betaespera, fallos de implantación y duelo genético en ovodonación.
+• Duelo Gestacional y Perinatal: aborto espontáneo, duelo desautorizado, IVET, muerte neonatal y embarazo arcoíris.
+• Trauma Relacional, Perfeccionismo y EMDR: trauma con 't minúscula', parto traumático (TEPT posparto), apego y bloqueos que no ceden solo hablando.
+• Españolas en el extranjero: psicoterapia confidencial en lengua materna desde Zúrich, Ginebra, Londres, Berlín, París o Ámsterdam.
 
-También ofrezco supervisión de casos clínicos para psicólogos/as y colaboro con matronas, fisioterapeutas de suelo pélvico y profesionales sanitarios en salud de la mujer.
+Factura sanitaria oficial de Psicóloga Especialista Clínica (PIR · CV-13539), apta para seguros privados de reembolso y pólizas internacionales corporativas según condiciones de póliza.
+
+También ofrezco supervisión clínica y colaboro con ginecólogas privadas, nutricionistas/inmunólogas de fertilidad, matronas, fisioterapeutas de suelo pélvico y coaches ejecutivos.
 
 📩 contacto@alexandrabarroso.com
 🌐 https://alexandrabarroso.com
@@ -115,82 +117,114 @@ También ofrezco supervisión de casos clínicos para psicólogos/as y colaboro 
 ### Sección «Destacado» (*Featured* — 3 enlaces fijos)
 1. **Psicología Perinatal Online (Embarazo y Posparto)** → `https://alexandrabarroso.com/psicologia-perinatal/`
 2. **Terapia EMDR Online (Trauma, Apego y Parto Traumático)** → `https://alexandrabarroso.com/terapia-emdr/`
-3. **Psicóloga Española Online en Europa (Londres, Berlín y UE)** → `https://alexandrabarroso.com/psicologa-espanola-extranjero/`
+3. **Psicóloga Española Online en Europa (Suiza, Londres, Berlín, París, Ámsterdam)** → `https://alexandrabarroso.com/psicologa-espanola-extranjero/`
 
 ---
 
-## 4. Primeros 4 Posts de LinkedIn (Calendario Mes 1 — 1/semana)
+## 4. Estrategia LinkedIn Rediseñada — Directivas, Expats (*Silent Buyers*) y Prescriptores Privados
 
-### Semana 1 — Pensamientos intrusivos en el posparto (Autoridad clínica + derivación de matronas)
+> **Principio clave:** Las pacientes privadas de alto poder adquisitivo (directivas, ejecutivas, expats en Zúrich/Londres/Ámsterdam/París/Madrid) casi nunca comentan ni dan «Me gusta» a posts sobre salud mental delante de su empresa. Leen en silencio (*silent buyers*) y escriben por privado o entran al enlace del perfil. Por eso **no pedimos testimonios públicos en comentarios**, mantenemos un tono clínico sobrio (cero autorrevelación personal) y cerramos con llamada discreta.
+>
+> **Rutina sostenible (30 min/semana):** 1 post cada martes/miércoles (08:30–09:30 CET) + 5 conexiones semanales sin spam con profesionales satélites independientes (ginecología privada, nutrición/inmunología reproductiva, suelo pélvico, matronas boutique y coaches ejecutivos).
+
+### Semana 1 — Matrescencia y liderazgo femenino (reincorporación tras baja maternal corta)
 ```text
-Entre el 80 % y el 90 % de las madres recientes tienen en algún momento pensamientos intrusivos de que algo malo le ocurre a su bebé.
+Volver a liderar un equipo 14 o 16 semanas después de dar a luz con la expectativa de rendir como si nada hubiera cambiado es una de las presiones más silenciosas que veo en consulta.
 
-Casi ninguna se atreve a decirlo en voz alta por pánico a que piensen que es un peligro para su hijo.
+No es falta de capacidad. Es matrescencia.
 
-En consulta clínica perinatal, diferenciar bien este cuadro cambia vidas:
-• En el TOC posparto (fobias de impulsión), la imagen es egodistónica: te horroriza precisamente porque choca con tu instinto de protección.
-• No refleja deseo real de hacer daño, sino un cerebro materno en hipervigilancia máxima + privación de sueño.
-• Intentar bloquear el pensamiento a la fuerza produce efecto rebote y aumenta la angustia.
+La neurociencia (Hoekzema et al., Nature Neuroscience) confirma que el embarazo y el posparto remodelan de forma medible el cerebro materno. A eso se suma un duelo poco nombrado: puedes querer profundamente a tu bebé y, al mismo tiempo, echar de menos tu autonomía, tu foco mental o la mujer que eras antes.
 
-Si eres matrona, fisio de suelo pélvico o acompañas puerperios, nombrar esto a tiempo quita un peso enorme a las madres.
+En mujeres con carreras exigentes —en España o viviendo en Suiza, Francia, Reino Unido o Países Bajos— este choque suele vivirse en silencio por miedo a parecer menos comprometidas profesionalmente.
 
-He escrito una guía clínica detallada con la diferencia entre TOC posparto y psicosis puerperal (enlace en el primer comentario).
+Ponerle nombre clínico diferencia una transición identitaria normativa de una depresión posparto y evita que la culpa se cronifique.
 
-#PsicologiaPerinatal #SaludMentalMaterna #Posparto #PsicologiaClinica #PIR
+Dejo la guía clínica completa sobre matrescencia y crisis de identidad en el primer comentario. Si buscas un espacio clínico confidencial 1 a 1, tienes el enlace directo en mi perfil.
+
+#LiderazgoFemenino #Matrescencia #PsicologiaPerinatal #SaludMental #PsicologiaClinica
 ```
-*(Primer comentario: `Guía completa aquí: https://alexandrabarroso.com/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/`)*
+*(Primer comentario: `Guía clínica completa: https://alexandrabarroso.com/blog/matrescencia-crisis-identidad-posparto-duelo/`)*
 
-### Semana 2 — Parto traumático y EMDR (Puente a `/terapia-emdr/` y fisios de suelo pélvico)
+### Semana 2 — Fertilidad de alta complejidad en silencio corporativo (independencia clínica)
 ```text
-"Lo importante es que el bebé está bien."
+Acudir a un control folicular a las 8:00, entrar en una reunión de dirección a las 9:30 y esperar una beta negativa en el baño de la oficina sin que nadie lo sepa.
 
-Es probablemente la frase que más silencia el estrés postraumático tras un parto difícil.
+Ese es el día a día silencioso de muchas mujeres que atraviesan procesos de reproducción asistida (FIV, fallos de implantación u ovodonación) mientras sostienen puestos de alta responsabilidad.
 
-Los metaanálisis sitúan el TEPT posparto entre un 4 % y un 6 % de las madres en población general, y por encima del 18 % en partos de alto riesgo o cesáreas de urgencia.
+Los metaanálisis prospectivos confirman que el estrés ordinario no provoca el fallo de implantación. Pero el desgaste acumulativo de vivir meses entre protocolos médicos, incertidumbre y duelos invisibles sí pasa factura al sistema nervioso y a la pareja.
 
-El trauma obstétrico no lo define el parte médico, sino cómo el sistema nervioso vivió el miedo, la indefensión o la pérdida de control. Y muchas veces hablar del parto una y otra vez no basta, porque los sonidos del monitor o la sensación corporal quedan atrapados en la memoria traumática.
+Por eso tantas mujeres buscan un espacio psicológico 100 % independiente de su clínica de fertilidad: un lugar clínico, neutral y estrictamente confidencial donde poder decir «estoy agotada» sin miedo a interferir en su tratamiento médico.
 
-Ahí es donde la terapia EMDR aporta una vía segura y basada en evidencia para reprocesar esas escenas sin obligar a revivir el dolor en bucle.
+Comparto en el primer comentario el artículo sobre fallos de implantación y trauma acumulativo en FIV. Si trabajas en salud reproductiva o fertilidad, me encantará leerte; si buscas acompañamiento privado 1 a 1, tienes mi contacto en el perfil.
 
-Os dejo el artículo completo sobre parto traumático, TEPT posparto y EMDR en el primer comentario.
-
-#TerapiaEMDR #PartoTraumatico #PsicologiaPerinatal #Trauma #SaludDeLaMujer
+#Fertilidad #ReproduccionAsistida #FIV #SaludDeLaMujer #PsicologiaClinica #PIR
 ```
-*(Primer comentario: `Artículo completo: https://alexandrabarroso.com/blog/parto-traumatico-tept-posparto-terapia-emdr/`)*
+*(Primer comentario: `Artículo completo: https://alexandrabarroso.com/blog/fallos-implantacion-embarazos-bioquimicos-trauma/`)*
 
-### Semana 3 — Reproducción asistida, FIV y mito del estrés (Puente a `/infertilidad/` y Valencia)
+### Semana 3 — Perfeccionismo de alto rendimiento, trauma relacional ('t minúscula') y EMDR
 ```text
-"En cuanto te relajes, te quedarás embarazada."
+«Lo entiendo perfectamente a nivel racional, he hecho años de terapia verbal y coaching, pero mi cuerpo sigue viviendo en alerta constante.»
 
-Pocas frases generan tanta culpa innecesaria en mujeres que atraviesan una FIV o tratamientos de fertilidad.
+Es una de las frases más frecuentes entre perfiles de alto rendimiento que acuden a mi consulta.
 
-Los metaanálisis prospectivos (como el publicado por Boivin et al. en el BMJ) lo dejan claro: el estrés o la ansiedad ordinaria de un ciclo de FIV NO provocan el fallo de implantación.
+A menudo detrás de la hiperexigencia, el síndrome de la impostora o la incapacidad para descansar no hay un único evento catastrófico, sino un trauma relacional acumulativo («t minúscula»): haber aprendido muy temprano que el afecto o la seguridad dependían de no fallar nunca.
 
-Lo que sí ocurre es un desgaste acumulativo brutal:
-1. El péndulo mensual entre ilusión y duelo invisible.
-2. La hipervigilancia corporal de la betaespera (donde la progesterona imita cualquier síntoma).
-3. El duelo genético en ovodonación o tras varios fallos de implantación.
+Cuando la huella está grabada en las redes emocionales y somáticas (sistema nervioso), analizarla solo desde la razón no siempre basta para desactivar la alarma.
 
-Muchas mujeres buscan un espacio psicológico externo e independiente de su clínica de fertilidad para poder decir "no puedo más" sin miedo a interferir en su tratamiento médico.
+Ahí es donde la terapia EMDR aporta un reprocesamiento neurobiológico estructurado (8 fases) que permite integrar esas memorias sin necesidad de alargar años el análisis circular.
 
-Os comparto en el primer comentario la guía clínica sobre FIV, betaespera y duelo genético.
+En el primer comentario dejo el artículo sobre por qué hablar del trauma a veces no es suficiente y cómo actúa el EMDR online.
 
-#Infertilidad #ReproduccionAsistida #FIV #PsicologiaClinica #SaludReproductiva
+#TerapiaEMDR #TraumaRelacional #AltoRendimiento #PsicologiaClinica #PIR
 ```
-*(Primer comentario: `Guía completa: https://alexandrabarroso.com/blog/impacto-psicologico-reproduccion-asistida-fiv/`)*
+*(Primer comentario: `Artículo completo: https://alexandrabarroso.com/blog/hablar-del-trauma-no-es-suficiente-como-actua-emdr/`)*
 
-### Semana 4 — Terapia en lengua materna y maternidad en el extranjero (Puente a Europa: UK/DE/FR)
+### Semana 4 — Carrera internacional en Europa y psicoterapia en lengua materna (Suiza, UK, DE, FR, NL)
 ```text
-Puedes dominar el inglés o el alemán en una reunión de trabajo... y quedarte sin palabras cuando intentas explicar un duelo o un posparto en terapia.
+Puedes negociar contratos en inglés, alemán o francés cada día... y quedarte bloqueada al intentar expresar un duelo, una crisis de pareja o un posparto en terapia.
 
-No es falta de vocabulario: es memoria emocional.
+No es una cuestión de nivel de idioma: es memoria emocional.
 
-Nuestras primeras experiencias de apego, seguridad y dolor se codificaron en nuestra lengua materna. Por eso, muchas mujeres españolas en Londres, Berlín, París o Ámsterdam sienten una distancia afectiva cuando intentan hacer psicoterapia profunda o EMDR en otro idioma, o se agotan traduciendo matices culturales y familiares.
+Nuestras primeras experiencias de apego, seguridad y vulnerabilidad se codificaron en nuestra lengua materna. Por eso, muchas mujeres españolas residentes en Zúrich, Ginebra, Londres, Ámsterdam, París o Berlín deciden trabajar online con una Psicóloga Especialista Clínica (PIR) en español, en su mismo huso horario (CET/GMT) y sin listas de espera locales de meses.
 
-Trabajar 100 % online en español y en horario europeo (CET/GMT) permite sostener procesos de duelo migratorio, maternidad sin tribu o FIV a distancia sin listas de espera de meses.
+Además, al emitirse factura sanitaria oficial PIR (CV-13539), muchas pólizas privadas de reembolso o seguros internacionales corporativos contemplan su cobertura parcial o total según condiciones.
 
-Dejo en el primer comentario el artículo sobre terapia en lengua materna y EMDR.
+Dejo en el primer comentario el artículo sobre terapia EMDR en lengua materna desde el extranjero.
 
-#EspanolesEnElExtranjero #DueloMigratorio #TerapiaOnline #EMDR #PsicologiaClinica
+#EspanolesEnElExtranjero #Suiza #Londres #TerapiaOnline #EMDR #PsicologiaClinica
 ```
 *(Primer comentario: `Artículo completo: https://alexandrabarroso.com/blog/terapia-lengua-materna-extranjero-emdr/`)*
+
+---
+
+## 5. Plantillas Discretas de Derivación B2B2C (Profesionales Satélites Independientes)
+
+### Plantilla A — Nutricionistas / inmunólogas de fertilidad, ginecólogas privadas, suelo pélvico y matronas boutique
+```text
+Hola [Nombre],
+
+Sigo tu trabajo en [área: inmunología reproductiva / suelo pélvico / ginecología / acompañamiento perinatal] y me parece muy valioso el rigor con el que acompañas a tus pacientes.
+
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · CV-13539), con trayectoria hospitalaria en Arnau de Vilanova y Vithas Valencia, y consulta privada 100 % online especializada en salud perinatal, duelo gestacional, fertilidad (de forma independiente a las clínicas) y trauma con EMDR para mujeres en España y Europa.
+
+Te escribo simplemente para ponerme en tu radar por si en algún momento alguna paciente te pide referencia de una psicóloga clínica externa para sostener la parte emocional (fallos de implantación, duelo gestacional, parto traumático o posparto). Sin ningún compromiso, encantada de conocernos brevemente o intercambiar referencias cuando lo necesites.
+
+Un saludo cordial,
+Alexandra Barroso
+Psicóloga Clínica (PIR · CV-13539) · alexandrabarroso.com
+```
+
+### Plantilla B — Coaches ejecutivos y consultoras de *relocation* corporativo (España y Europa)
+```text
+Hola [Nombre],
+
+Veo que acompañas a perfiles directivos / internacionales en [área o ciudad: Zúrich / Londres / Madrid / Barcelona].
+
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · CV-13539) y terapeuta EMDR. Trabajo en consulta privada boutique 100 % online en español (horario CET/GMT) con mujeres en España y Europa que atraviesan momentos de alta carga clínica: duelo migratorio, agotamiento por hiperexigencia, matrescencia, fertilidad o trauma relacional.
+
+A menudo en procesos de coaching o *relocation* aparecen bloqueos clínicos que exceden el encuadre del coaching y requieren derivación sanitaria confidencial (con factura oficial PIR válida para seguros privados de reembolso según póliza). Quedo a tu disposición por si necesitas una referencia clínica de confianza para derivaciones puntuales.
+
+Un saludo cordial,
+Alexandra Barroso
+Psicóloga Clínica (PIR · CV-13539) · alexandrabarroso.com
+```

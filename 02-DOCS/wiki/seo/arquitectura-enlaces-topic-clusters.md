@@ -89,7 +89,8 @@ Este documento define la estructura definitiva de **Topic Clusters (Hub & Spoke)
   * `/psicologa-espanola-berlin/` (Target: *psicóloga española en berlín online*, *psicólogo en español berlín*, *terapia online en español alemania*)
   * `/psicologa-espanola-francia/` (Target: *psicóloga española en parís online*, *psicólogo español francia*, *terapia online en español francia*)
   * `/psicologa-espanola-paises-bajos/` (Target: *psicóloga española en ámsterdam online*, *psicóloga española países bajos*, *terapia online en español holanda*)
-* **Puentes Clínicos Obligatorios:** Las 5 páginas internacionales enlazan hacia `/psicologia-perinatal/`, `/infertilidad/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/trauma-apego/`, y reciben enlaces recíprocos desde Home, Footer y FAQs contextuales.
+  * `/psicologa-espanola-suiza/` (Target: *psicóloga española en suiza online*, *psicóloga española zúrich*, *psicóloga en español ginebra*)
+* **Puentes Clínicos Obligatorios:** Las 6 páginas internacionales enlazan hacia `/psicologia-perinatal/`, `/infertilidad/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/trauma-apego/`, y reciben enlaces recíprocos desde Home, Footer y FAQs contextuales.
 
 ---
 
