@@ -24,11 +24,13 @@ tags: [seo, geo, aeo, internacional, europa, londres, berlin, salud-perinatal, f
 ## 2. Arquitectura Técnica Implementada (SEO Internacional sin *Doorway Pages*)
 
 - **`hreflang="es"` + `x-default`** en `_includes/head.html` sobre todas las páginas indexables (dominio `.com` geográficamente neutral).
-- **Schema.org `Psychologist.areaServed`** ampliado en `_data/seo.yml` a Reino Unido (Londres), Alemania (Berlín), Europa y España, con *override* específico por página en las landings geográficas.
-- **3 Landings Transaccionales de Alta Densidad (sin contenido clónico):**
+- **Schema.org `Psychologist.areaServed`** ampliado en `_data/seo.yml` a Reino Unido (Londres), Alemania (Berlín), Francia (París), Países Bajos (Ámsterdam), Europa y España, con *override* específico por página en las landings geográficas.
+- **5 Landings Transaccionales de Alta Densidad (sin contenido clónico):**
   1. `/psicologa-espanola-extranjero/` — Hub Europeo (`CET/GMT`, duelo migratorio, lengua materna, puente a fertilidad/perinatal/EMDR).
-  2. `/psicologa-espanola-londres/` — Londres y Reino Unido (`-1h GMT/BST`, comparativa NHS vs. clínica privada, maternidad con *midwives*, FIV desde UK).
-  3. `/psicologa-espanola-berlin/` — Berlín y Alemania (`0h CET/CEST`, listas de espera *Krankenkasse*, *Elternzeit*/*Hebamme*, inviernos y duelo migratorio).
+  2. `/psicologa-espanola-londres/` — Ola 1: Londres y Reino Unido (`-1h GMT/BST`, comparativa NHS vs. clínica privada, maternidad con *midwives*, FIV desde UK).
+  3. `/psicologa-espanola-berlin/` — Ola 1: Berlín y Alemania (`0h CET/CEST`, listas de espera *Krankenkasse*, *Elternzeit*/*Hebamme*, inviernos y duelo migratorio).
+  4. `/psicologa-espanola-francia/` — Ola 2: Francia y París (`0h CET/CEST`, limitaciones de *Mon Soutien Psy*, *congé maternité* / *sage-femme*, *PMA* y recursos `3114`/`15`/`112`).
+  5. `/psicologa-espanola-paises-bajos/` — Ola 2: Países Bajos y Ámsterdam (`0h CET/CEST`, filtro *huisarts* / listas *GGZ*, choque sanitario *verloskundige* / *kraamzorg* y recursos `113`/`0800-0113`/`112`).
 - **Integración Home, Footer y Autoevaluación:** Enlazado interno a 1 clic desde la Home (`for_whom.expat_highlight` y 3.er pilar en `#especialidades`), Footer global y nueva rama `extranjero` en la autoevaluación interactiva Alpine.js.
 
 ---

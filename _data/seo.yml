@@ -102,7 +102,7 @@ schema:
   
   priceRange: "€€"
   
-  # CRÍTICO: Alcance internacional europeo en español (Reino Unido, Alemania, Europa y España)
+  # CRÍTICO: Alcance internacional europeo en español (Reino Unido, Alemania, Francia, Países Bajos, Europa y España)
   areaServed:
     - "@type": "Country"
       name: "Reino Unido"
@@ -112,6 +112,14 @@ schema:
       name: "Alemania"
     - "@type": "City"
       name: "Berlín"
+    - "@type": "Country"
+      name: "Francia"
+    - "@type": "City"
+      name: "París"
+    - "@type": "Country"
+      name: "Países Bajos"
+    - "@type": "City"
+      name: "Ámsterdam"
     - "@type": "Country"
       name: "España"
     - "@type": "Place"

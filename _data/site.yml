@@ -129,7 +129,7 @@ for_whom:
   expat_highlight:
     badge: "Españolas en Europa · Husos CET y GMT"
     title: "¿Vives fuera de España y buscas terapia en tu lengua materna?"
-    description: "Acompaño a mujeres españolas residentes en Londres, Berlín y otras capitales europeas que atraviesan duelo migratorio, soledad, crisis vitales, maternidad sin red familiar o tratamientos de fertilidad lejos de casa."
+    description: "Acompaño a mujeres españolas residentes en Londres, Berlín, París, Ámsterdam y otras capitales europeas que atraviesan duelo migratorio, soledad, crisis vitales, maternidad sin red familiar o tratamientos de fertilidad lejos de casa."
     links:
       - label: "Terapia para españolas en el extranjero"
         url: "/psicologa-espanola-extranjero/"
@@ -137,6 +137,10 @@ for_whom:
         url: "/psicologa-espanola-londres/"
       - label: "Berlín y Alemania"
         url: "/psicologa-espanola-berlin/"
+      - label: "París y Francia"
+        url: "/psicologa-espanola-francia/"
+      - label: "Ámsterdam y Países Bajos"
+        url: "/psicologa-espanola-paises-bajos/"
 
 
 # ============================================
@@ -226,6 +230,12 @@ specialties:
         - name: "Psicóloga Española Online en Berlín"
           url: "/psicologa-espanola-berlin/"
           desc: "Psicoterapia clínica PIR en español para residentes en Berlín y Alemania (mismo huso horario CET), sin esperas de Krankenkasse."
+        - name: "Psicóloga Española Online en Francia y París"
+          url: "/psicologa-espanola-francia/"
+          desc: "Terapia clínica PIR en español desde París y Francia (mismo huso horario CET): duelo migratorio, maternidad, PMA y EMDR."
+        - name: "Psicóloga Española Online en Países Bajos"
+          url: "/psicologa-espanola-paises-bajos/"
+          desc: "Psicoterapia en español desde Ámsterdam y Países Bajos (CET), sin esperas de huisarts/GGZ ni barreras culturales."
 
 # ============================================
 # LEGAL (Datos del responsable)

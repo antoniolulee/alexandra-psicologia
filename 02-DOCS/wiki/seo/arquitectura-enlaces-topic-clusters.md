@@ -81,13 +81,15 @@ Este documento define la estructura definitiva de **Topic Clusters (Hub & Spoke)
 
 ---
 
-## 3B. Clúster 3 (Internacional): Mujeres Españolas en Europa (Londres y Berlín)
+## 3B. Clúster 3 (Internacional): Mujeres Españolas en Europa (Ola 1 y Ola 2)
 
 * **Página Pilar Internacional:** `/psicologa-espanola-extranjero/` (Target: *psicóloga española online extranjero*, *terapia online en español europa*, *duelo migratorio psicóloga*)
-* **Sub-Pilares Geo-Específicos (Capitales Beachhead):**
+* **Sub-Pilares Geo-Específicos (Ola 1 + Ola 2):**
   * `/psicologa-espanola-londres/` (Target: *psicóloga española en londres online*, *terapia online en español reino unido*, *psicóloga perinatal española londres*)
   * `/psicologa-espanola-berlin/` (Target: *psicóloga española en berlín online*, *psicólogo en español berlín*, *terapia online en español alemania*)
-* **Puentes Clínicos Obligatorios:** Las 3 páginas internacionales enlazan hacia `/psicologia-perinatal/`, `/infertilidad/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/trauma-apego/`, y reciben enlaces recíprocos desde Home, Footer y FAQs contextuales.
+  * `/psicologa-espanola-francia/` (Target: *psicóloga española en parís online*, *psicólogo español francia*, *terapia online en español francia*)
+  * `/psicologa-espanola-paises-bajos/` (Target: *psicóloga española en ámsterdam online*, *psicóloga española países bajos*, *terapia online en español holanda*)
+* **Puentes Clínicos Obligatorios:** Las 5 páginas internacionales enlazan hacia `/psicologia-perinatal/`, `/infertilidad/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/trauma-apego/`, y reciben enlaces recíprocos desde Home, Footer y FAQs contextuales.
 
 ---
 
