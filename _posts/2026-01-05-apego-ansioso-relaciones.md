@@ -132,8 +132,8 @@ En lugar de actuar desde la ansiedad, practica expresar lo que necesitas:
 ### 6. Busca apoyo profesional
 
 La terapia es el espacio ideal para:
-- Explorar el origen de tu estilo de apego y sanar heridas del desarrollo con [terapia de apego y trauma relacional](/trauma-apego/)
-- Procesar experiencias pasadas no resueltas mediante [terapia EMDR online](/terapia-emdr/), que ayuda a desensibilizar recuerdos detonantes
+- Explorar el origen de tu estilo de apego, identificar posibles señales de [trauma con 't minúscula' y trauma relacional acumulativo](/blog/trauma-t-minuscula-trauma-relacional-acumulativo/) y sanar heridas del desarrollo con [terapia de apego y trauma relacional](/trauma-apego/)
+- Procesar experiencias pasadas no resueltas mediante [terapia EMDR online](/terapia-emdr/) (conoce en detalle [cómo funciona la terapia EMDR online para adultos](/blog/como-funciona-terapia-emdr-online-adultos/)), que ayuda a desensibilizar recuerdos detonantes
 - Desarrollar nuevos patrones relacionales y comunicativos
 - Practicar un vincular seguro en un entorno clínico confidencial
 
