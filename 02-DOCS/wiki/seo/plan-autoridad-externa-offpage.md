@@ -1,0 +1,144 @@
+---
+title: "Plan de Autoridad Externa (Off-Page SEO, GEO/AEO y Red de Derivación Clínica)"
+description: "Hoja de ruta práctica de 90 días (100% ética y deontológica) para generar backlinks de autoridad, menciones de entidad E-E-A-T y derivación de pacientes hacia las landings pilar en España (Valencia/Online) y Europa (Londres, Berlín, Francia)."
+author: "Antonio Lu Lee"
+date: "2026-12-10"
+status: "ratified"
+tags: [seo, off-page, backlinks, e-e-a-t, geo, derivacion-clinica, europa, perinatal, emdr]
+---
+
+# Plan de Autoridad Externa (Off-Page SEO, GEO/AEO y Red de Derivación Clínica)
+
+> **Propósito:** Desbloquear el posicionamiento orgánico de las landings transaccionales que ya acumulan miles de impresiones en Google Search Console pero siguen en páginas 3–7 por falta de autoridad de dominio externa, y acelerar la captación en Europa (Londres, Berlín y Francia) mediante enlaces legítimos, menciones de entidad y alianzas clínicas.
+
+---
+
+## 1. Diagnóstico de Partida (Respaldado por GSC `2026-12-10`)
+
+Según [auditoria-search-console-2026-12-10.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/auditoria-search-console-2026-12-10.md), el trabajo on-page ya ha triplicado las impresiones diarias (~150–195/día) y ha colocado los artículos clínicos nuevos en posiciones 6–19 en menos de 30 días. Sin embargo, el cuello de botella de las *money pages* es **autoridad externa (backlinks + señales de entidad E-E-A-T)**:
+
+| Página / Mercado Objetivo | Situación Real en GSC | Enlace / Señal Externa Prioritaria |
+|---|---|---|
+| `/terapia-emdr/` | **4.091 imp** · pos. **63,84** | Directorio oficial **Asociación EMDR España** + colaboraciones en trauma/parto traumático. |
+| `/psicologia-perinatal/` | **4.053 imp** · pos. **38,46** (`salud perinatal online` pos. **18,23**) | Directorios sanitarios + artículos invitados en blogs de maternidad/matronas + perfiles clínicos. |
+| `/duelo-gestacional/` | **8 clics** · CTR **2,71 %** (mayor conversión) | Directorios/recursos de duelo perinatal y asociaciones de familias. |
+| `/infertilidad/` | `apoyo psicológico fiv valencia` pos. **18,87** | **Google Business Profile (Valencia)** + red de derivación con clínicas FIV y ginecólogos locales. |
+| **Europa (`DEU`, `GBR`, `FRA`, `NLD`)** | **35 % de clics totales** · pos. **7–14** | Directorios de profesionales españoles en UK/Alemania/Francia + comunidades de maternidad expat. |
+
+### Reglas Deontológicas No Negociables (YMYL + COP)
+- **Cero granjas de enlaces ni compra de backlinks spam:** Penalizable por Google y contrario al rigor sanitario.
+- **Coherencia de Entidad (NAP + Credenciales):** En todos los perfiles externos usar siempre la misma firma canónica:
+  > **Alexandra Barroso** — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) · Terapeuta EMDR acreditada · `https://alexandrabarroso.com` · `contacto@alexandrabarroso.com` · Valencia (Atención 100 % Online en España y Europa).
+
+---
+
+## 2. Bloque 1: Directorios Sanitarios, Colegiados y Expat (Semanas 1–3)
+
+Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Google (**E-E-A-T**) y los LLMs (**GEO/AEO**) y aportan tráfico referido de alta intención.
+
+### A. Autoridad Sanitaria y Colegiada (Prioridad Máxima)
+- [ ] **Colegio Oficial de Psicología de la Comunitat Valenciana (COPCV):** Verificar ficha pública en el directorio de colegiados con URL a `https://alexandrabarroso.com` y especialidad en Psicología Clínica / Perinatal.
+- [ ] **Asociación EMDR España (`emdr-es.org`):** Verificar/actualizar ficha de terapeuta acreditada enlazando directamente a `https://alexandrabarroso.com/terapia-emdr/` (o a la Home si solo admite dominio raíz). Es el backlink temático más potente para desbloquear `/terapia-emdr/`.
+- [ ] **Google Business Profile (Valencia · Área de servicio Online):** Crear/optimizar ficha de consulta (sin mostrar dirección de domicilio privado si se atiende solo online; configurar área de servicio Valencia + España). Enlazar a `https://alexandrabarroso.com` y recopilar reseñas verificadas de pacientes/colegas respetando confidencialidad.
+- [ ] **Sociedades y directorios perinatales / fertilidad:** Revisar requisitos de alta en directorios profesionales del ámbito perinatal (p. ej. redes de profesionales de salud mental perinatal, grupos de interés de psicología en reproducción asistida / SEF si aplica membresía).
+
+### B. Portales Sanitarios Españoles con Alta Autoridad de Dominio
+*(Priorizar fichas gratuitas o de perfil profesional verificado que incluyan enlace web y mención de marca)*:
+- [ ] **Doctoralia (España):** Perfil verificado con especialidad en Psicología Clínica, Perinatal, Fertilidad y EMDR (aunque el enlace sea `nofollow`, aporta señal de entidad fortísima para Google y ChatGPT/Perplexity).
+- [ ] **MundoPsicologos / Psicología y Mente / TopDoctors:** Evaluar alta en perfiles con enlace a web y posibilidad de publicar 1–2 artículos de divulgación clínica firmados con bio y enlace a `alexandrabarroso.com`.
+
+### C. Directorios y Portales de Españoles en Europa (Londres, Berlín, Francia)
+- [ ] **Directorios de profesionales hispanohablantes en Reino Unido y Alemania:** Buscar y solicitar alta en guías de españoles en Londres (p. ej. directorios de servicios en español en UK, cámaras/asociaciones culturales) y Berlín (*Españoles en Berlín*, guías de médicos y psicólogos que hablan español en Alemania).
+- [ ] **Webs de recursos para expatriados:** Listados de "psicólogos en español en el extranjero / Londres / Berlín" donde se pueda solicitar inclusión gratuita aportando la credencial PIR + horario `CET/GMT`.
+
+---
+
+## 3. Bloque 2: Red de Derivación Clínica B2B2C (Semanas 2–8)
+
+En salud perinatal y fertilidad, **una sola matrona privada o clínica de fisioterapia de suelo pélvico que confíe en ti genera pacientes recurrentes y enlaces desde su web** (sección "Colaboradores" o "Recursos recomendados").
+
+### Perfiles Aliados Prioritarios
+1. **Matronas independientes y centros de preparación al parto** (Valencia, Madrid, Barcelona + matronas españolas en Londres y Berlín): detectan tocofobia, depresión posparto, pensamientos intrusivos y parto traumático, pero no pueden hacer psicoterapia clínica PIR ni EMDR.
+2. **Fisioterapeutas de suelo pélvico y osteópatas perinatales (Valencia y España):** atienden secuelas físicas de partos instrumentales/cesáreas de urgencia donde el TEPT posparto es muy frecuente.
+3. **Asesoras de lactancia (IBCLC) y doulas:** están en primera línea ante el *baby blues* prolongado, la inhibición de lactancia tras pérdida gestacional y la soledad del posparto en el extranjero.
+4. **Ginecólogos y clínicas de reproducción asistida (foco inicial: Valencia):** muchas pacientes piden apoyo psicológico **externo e independiente** a la clínica durante la FIV y la ovodonación.
+
+### Plantillas de Contacto Ético (Peer-to-Peer, sin tono comercial)
+
+#### Plantilla 1: Matrona / Fisioterapeuta de Suelo Pélvico (España / Valencia)
+> **Asunto:** Colaboración clínica en salud perinatal y EMDR (Psicóloga Clínica PIR · Valencia/Online)
+>
+> Hola [Nombre],
+>
+> Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica vía PIR (col. CV-13539) y terapeuta EMDR acreditada, afincada en Valencia y con consulta 100 % online.
+>
+> Sigo tu trabajo en [preparación al parto / suelo pélvico] y te escribo porque acompaño habitualmente a mujeres con tocofobia, depresión posparto, pensamientos intrusivos y secuelas de parto traumático (TEPT posparto con EMDR). Muchas veces nos encontramos con las mismas pacientes en momentos complementarios.
+>
+> Si en algún momento necesitas una profesional de confianza a la que derivar casos de salud mental perinatal, estaré encantada de conocernos en una llamada breve de 10 minutos para ver cómo trabajas y tenerte también en mi red de referencia.
+>
+> Te dejo mi web con guías clínicas gratuitas que a veces las matronas comparten con sus familias (por ejemplo, esta sobre pensamientos intrusivos en el posparto): https://alexandrabarroso.com/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/
+>
+> Un saludo cordial,
+> Alexandra Barroso — Psicóloga Clínica (PIR · CV-13539)
+> https://alexandrabarroso.com
+
+#### Plantilla 2: Matrona / Comunidad de Madres Españolas en Londres o Berlín
+> **Asunto:** Recurso gratuito en español para madres en [Londres / Berlín] (Psicóloga Clínica PIR)
+>
+> Hola [Nombre / equipo],
+>
+> Soy Alexandra Barroso, Psicóloga Clínica española (vía PIR, col. CV-13539) especializada en salud perinatal, fertilidad y terapia EMDR online en horario europeo (`CET/GMT`).
+>
+> He publicado una guía clínica gratuita sobre [ser madre en el extranjero sin tribu / duelo migratorio] pensada específicamente para mujeres españolas que atraviesan el posparto o la FIV lejos de su red familiar:
+> https://alexandrabarroso.com/blog/maternidad-en-el-extranjero-sin-tribu-posparto/
+>
+> Si os encaja compartirla como recurso en vuestra comunidad o sección de enlaces útiles —o hacer una charla/Q&A gratuita sobre salud mental en el posparto a distancia— estaré encantada de colaborar.
+>
+> Un abrazo,
+> Alexandra Barroso — https://alexandrabarroso.com/psicologa-espanola-extranjero/
+
+---
+
+## 4. Bloque 3: Digital PR, Guest Posting y Citabilidad GEO/AEO (Semanas 4–12)
+
+### Activos Enlazables (*Linkable Assets*) ya publicados en tu web
+No necesitas crear contenido nuevo para conseguir enlaces; ya tienes **4 piezas de altísimo valor clínico** listas para proponer como referencia:
+1. **Pensamientos intrusivos en el posparto** (`/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/`) — Ya en **pos. 6,23** en Google; tema tabú que matronas y podcasts buscan explicar con rigor.
+2. **Parto traumático y TEPT posparto con EMDR** (`/blog/parto-traumatico-tept-posparto-terapia-emdr/`) — Referencias PubMed verificadas; ideal para fisioterapeutas de suelo pélvico y blogs de parto respetado.
+3. **Impacto psicológico de la FIV y betaespera** (`/blog/impacto-psicologico-reproduccion-asistida-fiv/`) — Ideal para foros/blogs de fertilidad y clínicas externas.
+4. **Ser madre en el extranjero sin tribu** (`/blog/maternidad-en-el-extranjero-sin-tribu-posparto/`) — Ideal para comunidades de expatriadas en Londres, Berlín, París y Ámsterdam.
+
+### Acciones de Digital PR y Entidad GEO/AEO
+- **Artículos invitados (Guest Posts) de autoridad:** Proponer 1 artículo cada 3 semanas a blogs de matronas, portales de maternidad/fertilidad o medios locales de Valencia, firmando siempre con bio canónica y **1 enlace contextual hacia la landing pilar correspondiente** (`/psicologia-perinatal/`, `/terapia-emdr/`, `/duelo-gestacional/` o `/infertilidad/`).
+- **Podcasts de maternidad, fertilidad y expatriados:** Participar como invitada clínica PIR en 2–4 podcasts en español (maternidad real, infertilidad/FIV, españoles en Londres/Berlín). Cada episodio suele generar un backlink desde las *show notes* (Spotify, Apple Podcasts, web del podcast) y menciones de entidad que los modelos de IA indexan.
+- **Menciones en prensa sanitaria/divulgación:** Responder a peticiones de periodistas que busquen fuentes sanitarias colegiadas (PIR) sobre depresión posparto, violencia obstétrica o duelo migratorio.
+
+---
+
+## 5. Bloque 4: Distribución Ligera sin Burnout (LinkedIn como Motor Principal)
+
+Actualmente tienes activo **LinkedIn** (`https://www.linkedin.com/in/alexandrabarrosodiaz/`), que es el canal perfecto para el público B2B2C (matronas, ginecólogos, psicólogos) y para mujeres profesionales españolas en Europa (Londres, Berlín, Francia).
+
+- **Cadencia sostenible (1 publicación/semana):**
+  - Toma 1 artículo ya publicado en `_posts/` → extrae su bloque BLUF + tabla comparativa → publícalo como post reflexivo clínico en LinkedIn con enlace en el primer comentario (o directo) hacia el artículo o hacia `/#autoevaluacion`.
+- **Perfil de LinkedIn optimizado como nodo de autoridad:**
+  - Titular con keywords exactas: `Psicóloga Especialista en Psicología Clínica (PIR · CV-13539) | Salud Perinatal, Fertilidad, Duelo y Trauma EMDR Online (España y Europa)`.
+  - Sección *Destacado* con enlaces a `/psicologia-perinatal/`, `/terapia-emdr/` y `/psicologa-espanola-extranjero/`.
+
+---
+
+## 6. Hoja de Ruta de 90 Días y KPIs
+
+| Fase | Semanas | Acciones Clave | Entregable / Meta |
+|---|---|---|---|
+| **Fase 1: Cimientos E-E-A-T** | 1–3 | COPCV, Asociación EMDR España, Google Business Profile (Valencia), Doctoralia y optimización de LinkedIn. | 5–6 perfiles canónicos verificados y enlazados. |
+| **Fase 2: Red Clínica + Europa** | 4–8 | 15–20 contactos personalizados (matronas, suelo pélvico Valencia, comunidades UK/DE/FR) + 3–5 directorios expat. | 3–5 alianzas de derivación + 3–5 backlinks contextuales. |
+| **Fase 3: Digital PR y Podcasts** | 9–12 | 2 guest posts firmados + 2 participaciones en podcasts (perinatal/FIV/expat) + revisión GSC. | 4–6 backlinks editoriales + citas de marca. |
+
+### KPIs de Seguimiento (Revisión Mensual en GSC + GA4)
+1. **Dominios de referencia nuevos:** Objetivo 10–15 dominios limpios y temáticos en 90 días.
+2. **Posición media de landings pilar (GSC):**
+   - `/psicologia-perinatal/`: bajar de pos. **38,46** a **< 20** (`salud perinatal online` a **Top 10**).
+   - `/terapia-emdr/`: bajar de pos. **63,84** a **< 35**.
+   - `/infertilidad/`: empujar `apoyo psicológico fiv valencia` de pos. **18,87** a **Top 10**.
+3. **Tracción internacional (GSC + GA4):** Monitorizar impresiones y eventos `generate_lead` desde `GBR`, `DEU`, `FRA` y `NLD`.

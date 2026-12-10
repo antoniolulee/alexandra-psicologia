@@ -26,6 +26,8 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | Benchmark SEO Salud Perinatal | `02-DOCS/wiki/seo/benchmark-articulos-salud-perinatal.md` | Análisis de competidores, matriz de keywords y plan de 10 artículos para dominar el vertical perinatal |
 | Estrategia Hiperespecialización Mujer y Perinatal | `02-DOCS/wiki/seo/estrategia-hiperespecializacion-salud-mujer-perinatal.md` | Investigación de mercado, análisis competitivo, matriz SEO de 25 temáticas y plan CRO integral |
 | Estrategia SEO Españolas en Europa (Londres/Berlín) | `02-DOCS/wiki/seo/estrategia-captacion-espanolas-europa.md` | Estrategia 100% orgánica (sin SEM), arquitectura `hreflang`/`areaServed`, 3 landings internacionales y hoja de ruta editorial expat |
+| Plan de Autoridad Externa (Off-Page y Derivación) | `02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md` | Hoja de ruta de 90 días de backlinks E-E-A-T, directorios (COPCV, EMDR España, GBP Valencia, Europa), red de derivación B2B2C con plantillas y Digital PR |
+| Kit Fase 1 — Textos Autoridad Externa | `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md` | Textos listos para copiar y pegar en Google Business Profile (Valencia/Online), directorios sanitarios/expat y perfil + 4 posts de LinkedIn |
 
 ## Subagentes Especializados (Antigravity & Workspace)
 | Subagente | Definición Persistente | Rol y Misión |
@@ -55,3 +57,4 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | FTD Refactorización y Simplificación | `02-DOCS/wiki/ftd/refactorizacion-simplificacion-arquitectura.md` | Fases 1, 2 y 3 de limpieza de código muerto, desacoplamiento de datos y unificación de layouts/includes |
 | FTD Imágenes Temáticas Blog | `02-DOCS/wiki/ftd/imagenes-tematicas-articulos-blog.md` | Sustitución de foto de autora por 7 fotografías temáticas libres de copyright (`1200x675` WebP) en `_posts/` y `og_image` en `_includes/head.html` |
 | FTD Auditoría GSC Dic y Quick Wins | `02-DOCS/wiki/ftd/auditoria-gsc-dic-y-quick-wins.md` | Registro de auditoría GSC 2026-12-10, redirección URL antigua, optimización CTR/enlazado en 3 posts pos. 6–19 y señal Valencia + Online |
+| FTD Plan de Autoridad Externa Off-Page | `02-DOCS/wiki/ftd/plan-autoridad-externa-offpage.md` | Creación del plan de 90 días de autoridad externa, backlinks sanitarios/expat y red de derivación clínica |
