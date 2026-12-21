@@ -32,6 +32,16 @@
         {{ include.microcopy }}
       </p>
       {% endif %}
+      {% if include.show_email %}
+      <p class="text-xs md:text-sm text-white/90 mt-1">
+        ¿Prefieres escribir por correo con total discreción?
+        <a href="mailto:{{ site.data.site.contact.email }}?subject={{ include.email_subject | default: 'Consulta psicológica online' | url_encode | replace: '+', '%20' }}"
+          data-cta="{{ include.cta_location | default: 'cta-final' }}-email"
+          class="font-semibold text-white underline underline-offset-4 hover:text-white">
+          {{ site.data.site.contact.email }}
+        </a>
+      </p>
+      {% endif %}
     </div>
   </div>
 </section>

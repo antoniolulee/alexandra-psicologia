@@ -1,9 +1,8 @@
 ---
 layout: default
-title: "Blog de Psicología Perinatal, Duelo, Reproducción Asistida y Trauma | Alexandra Barroso"
-seo_title: "Blog de Psicología Perinatal, Duelo Gestacional, Fertilidad y EMDR | Alexandra Barroso"
-description: "Artículos clínicos y guías psicoeducativas sobre psicología perinatal, posparto, duelo gestacional,
-reproducción asistida, apego y terapia EMDR escritos por Alexandra Barroso, Psicóloga Clínica (PIR)."
+title: "Blog de Fertilidad, Perinatal y EMDR | Alexandra Barroso"
+seo_title: "Blog de Fertilidad, Perinatal y EMDR | Alexandra Barroso"
+description: "Artículos clínicos y guías psicoeducativas sobre fertilidad, reproducción asistida (FIV), psicología perinatal, duelo gestacional y terapia EMDR por Alexandra Barroso (PIR)."
 ---
 
 <!-- Blog Header -->
@@ -18,11 +17,10 @@ reproducción asistida, apego y terapia EMDR escritos por Alexandra Barroso, Psi
         Divulgación Clínica E-E-A-T · Salud Mental de la Mujer
       </span>
       <h1 class="font-heading text-4xl md:text-5xl text-text dark:text-dark-text leading-heading tracking-heading mb-4">
-        Blog de Psicología Perinatal, Trauma y Salud de la Mujer
+        Blog de Psicología Perinatal, Fertilidad y Trauma
       </h1>
       <p class="text-lg text-text-muted dark:text-dark-text-muted leading-relaxed">
-        Guías clínicas y herramientas basadas en evidencia sobre embarazo, posparto, duelo gestacional, reproducción
-        asistida, apego, terapia EMDR y salud emocional en el extranjero, escritas por Alexandra Barroso (Psicóloga Clínica vía PIR).
+        Guías clínicas y herramientas basadas en evidencia sobre fertilidad, reproducción asistida (FIV), embarazo, posparto, duelo gestacional, apego, terapia EMDR y salud emocional en el extranjero, escritas por Alexandra Barroso (Psicóloga Clínica vía PIR).
       </p>
     </div>
 
@@ -41,6 +39,9 @@ reproducción asistida, apego y terapia EMDR escritos por Alexandra Barroso, Psi
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
       {% for post in site.posts %}
       {% assign post_cat_slug = post.categories.first | slugify %}
+      {% if post.tags contains 'infertilidad' or post.tags contains 'reproduccion-asistida' or post.tags contains 'fiv' %}
+      {% assign post_cat_slug = post_cat_slug | append: '|fertilidad-reproduccion-asistida' %}
+      {% endif %}
       {% include post-card.html post=post heading_tag="h2" excerpt_words=25 show_date=true show_footer=true
       filter_slug=post_cat_slug %}
       {% endfor %}

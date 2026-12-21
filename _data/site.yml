@@ -307,6 +307,8 @@ blog:
   categories:
     - slug: "all"
       label: "Todos los artículos"
+    - slug: "fertilidad-reproduccion-asistida"
+      label: "Fertilidad y Reproducción Asistida"
     - slug: "salud-perinatal"
       label: "Salud Perinatal y Posparto"
     - slug: "espanolas-en-el-extranjero"

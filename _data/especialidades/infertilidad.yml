@@ -4,9 +4,9 @@
 # ============================================
 
 seo:
-  title: "Psicóloga Infertilidad y Reproducción Asistida Online | Alexandra Barroso"
-  description: "Psicóloga Clínica (PIR) especialista en infertilidad y reproducción asistida online: FIV, betaespera y ovodonación. 1.ª valoración gratuita por WhatsApp."
-  breadcrumb: "Psicóloga Infertilidad y Reproducción Asistida"
+  title: "Psicóloga Fertilidad, Infertilidad y FIV Online | PIR"
+  description: "Psicóloga Clínica (PIR) especialista en fertilidad, infertilidad y reproducción asistida online: FIV, betaespera y ovodonación. 1.ª valoración gratuita."
+  breadcrumb: "Psicóloga Fertilidad, Infertilidad y FIV"
   keywords:
     - "psicóloga infertilidad online"
     - "psicóloga fertilidad online"
@@ -111,15 +111,24 @@ prueba_social:
     - "Primera valoración gratuita de 15 min por WhatsApp o videollamada, compatible con horario europeo (CET / GMT)."
 
 articulos_relacionados:
-  - title: "El impacto psicológico de la reproducción asistida: cómo sostener tu salud mental en la FIV, la betaespera y el duelo genético"
+  - title: "El impacto psicológico de la reproducción asistida: FIV, betaespera y duelo genético"
     description: "Guía clínica sobre el desgaste emocional en FIV, ansiedad en la betaespera, fallos de implantación y duelo genético en ovodonación."
     url: "/blog/impacto-psicologico-reproduccion-asistida-fiv/"
-  - title: "Duelo perinatal y gestacional: cómo transitar la pérdida de un bebé y validar el dolor que nadie nombra"
-    description: "Recursos clínicos para afrontar pérdidas gestacionales tras tratamientos de reproducción asistida."
-    url: "/blog/duelo-perinatal-gestacional-fases-apoyo/"
-  - title: "Fallos de implantación de repetición y embarazos bioquímicos: cómo sanar el trauma acumulativo en FIV"
+  - title: "Ansiedad en la betaespera: cómo sobrellevar los 12 días sin obsesionarte con los síntomas"
+    description: "Por qué la progesterona imita síntomas de embarazo y qué herramientas clínicas reducen la hipervigilancia y la rumiación."
+    url: "/blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/"
+  - title: "Duelo genético en ovodonación: epigenética, vínculo materno y cómo contarlo"
+    description: "Cómo elaborar la renuncia a la carga genética propia, qué demuestra la epigenética y pautas clínicas sobre la revelación de orígenes."
+    url: "/blog/duelo-genetico-ovodonacion-epigenetica-vinculo/"
+  - title: "Fallos de implantación de repetición y embarazos bioquímicos: trauma acumulativo en FIV"
     description: "Por qué cada beta negativa y embarazo bioquímico dejan huella traumática y cómo sostener tu salud mental entre ciclos."
     url: "/blog/fallos-implantacion-embarazos-bioquimicos-trauma/"
+  - title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España)"
+    description: "Claves clínicas para sostener la betaespera, los viajes médicos y el silencio laboral lejos de tu red familiar."
+    url: "/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/"
+  - title: "Duelo perinatal y gestacional: cómo transitar la pérdida y validar el dolor que nadie nombra"
+    description: "Recursos clínicos para afrontar pérdidas gestacionales tras tratamientos de reproducción asistida."
+    url: "/blog/duelo-perinatal-gestacional-fases-apoyo/"
 
 faq:
   title: "Preguntas Frecuentes sobre Apoyo Psicológico en Infertilidad"

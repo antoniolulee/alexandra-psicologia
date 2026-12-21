@@ -264,11 +264,22 @@
               <span>← Volver a empezar</span>
             </button>
 
-            <a :href="whatsappUrl()" target="_blank" rel="noopener noreferrer" data-cta="autoevaluacion"
-              class="min-h-[48px] inline-flex items-center justify-center gap-3 px-7 py-3.5 bg-primary dark:bg-dark-primary text-white dark:text-dark-secondary text-sm font-bold tracking-wide uppercase rounded-md hover:bg-primary-hover dark:hover:bg-dark-primary-hover transition-all duration-300 shadow-sm hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:focus-visible:outline-dark-primary">
-              {% include icons/whatsapp.svg class="w-5 h-5 flex-shrink-0" %}
-              <span>{{ site.data.site.cta_text }}</span>
-            </a>
+            <div class="flex flex-col items-center sm:items-center gap-2">
+              <a :href="whatsappUrl()" target="_blank" rel="noopener noreferrer" data-cta="autoevaluacion"
+                class="min-h-[48px] inline-flex items-center justify-center gap-3 px-7 py-3.5 bg-primary dark:bg-dark-primary text-white dark:text-dark-secondary text-sm font-bold tracking-wide uppercase rounded-md hover:bg-primary-hover dark:hover:bg-dark-primary-hover transition-all duration-300 shadow-sm hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:focus-visible:outline-dark-primary">
+                {% include icons/whatsapp.svg class="w-5 h-5 flex-shrink-0" %}
+                <span>{{ site.data.site.cta_text }}</span>
+              </a>
+              <p x-show="answers.etapa === 'infertilidad'" x-cloak
+                class="text-xs text-text-muted dark:text-dark-text-muted">
+                ¿Prefieres escribir por correo?
+                <a href="mailto:{{ site.data.site.contact.email }}?subject={{ 'Orientación clínica: Fertilidad y Reproducción Asistida' | url_encode | replace: '+', '%20' }}"
+                  data-cta="autoevaluacion-email"
+                  class="font-medium text-primary dark:text-dark-primary underline underline-offset-4 hover:opacity-70">
+                  {{ site.data.site.contact.email }}
+                </a>
+              </p>
+            </div>
           </div>
         </div>
 
@@ -294,6 +305,21 @@
         etapa: null,
         sintoma: null,
         interferencia: null
+      },
+      init: function () {
+        var allowedEtapas = ['perinatal', 'infertilidad', 'duelo_perinatal', 'trauma_apego', 'extranjero'];
+        var etapaParam = null;
+        try {
+          var searchParams = new URLSearchParams(window.location.search);
+          etapaParam = searchParams.get('etapa');
+          if (!etapaParam && window.location.hash && window.location.hash.indexOf('?') !== -1) {
+            var hashQuery = window.location.hash.split('?')[1];
+            etapaParam = new URLSearchParams(hashQuery).get('etapa');
+          }
+        } catch (e) { }
+        if (etapaParam && allowedEtapas.indexOf(etapaParam) !== -1) {
+          this.answers.etapa = etapaParam;
+        }
       },
       selectOption: function (key, value) {
         this.answers[key] = value;

@@ -2,7 +2,7 @@
 {% assign card_heading = include.heading_tag | default: "h3" %}
 {% assign card_words = include.excerpt_words | default: 20 %}
 <article
-  {% if include.filter_slug %}x-show="activeCat === 'all' || activeCat === '{{ include.filter_slug }}'"{% endif %}
+  {% if include.filter_slug %}x-show="activeCat === 'all' || '{{ include.filter_slug }}'.split('|').includes(activeCat)"{% endif %}
   class="group bg-white dark:bg-dark-secondary {% if include.show_footer %}rounded-xl{% else %}rounded-lg{% endif %} overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-border dark:border-dark-border">
 
   <!-- Image -->

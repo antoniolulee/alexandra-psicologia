@@ -3,14 +3,15 @@
 <script defer src="/assets/js/alpine-collapse.min.js"></script>
 <script defer src="/assets/js/alpine.min.js"></script>
 
-<!-- Medición de conversiones WhatsApp (solo envía si GA4 está cargado tras consentimiento) -->
+<!-- Medición de conversiones WhatsApp y Email (solo envía si GA4 está cargado tras consentimiento) -->
 <script>
   document.addEventListener('click', function (event) {
-    var link = event.target.closest && event.target.closest('a[href*="wa.me/"]');
+    var link = event.target.closest && event.target.closest('a[href*="wa.me/"], a[href^="mailto:"]');
     if (!link || typeof window.gtag !== 'function') return;
+    var isEmail = link.getAttribute('href').indexOf('mailto:') === 0;
     window.gtag('event', 'generate_lead', {
-      method: 'whatsapp',
-      cta_location: link.getAttribute('data-cta') || 'sin-etiqueta',
+      method: isEmail ? 'email' : 'whatsapp',
+      cta_location: link.getAttribute('data-cta') || (isEmail ? 'email-sin-etiqueta' : 'sin-etiqueta'),
       page_path: window.location.pathname
     });
   }, { capture: true });

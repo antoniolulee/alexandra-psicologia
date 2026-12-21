@@ -52,6 +52,16 @@ layout: default
             <span class="w-2 h-2 rounded-full bg-[#25D366] flex-shrink-0" aria-hidden="true"></span>
             <span>{{ hero_microcopy }}</span>
           </p>
+          {% if page.data_key == 'infertilidad' %}
+          <p class="text-xs md:text-sm text-text-muted dark:text-dark-text-muted">
+            ¿Prefieres escribir por correo?
+            <a href="mailto:{{ site.data.site.contact.email }}?subject={{ 'Consulta fertilidad y reproducción asistida' | url_encode | replace: '+', '%20' }}"
+              data-cta="landing-hero-email"
+              class="font-medium text-primary dark:text-dark-primary underline underline-offset-4 hover:opacity-70">
+              {{ site.data.site.contact.email }}
+            </a>
+          </p>
+          {% endif %}
         </div>
       </div>
 
@@ -154,6 +164,18 @@ layout: default
     </div>
 
     <!-- CTA Intermedio de Conversión Suave -->
+    {% assign eval_href = "/#autoevaluacion" %}
+    {% if page.data_key == 'infertilidad' %}
+    {% assign eval_href = "/?etapa=infertilidad#autoevaluacion" %}
+    {% elsif page.data_key == 'psicologia-perinatal' %}
+    {% assign eval_href = "/?etapa=perinatal#autoevaluacion" %}
+    {% elsif page.data_key == 'duelo-gestacional' %}
+    {% assign eval_href = "/?etapa=duelo_perinatal#autoevaluacion" %}
+    {% elsif page.data_key contains 'extranjero' or page.data_key contains 'londres' or page.data_key contains 'berlin' or page.data_key contains 'francia' or page.data_key contains 'paises-bajos' or page.data_key contains 'suiza' %}
+    {% assign eval_href = "/?etapa=extranjero#autoevaluacion" %}
+    {% elsif page.data_key == 'terapia-emdr' or page.data_key == 'trauma-apego' or page.data_key == 'duelo' %}
+    {% assign eval_href = "/?etapa=trauma_apego#autoevaluacion" %}
+    {% endif %}
     <div
       class="mt-12 max-w-4xl mx-auto bg-white dark:bg-dark-secondary-alt border border-primary/20 dark:border-dark-primary/30 rounded-xl p-8 text-center shadow-sm">
       <h3 class="font-heading text-2xl md:text-3xl text-text dark:text-dark-text mb-3">
@@ -169,7 +191,7 @@ layout: default
         <span>{{ cta_label }}</span>
       </a>
       <div class="mt-4">
-        <a href="/#autoevaluacion"
+        <a href="{{ eval_href }}"
           class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 text-sm font-medium text-primary dark:text-dark-primary hover:underline">
           <span>¿No estás segura de si esta es el área que necesitas? Haz la orientación clínica de 1 min</span>
           <span aria-hidden="true">→</span>
@@ -343,8 +365,13 @@ layout: default
 <!-- ============================================ -->
 <!-- CTA FINAL SECTION -->
 <!-- ============================================ -->
+{% assign show_email_cta = false %}
+{% if page.data_key == 'infertilidad' %}
+{% assign show_email_cta = true %}
+{% endif %}
 {% include cta-final.html title=datos.cta_final.title subtitle=datos.cta_final.subtitle cta_label=cta_label
-wa_msg=wa_msg microcopy=hero_microcopy cta_location="landing-cta-final" %}
+wa_msg=wa_msg microcopy=hero_microcopy cta_location="landing-cta-final" show_email=show_email_cta
+email_subject=datos.seo.breadcrumb %}
 
 <!-- BreadcrumbList JSON-LD -->
 <script type="application/ld+json">
@@ -362,6 +389,55 @@ wa_msg=wa_msg microcopy=hero_microcopy cta_location="landing-cta-final" %}
     "name": {{ datos.seo.breadcrumb | default: page.title | default: datos.hero.headline | jsonify }},
     "item": "{{ site.url | default: '' }}{{ page.url }}"
   }]
+}
+</script>
+
+<!-- Schema.org MedicalWebPage & PsychologicalTreatment (Especialidad) -->
+{% assign esp_area_served = datos.seo.area_served | default: site.data.seo.schema.areaServed %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "@id": "{{ site.url | default: '' }}{{ page.url }}#webpage",
+  "url": "{{ site.url | default: '' }}{{ page.url }}",
+  "name": {{ datos.seo.title | default: page.title | jsonify }},
+  "description": {{ datos.seo.description | default: site.data.seo.meta.description | jsonify }},
+  "inLanguage": "es",
+  {% if page.last_modified_at %}
+  "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+  "lastReviewed": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+  {% endif %}
+  "author": {
+    "@id": {{ site.data.seo.schema.person.id | jsonify }}
+  },
+  "reviewedBy": {
+    "@id": {{ site.data.seo.schema.person.id | jsonify }}
+  },
+  "publisher": {
+    "@id": {{ site.data.seo.schema.id | jsonify }}
+  },
+  "mainEntity": {
+    "@type": "PsychologicalTreatment",
+    "name": {{ datos.hero.headline_seo | default: datos.seo.breadcrumb | default: page.title | jsonify }},
+    "description": {{ datos.que_es.bluf | default: datos.seo.description | jsonify }},
+    "medicineSystem": "WesternConventional",
+    "relevantSpecialty": {
+      "@type": "MedicalSpecialty",
+      "name": "Clinical Psychology"
+    },
+    "provider": {
+      "@id": {{ site.data.seo.schema.id | jsonify }}
+    },
+    "availableChannel": {
+      "@type": "ServiceChannel",
+      "serviceUrl": "{{ site.url | default: '' }}{{ page.url }}",
+      "serviceLocation": {
+        "@type": "VirtualLocation",
+        "url": "{{ site.url | default: '' }}{{ page.url }}"
+      }
+    },
+    "areaServed": {{ esp_area_served | jsonify }}
+  }
 }
 </script>
 

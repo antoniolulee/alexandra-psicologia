@@ -103,6 +103,8 @@ layout: default
           </p>
           <div class="flex flex-wrap gap-4 text-sm font-medium">
             <a href="/sobre-mi/" class="text-primary dark:text-dark-primary hover:underline">Trayectoria PIR →</a>
+            <a href="/infertilidad/" class="text-primary dark:text-dark-primary hover:underline">Fertilidad e
+              Infertilidad →</a>
             <a href="/psicologia-perinatal/" class="text-primary dark:text-dark-primary hover:underline">Psicología
               Perinatal →</a>
             <a href="/terapia-emdr/" class="text-primary dark:text-dark-primary hover:underline">Terapia EMDR →</a>
@@ -114,21 +116,32 @@ layout: default
     <!-- CTA Section (Contextual por Clúster) -->
     {% assign ctas = site.data.site.blog.cluster_ctas %}
     {% assign cta_data = ctas.default %}
-    {% if page.tags contains "duelo-gestacional" or page.tags contains "duelo-perinatal" %}
-    {% assign cta_data = ctas.duelo %}
+    {% assign cta_key = "default" %}
+    {% if page.cta_cluster and ctas[page.cta_cluster] %}
+    {% assign cta_data = ctas[page.cta_cluster] %}
+    {% assign cta_key = page.cta_cluster %}
     {% elsif page.tags contains "infertilidad" %}
     {% assign cta_data = ctas.infertilidad %}
+    {% assign cta_key = "infertilidad" %}
+    {% elsif page.tags contains "duelo-gestacional" or page.tags contains "duelo-perinatal" %}
+    {% assign cta_data = ctas.duelo %}
+    {% assign cta_key = "duelo" %}
     {% elsif page.tags contains "parto-traumatico" %}
     {% assign cta_data = ctas.parto_emdr %}
+    {% assign cta_key = "parto_emdr" %}
     {% elsif page.categories contains "Españolas en el Extranjero" or page.tags contains "duelo-migratorio" %}
     {% assign cta_data = ctas.extranjero %}
+    {% assign cta_key = "extranjero" %}
     {% elsif page.categories contains "Salud Perinatal" %}
     {% assign cta_data = ctas.perinatal %}
+    {% assign cta_key = "perinatal" %}
     {% elsif page.categories contains "Relaciones" or page.tags contains "trauma-apego" %}
     {% assign cta_data = ctas.trauma_apego %}
+    {% assign cta_key = "trauma_apego" %}
     {% endif %}
 
     {% assign cta_wa_msg = "Hola Alexandra, he leído tu artículo '" | append: page.title | append: "' y me gustaría solicitar una primera valoración online." %}
+    {% assign cta_email_subject = "Consulta valoración online: " | append: page.title %}
 
     <div
       class="mt-12 text-center p-8 bg-primary/5 dark:bg-dark-primary/5 rounded-xl border border-primary/15 dark:border-dark-primary/15">
@@ -150,6 +163,16 @@ layout: default
           {{ cta_data.pilar_label }}
         </a>
       </div>
+      {% if cta_key == "infertilidad" %}
+      <p class="mt-4 text-xs sm:text-sm text-text-muted dark:text-dark-text-muted">
+        ¿Prefieres escribir por correo con total discreción?
+        <a href="mailto:{{ site.data.site.contact.email }}?subject={{ cta_email_subject | url_encode | replace: '+', '%20' }}"
+          data-cta="blog-final-email"
+          class="font-medium text-primary dark:text-dark-primary underline underline-offset-4 hover:opacity-70">
+          Escríbeme a {{ site.data.site.contact.email }}
+        </a>
+      </p>
+      {% endif %}
     </div>
 
   </div>
@@ -210,6 +233,7 @@ layout: default
   {% include faq-schema.html items=page.faq %}
 
   <!-- Schema.org BlogPosting & MedicalWebPage (E-E-A-T YMYL) -->
+  {% assign post_about_topics = page.about | default: page.categories %}
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -226,25 +250,25 @@ layout: default
   {% if page.image %}
   "image": "{{ site.url | default: '' }}{{ page.image }}",
   {% endif %}
+  {% if post_about_topics and post_about_topics.size > 0 %}
+  "about": [
+    {% for topic in post_about_topics %}
+    {
+      "@type": "Thing",
+      "name": {{ topic | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  {% endif %}
   "author": {
-    "@type": "Person",
-    "name": {{ site.data.site.identity.name | jsonify }},
-    "jobTitle": "Psicóloga Especialista en Psicología Clínica (vía PIR) · Colegiada CV-13539",
-    "url": "{{ site.url | default: '' }}/sobre-mi/",
-    "sameAs": {{ site.data.seo.schema.sameAs | jsonify }}
+    "@id": {{ site.data.seo.schema.person.id | jsonify }}
   },
   "reviewedBy": {
-    "@type": "Person",
-    "name": {{ site.data.site.identity.name | jsonify }},
-    "jobTitle": "Psicóloga Clínica Colegiada CV-13539"
+    "@id": {{ site.data.seo.schema.person.id | jsonify }}
   },
   "publisher": {
-    "@type": "Organization",
-    "name": {{ site.data.site.identity.name | jsonify }},
-    "url": "{{ site.url | default: '' }}/"
-  }
-  {% if page.seo_keywords %},
-  "keywords": {{ page.seo_keywords | join: ", " | jsonify }}
-  {% endif %}
+    "@id": {{ site.data.seo.schema.id | jsonify }}
+  }{% if page.seo_keywords and page.seo_keywords.size > 0 %},
+  "keywords": {{ page.seo_keywords | join: ", " | jsonify }}{% endif %}
 }
 </script>
