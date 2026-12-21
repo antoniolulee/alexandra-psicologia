@@ -101,7 +101,7 @@ Más allá del trabajo en sesión, estas cinco pautas clínicas suelen ofrecer u
 2. **Prepara un plan de cuidado para las ecografías:** Informa previamente al equipo de obstetricia de tu pérdida anterior para solicitar que confirmen el latido desde el primer instante, y decide con antelación si prefieres mirar la pantalla enseguida o esperar unos segundos.
 3. **Reduce la comprobación de forma gradual y compasiva:** Si notas que buscar síntomas en internet o revisar el baño cada veinte minutos dispara aún más tu angustia, pacta pausas cortas de regulación corporal (respiración lenta con exhalación prolongada o contacto con el suelo) antes de comprobar.
 4. **Distingue el duelo del presente con un gesto simbólico:** Reservar un pequeño espacio consciente para recordar al bebé anterior —escribirle una carta o encender una vela en una fecha significativa— ayuda a que la tristeza no tenga que irrumpir de forma constante para ser escuchada.
-5. **Pide acompañamiento clínico si el miedo te desborda:** Si el pánico impide dormir, te bloquea ante el seguimiento médico o te mantiene en una desconexión dolorosa durante semanas, una valoración psicológica especializada puede marcar una diferencia real en cómo atraviesas esta etapa.
+5. **Pide acompañamiento clínico si el miedo te desborda:** Si el pánico impide dormir, te bloquea ante el seguimiento médico, te mantiene en una desconexión dolorosa durante semanas o evoluciona hacia un [miedo intenso al parto (tocofobia)](/blog/tocofobia-panico-al-parto-causas-tratamiento/), una valoración psicológica especializada puede marcar una diferencia real en cómo atraviesas esta etapa.
 
 ---
 
