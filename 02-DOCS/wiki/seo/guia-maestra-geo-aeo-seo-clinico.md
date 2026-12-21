@@ -22,7 +22,7 @@ La psicología sanitaria pertenece a la categoría más sensible de búsqueda: *
    - Transmitir la realidad de la consulta clínica: cómo se siente el paciente, qué dinámicas surgen en sesión y qué obstáculos reales aparecen en el proceso terapéutico.
    - Prohibido el contenido teórico abstracto sin anclaje en la práctica psicoterapéutica cotidiana.
 2. **Expertise (Competencia Técnica Especializada):**
-   - Alexandra Barroso como Psicóloga General Sanitaria (colegiada oficial).
+   - Alexandra Barroso como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539).
    - Uso de terminología técnica precisa (CIE-11 / DSM-5) traducida inmediatamente a un lenguaje comprensible, pedagógico y empático.
    - Apoyo en modelos basados en evidencia: Terapia Cognitivo-Conductual de 3.ª generación, EMDR, Teoría del Apego y enfoque neuroafirmativo.
 3. **Authoritativeness (Autoridad Reconocida):**
@@ -136,7 +136,7 @@ Cuando se instancien los 3 subagentes de contenido, operarán bajo las siguiente
 
 Antes de considerar listo un post para merge en `_posts/`, debe validar cada uno de estos ítems:
 
-- [ ] **E-E-A-T y Autoría:** Atribuido explícitamente a Alexandra Barroso con mención de su perfil profesional de Psicóloga General Sanitaria.
+- [ ] **E-E-A-T y Autoría:** Atribuido explícitamente a Alexandra Barroso con mención de su perfil profesional de Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539).
 - [ ] **Aviso Sanitario:** Bloque de disclaimer legal sanitario y teléfonos de crisis (024, 717 003 717, 112) presente al final del post.
 - [ ] **GEO / AEO (Citabilidad):** Primer párrafo tras cada `##` redactado en estilo BLUF (directo, autónomo, 45-65 palabras, sin muletillas).
 - [ ] **Elementos Estructurados:** Al menos una tabla comparativa en Markdown o lista analítica estructurada.

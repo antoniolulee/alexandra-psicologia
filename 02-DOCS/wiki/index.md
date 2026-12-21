@@ -28,6 +28,7 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | Estrategia SEO Españolas en Europa (Londres/Berlín) | `02-DOCS/wiki/seo/estrategia-captacion-espanolas-europa.md` | Estrategia 100% orgánica (sin SEM), arquitectura `hreflang`/`areaServed`, 3 landings internacionales y hoja de ruta editorial expat |
 | Plan de Autoridad Externa (Off-Page y Derivación) | `02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md` | Hoja de ruta de 90 días de backlinks E-E-A-T, directorios (COPCV, EMDR España, GBP Valencia, Europa), red de derivación B2B2C con plantillas y Digital PR |
 | Kit Fase 1 — Textos Autoridad Externa | `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md` | Textos listos para copiar y pegar en Google Business Profile (Valencia/Online), directorios sanitarios/expat y perfil + 4 posts de LinkedIn |
+| Plan Inbound SEO + GEO/AEO Fertilidad | `02-DOCS/wiki/seo/plan-inbound-seo-geo-fertilidad.md` | Estudio de palabras clave, análisis competitivo (Valencia y España), auditoría técnica y hoja de ruta SEO + IA para psicología de la fertilidad |
 
 ## Subagentes Especializados (Antigravity & Workspace)
 | Subagente | Definición Persistente | Rol y Misión |
@@ -62,3 +63,4 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | FTD Cierre Top 10 Salud Perinatal | `02-DOCS/wiki/ftd/articulos-cierre-top10-perinatal.md` | Producción, optimización GEO/AEO, imágenes `1200x675` WebP y auditoría deontológica de los 3 artículos finales del Top 10 perinatal (duelo desautorizado 1.er trimestre, IVET y matrescencia) |
 | FTD Ola 2 Europa (Francia y Países Bajos) | `02-DOCS/wiki/ftd/ola-2-europa-francia-paises-bajos.md` | Creación y auditoría de landings geo-específicas `/psicologa-espanola-francia/` y `/psicologa-espanola-paises-bajos/`, `areaServed` y enlazado europeo |
 | FTD Captación Perfil Privado (Suiza, Reembolso PIR y LinkedIn) | `02-DOCS/wiki/ftd/captacion-perfil-privado-suiza-linkedin.md` | Landing `/psicologa-espanola-suiza/`, FAQs de factura sanitaria PIR para seguros de reembolso y rediseño LinkedIn *silent buyers* + B2B2C satélite |
+| FTD Plan Inbound SEO + GEO/AEO Fertilidad | `02-DOCS/wiki/ftd/plan-inbound-seo-geo-fertilidad.md` | Plan inbound fertilidad, remediación Schema.org `@graph`, fix CTA/enlazado, `llms.txt`, CRO (`?etapa=infertilidad`, `mailto:` GA4) y publicación de 2 satélites (betaespera y duelo genético/ovodonación) |
