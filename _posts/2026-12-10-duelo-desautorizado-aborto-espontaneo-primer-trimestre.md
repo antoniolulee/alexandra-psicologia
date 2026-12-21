@@ -1,7 +1,7 @@
 ---
 title: "Duelo desautorizado: por qué duele tanto un aborto espontáneo en el primer trimestre"
 seo_title: "Duelo Desautorizado en Aborto del 1.er Trimestre | PIR"
-seo_description: "¿Sientes que nadie entiende tu dolor tras un aborto espontáneo en el primer trimestre? Comprende el duelo desautorizado y cómo sanar con psicología perinatal."
+seo_description: "¿Sientes que minimizan tu aborto espontáneo del primer trimestre? Comprende el duelo desautorizado y cómo transitarlo con apoyo de psicología perinatal."
 seo_keywords:
   - "duelo desautorizado"
   - "aborto espontáneo primer trimestre"
@@ -90,7 +90,7 @@ Cuidar una pérdida invisible implica ofrecerte de forma consciente el reconocim
 4. **Respeta el ritmo distinto de tu pareja:** Cada miembro de la pareja procesa el duelo a su manera; mientras una persona necesita hablar y llorar, la otra puede refugiarse en el hacer o en el silencio. Entender estas diferencias evita conflictos añadidos en un momento de fragilidad.
 5. **Anticipa las fechas sensibles:** La llegada de la siguiente menstruación, el aniversario de la ecografía o la fecha probable de parto suelen reactivar la tristeza. Planificar esos días con calma y apoyo reduce el desbordamiento.
 
-Del mismo modo que ocurre en otros duelos silenciados —como la [interrupción voluntaria del embarazo por motivos médicos (IVET) y su duelo asociado](/blog/interrupcion-embarazo-motivos-medicos-ivet-duelo/)—, pedir ayuda psicológica no significa que estés «atascada» ni que tu reacción sea patológica, sino que eliges no sostener en soledad un dolor complejo. También resulta especialmente preventivo si en el futuro deseas volver a gestar y temes enfrentarte a un [embarazo arcoíris marcado por el miedo y la hipervigilancia tras una pérdida](/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/).
+Del mismo modo que ocurre en otros duelos silenciados —como la [interrupción voluntaria del embarazo por motivos médicos (IVET) y su duelo asociado](/blog/interrupcion-embarazo-motivos-medicos-ivet-duelo/)—, pedir ayuda psicológica no significa que estés «atascada» ni que tu reacción sea patológica, sino que eliges no sostener en soledad un dolor complejo. También resulta especialmente preventivo si en el futuro deseas volver a gestar y temes enfrentarte a un [embarazo arcoíris marcado por el miedo y la hipervigilancia tras una pérdida](/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/), o si necesitas un acompañamiento más amplio desde mi servicio de [terapia de duelo online](/duelo/) cuando esta pérdida se suma a otras despedidas vitales.
 
 ### El puente hacia la terapia EMDR cuando la pérdida deja trauma médico o ecográfico
 

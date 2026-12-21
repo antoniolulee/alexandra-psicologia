@@ -1,6 +1,6 @@
 ---
 title: "Miedo y ansiedad en el embarazo tras FIV o infertilidad: por qué el positivo no borra la alerta"
-seo_title: "Miedo en el Embarazo tras FIV e Infertilidad: Cómo Calmarlo"
+seo_title: "Miedo en Embarazo tras FIV e Infertilidad: Cómo Calmarlo"
 seo_description: "¿Miedo y ansiedad en el embarazo tras FIV o infertilidad? Guía clínica PIR sobre hipervigilancia, culpa por no disfrutar y pautas para recuperar calma."
 seo_keywords:
   - "miedo embarazo tras fiv"

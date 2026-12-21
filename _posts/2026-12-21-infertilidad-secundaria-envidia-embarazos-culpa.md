@@ -1,6 +1,6 @@
 ---
 title: "Infertilidad secundaria y envidia hacia otros embarazos: por qué no eres mala persona"
-seo_title: "Infertilidad Secundaria y Envidia de Embarazos: Culpa | PIR"
+seo_title: "Infertilidad Secundaria: Envidia de Embarazos y Culpa"
 seo_description: "¿Sufres infertilidad secundaria y sientes envidia o culpa ante otros embarazos? Guía clínica PIR para validar tu duelo y gestionar anuncios sin aislarte."
 seo_keywords:
   - "infertilidad secundaria psicologia"

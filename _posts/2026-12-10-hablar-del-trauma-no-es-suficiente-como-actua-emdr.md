@@ -1,7 +1,7 @@
 ---
 title: "Por qué hablar del trauma en terapia a veces no es suficiente (y cómo actúa el EMDR en la memoria emocional)"
 seo_title: "Por Qué Hablar del Trauma No Basta y Cómo Actúa EMDR | PIR"
-seo_description: "¿Entiendes racionalmente lo que te pasó pero tu cuerpo sigue reaccionando con angustia? Descubre por qué hablar no siempre basta y cómo actúa la terapia EMDR."
+seo_description: "¿Entiendes lo que viviste pero tu cuerpo sigue en alerta? Descubre por qué hablar no siempre basta ante el trauma y cómo actúa la terapia EMDR."
 seo_keywords:
   - "hablar del trauma no es suficiente"
   - "diferencia emdr y terapia cognitivo conductual"

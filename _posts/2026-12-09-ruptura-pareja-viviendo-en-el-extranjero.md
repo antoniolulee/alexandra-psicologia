@@ -1,7 +1,7 @@
 ---
 title: "Ruptura y crisis de pareja viviendo en el extranjero: cómo reconstruir tu red emocional en otro país"
-seo_title: "Ruptura y Crisis de Pareja en el Extranjero | Alexandra Barroso"
-seo_description: "¿Atraviesas una ruptura o crisis de pareja en Londres, Berlín u otro país europeo? Guía clínica sobre apego, duelo relacional y cómo reconstruir tu red emocional."
+seo_title: "Ruptura de Pareja en el Extranjero: Duelo y Red Emocional"
+seo_description: "¿Ruptura o crisis de pareja en Londres, Berlín o Europa? Guía clínica sobre apego, duelo y cómo reconstruir tu red emocional en otro país."
 seo_keywords:
   - "ruptura pareja viviendo en el extranjero"
   - "crisis de pareja en el extranjero"
@@ -11,6 +11,7 @@ seo_keywords:
   - "pareja intercultural crisis idioma"
   - "apego ansioso pareja extranjero"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/ruptura-pareja-viviendo-en-el-extranjero/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, trauma-apego, duelo, psicologa-espanola-extranjero, psicologa-espanola-berlin]

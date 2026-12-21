@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo funciona la terapia EMDR online para adultos? Fases, estimulación bilateral y eficacia clínica"
 seo_title: "Cómo Funciona la Terapia EMDR Online en Adultos | PIR"
-seo_description: "¿Dudas si el EMDR por videollamada funciona igual que presencial? Conoce las 8 fases, cómo se aplica la estimulación bilateral online y qué esperar en sesión."
+seo_description: "¿Dudas si el EMDR online es igual de eficaz? Conoce sus 8 fases, cómo se aplica la estimulación bilateral por videollamada y qué esperar en sesión."
 seo_keywords:
   - "terapia emdr online"
   - "como funciona terapia emdr online adultos"

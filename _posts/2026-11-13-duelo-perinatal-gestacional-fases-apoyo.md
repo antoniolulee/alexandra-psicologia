@@ -113,7 +113,7 @@ Cuando estas dos formas de doler no se traducen mutuamente, aparece una herida r
 
 ## Cuándo el dolor se convierte en duelo complicado o traumático: señales de alerta clínica
 
-Hablamos de **duelo perinatal complicado o traumático** cuando, transcurridos varios meses desde la pérdida, la intensidad del sufrimiento permanece inalterable, aparecen síntomas de estrés postraumático (flashbacks hospitalarios, pesadillas, hipervigilancia) o se bloquea por completo el funcionamiento cotidiano. En estos cuadros clínicos, la psicoterapia especializada y el reprocesamiento del trauma resultan fundamentales para desactivar la respuesta de alarma del sistema nervioso.
+Hablamos de **duelo perinatal complicado o traumático** cuando, transcurridos varios meses desde la pérdida, la intensidad del sufrimiento permanece inalterable, aparecen síntomas de estrés postraumático (flashbacks hospitalarios, pesadillas, hipervigilancia) o se bloquea por completo el funcionamiento cotidiano. En estos cuadros clínicos, la [psicoterapia para duelo complejo y traumático](/duelo/) y el reprocesamiento del trauma resultan fundamentales para desactivar la respuesta de alarma del sistema nervioso.
 
 El duelo no es una enfermedad ni tiene una fecha de caducidad exacta, pero en ocasiones las circunstancias de la pérdida —como una urgencia obstétrica con riesgo vital, una mala comunicación médica, un parto sin vida prolongado o la falta absoluta de apoyo— hacen que el recuerdo quede atrapado en el cerebro emocional como un trauma activo.
 

@@ -118,7 +118,7 @@ La depresión posparto es un trastorno clínico altamente tratable cuando se int
 
 - **Psicoeducación y desculpabilización activa:** Comprender qué ocurre en tu cerebro puerperal reduce de inmediato el pánico a "estar volviéndote loca" y desmonta los pensamientos automáticos de insuficiencia materna.
 - **Reorganización cognitiva y red de apoyo:** Identificamos las creencias rígidas de autoexigencia y diseñamos límites concretos con la pareja y la familia para garantizar ventanas reales de descanso y descarga mental.
-- **Reprocesamiento del trauma obstétrico:** Cuando la depresión posparto viene precedida de un [parto traumático o secuelas de violencia obstétrica](/blog/parto-traumatico-tept-posparto-terapia-emdr/) o se acompaña de [pensamientos intrusivos en el posparto](/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/), integramos la [terapia EMDR online](/terapia-emdr/) para desensibilizar las escenas traumáticas bloqueadas en el sistema nervioso.
+- **Reprocesamiento del trauma obstétrico:** Cuando la depresión posparto viene precedida de un [parto traumático o secuelas de violencia obstétrica](/blog/parto-traumatico-tept-posparto-terapia-emdr/), de una [tocofobia o miedo extremo al parto](/blog/tocofobia-panico-al-parto-causas-tratamiento/) no tratada en la gestación o se acompaña de [pensamientos intrusivos en el posparto](/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/), integramos la [terapia EMDR online](/terapia-emdr/) para desensibilizar las escenas traumáticas bloqueadas en el sistema nervioso.
 - **Trabajo coordinado cuando es necesario:** Si la intensidad clínica requiere valorar apoyo farmacológico compatible con la lactancia materna, coordinamos la atención con psiquiatría perinatal de referencia.
 
 ---

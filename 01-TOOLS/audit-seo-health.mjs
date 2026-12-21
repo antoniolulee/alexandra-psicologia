@@ -53,7 +53,16 @@ const PRIORITY_PATHS = [
   '/duelo-gestacional/',
   '/blog/duelo-perinatal-gestacional-fases-apoyo/',
   '/blog/baja-maternal-14-semanas-suiza-culpa-posparto/',
-  '/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/'
+  '/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/',
+  '/infertilidad/',
+  '/sobre-mi/',
+  '/trauma-apego/',
+  '/duelo/',
+  '/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/',
+  '/blog/matrescencia-crisis-identidad-posparto-duelo/',
+  '/blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/',
+  '/blog/ruptura-pareja-viviendo-en-el-extranjero/',
+  '/blog/fallos-implantacion-embarazos-bioquimicos-trauma/'
 ];
 
 if (!fs.existsSync(siteDir)) {

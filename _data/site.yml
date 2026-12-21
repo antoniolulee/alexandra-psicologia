@@ -25,7 +25,7 @@ contact:
 # ============================================
 nav:
   - text: "Sobre Mí"
-    url: "/#sobre-mi"
+    url: "/sobre-mi/"
   - text: "Especialidades"
     url: "/#especialidades"
   - text: "Cómo funciona"

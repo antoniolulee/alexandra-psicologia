@@ -1,7 +1,7 @@
 ---
 title: "Trauma con 't minúscula' y trauma relacional acumulativo: señales cotidianas que normalizamos en la vida adulta"
 seo_title: "Trauma con 't Minúscula' y Relacional: Señales y EMDR"
-seo_description: "¿Crees que tu infancia fue 'normal' pero vives en hiperalerta, autoexigencia o culpa? Qué es el trauma con t minúscula o relacional y cómo sanarlo con EMDR."
+seo_description: "¿Crees que tu infancia fue 'normal' pero vives en alerta o culpa? Qué es el trauma con t minúscula o relacional y cómo abordarlo con terapia EMDR."
 seo_keywords:
   - "trauma con t minuscula"
   - "trauma relacional acumulativo"
@@ -100,7 +100,7 @@ Es habitual llegar a consulta habiendo entendido racionalmente toda tu historia 
 
 En mi práctica clínica online estructuramos el trabajo sin prisas ni protocolos rígidos en cuatro pilares:
 
-1. **Formulación del apego sin juicios culpabilizadores:** Comprendemos qué faltó en tu historia emocional sin exigirte romper con tu familia ni buscar villanos; entender que tus padres tenían sus propias limitaciones es compatible con validar lo que a ti te dolió.
+1. **Formulación del apego sin juicios culpabilizadores:** Comprendemos qué faltó en tu historia emocional sin exigirte romper con tu familia ni buscar villanos; entender que tus padres tenían sus propias limitaciones es compatible con validar lo que a ti te dolió. A veces, nombrar esa carencia abre una tristeza legítima que también puede acompañarse desde la [terapia de duelo online](/duelo/) para despedir el vínculo que necesitaste y no pudo ser.
 2. **Estabilización y regulación somática:** Antes de reprocesar memorias tempranas, ampliamos tu ventana de tolerancia con recursos fisiológicos y un trabajo respetuoso hacia tus partes autoexigentes o complacientes.
 3. **Acceso a escenas nucleares y creencias raíz:** A partir de bloqueos actuales, localizamos los recuerdos representativos donde se instalaron creencias limitantes como *"molesto si pido ayuda"*, *"solo me quieren si soy perfecta"* o *"lo que siento no importa"*.
 4. **Reprocesamiento mediante estimulación bilateral:** Puedes conocer el proceso técnico detallado en [cómo funciona la terapia EMDR online para adultos](/blog/como-funciona-terapia-emdr-online-adultos/). A través de estimulación bilateral adaptada al formato online, ayudamos al cerebro a integrar esas experiencias para que tu cuerpo deje de reaccionar hoy como si aún necesitaras hiperadaptarte para estar a salvo.

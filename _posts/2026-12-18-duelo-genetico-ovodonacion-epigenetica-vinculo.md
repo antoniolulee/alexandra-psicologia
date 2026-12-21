@@ -1,7 +1,7 @@
 ---
 title: "Duelo genético en ovodonación: qué es, papel de la epigenética y cómo contarlo"
 seo_title: "Duelo Genético en Ovodonación: Epigenética y Vínculo | PIR"
-seo_description: "¿Te han propuesto ovodonación o adopción de embriones? Comprende el duelo genético, qué dice la epigenética materna sobre el vínculo y cómo contarlo a tu hijo."
+seo_description: "¿Te proponen ovodonación o adopción de embriones? Comprende el duelo genético, el papel de la epigenética materna en el vínculo y cómo contarlo."
 seo_keywords:
   - "duelo genetico"
   - "duelo genetico ovodonacion"
@@ -55,7 +55,7 @@ A diferencia de otras pérdidas, el duelo genético es un **duelo simbólico e i
 
 En consulta utilizo la **metáfora del mapa cambiado de ruta**. Cuando llevas años planeando un viaje hacia un destino que amas profundamente y te informan de que el puente habitual está cerrado, necesitas detenerte a asimilar la frustración antes de tomar el camino alternativo. Si te obligas a arrancar en automático sin despedir la primera ruta, el enfado y la sensación de pérdida viajan contigo en el asiento de atrás. Permitirte llorar tus óvulos propios no te aleja de tu futuro hijo: limpia el espacio emocional para recibirlo.
 
-Este proceso suele solaparse con el desgaste acumulado de ciclos previos; si vienes de transferencias sin éxito, también puede ayudarte leer sobre el [trauma acumulativo tras fallos de implantación y embarazos bioquímicos](/blog/fallos-implantacion-embarazos-bioquimicos-trauma/) y sobre el [impacto psicológico global de la reproducción asistida](/blog/impacto-psicologico-reproduccion-asistida-fiv/).
+Este proceso suele solaparse con el desgaste acumulado de ciclos previos; si vienes de transferencias sin éxito, también puede ayudarte leer sobre el [trauma acumulativo tras fallos de implantación y embarazos bioquímicos](/blog/fallos-implantacion-embarazos-bioquimicos-trauma/) y sobre el [impacto psicológico global de la reproducción asistida](/blog/impacto-psicologico-reproduccion-asistida-fiv/). Si además necesitas un espacio clínico para elaborar pérdidas simbólicas o acumuladas a tu ritmo, puedes conocer mi enfoque en [terapia de duelo online](/duelo/).
 
 ---
 

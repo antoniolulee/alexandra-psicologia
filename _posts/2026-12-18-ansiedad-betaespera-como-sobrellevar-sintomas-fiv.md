@@ -1,7 +1,7 @@
 ---
 title: "Ansiedad en la betaespera: cómo sobrellevar los 12 días sin obsesionarte con los síntomas"
 seo_title: "Ansiedad en la Betaespera: Cómo Sobrellevar los Síntomas"
-seo_description: "¿Vives la betaespera con hipervigilancia de síntomas, insomnio o miedo al test? Guía clínica PIR con herramientas basadas en evidencia para regular la ansiedad."
+seo_description: "¿Vives la betaespera con obsesión por los síntomas o miedo al test? Guía clínica con pautas basadas en evidencia para regular la ansiedad y descansar."
 seo_keywords:
   - "ansiedad betaespera"
   - "como sobrellevar la betaespera"

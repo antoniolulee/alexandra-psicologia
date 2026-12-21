@@ -1,7 +1,7 @@
 ---
 title: "Embarazo arcoíris: cómo gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida gestacional"
-seo_title: "Embarazo Arcoíris: Miedo e Hipervigilancia tras Pérdida"
-seo_description: "¿Vives un embarazo arcoíris con miedo constante, pánico antes de cada ecografía y culpa por no disfrutar? Guía clínica PIR y EMDR para sostener esta etapa."
+seo_title: "Embarazo Arcoíris: Cómo Calmar el Miedo tras una Pérdida"
+seo_description: "¿Miedo en tu embarazo arcoíris antes de cada ecografía y culpa por no disfrutar? Claves clínicas para regular la alerta y acompañarte online."
 seo_keywords:
   - "embarazo arcoiris miedo"
   - "hipervigilancia embarazo tras aborto"
@@ -54,6 +54,8 @@ En consulta clínica, esta hipervigilancia suele expresarse a través de conduct
 2. **Pánico anticipatorio antes de cada ecografía:** Insomnio los días previos, taquicardia en la sala de espera, dificultad para mirar la pantalla y sensación de bloqueo hasta escuchar de forma explícita que hay latido.
 3. **Escrutinio constante de los síntomas físicos:** Interpretar cualquier disminución puntual de las náuseas, la tensión mamaria o el cansancio como señal inequívoca de que algo va mal, y sentir alivio solo cuando aparecen molestias.
 4. **Aplazamiento de cualquier hito visible:** Retrasar el anuncio a la familia, evitar comprar ropa o preparar la habitación por miedo supersticioso o emocional a *"llamar a la mala suerte"*.
+
+A medida que avanza la gestación o se acerca el parto, esa misma hipervigilancia protectora puede expresarse también en forma de imágenes mentales súbitas y angustiantes que no reflejan ningún deseo real de daño. Si te ocurre, comprender los [pensamientos intrusivos en el posparto y el miedo a hacer daño al bebé](/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/) ayuda a diferenciar una señal de ansiedad de un riesgo real.
 
 ---
 

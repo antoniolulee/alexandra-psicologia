@@ -1,7 +1,7 @@
 ---
 title: "Fallos de implantación de repetición y embarazos bioquímicos: cómo sanar el trauma acumulativo en FIV"
-seo_title: "Fallos de Implantación y Bioquímicos en FIV: Trauma | PIR"
-seo_description: "¿Has vivido fallos de implantación de repetición o embarazos bioquímicos en FIV? Comprende el duelo desautorizado y cómo sanar el trauma acumulativo con EMDR."
+seo_title: "Fallos de Implantación y Bioquímicos en FIV: Cómo Sanar"
+seo_description: "¿Vives fallos de implantación o embarazos bioquímicos en FIV? Comprende el duelo desautorizado y cómo abordar el trauma acumulativo con EMDR."
 seo_keywords:
   - "fallos de implantacion de repeticion psicologia"
   - "embarazo bioquimico duelo emocional"
@@ -11,7 +11,7 @@ seo_keywords:
   - "terapia emdr infertilidad"
   - "psicologa perinatal online"
 date: 2026-12-09
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 permalink: /blog/fallos-implantacion-embarazos-bioquimicos-trauma/
 categories: [Salud Perinatal]
 tags: [infertilidad, duelo-gestacional, terapia-emdr, psicologia-perinatal, fiv]

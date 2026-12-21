@@ -1,7 +1,7 @@
 ---
 title: "Matrescencia y crisis de identidad en el posparto: cómo transitar el duelo por la mujer que eras antes de ser madre"
-seo_title: "Matrescencia y Crisis de Identidad en el Posparto | PIR"
-seo_description: "¿No te reconoces tras ser madre? Qué es la matrescencia, cómo vivir la crisis de identidad posparto sin culpa y cuándo buscar psicóloga perinatal online."
+seo_title: "Matrescencia: Crisis de Identidad en el Posparto (Guía)"
+seo_description: "¿No te reconoces tras ser madre? Qué es la matrescencia, cómo transitar el duelo identitario sin culpa y cuándo buscar apoyo perinatal online."
 seo_keywords:
   - "matrescencia"
   - "crisis de identidad posparto"
@@ -11,6 +11,7 @@ seo_keywords:
   - "ambivalencia materna posparto"
   - "identidad materna y neuroplasticidad"
 date: 2026-12-10
+last_modified_at: 2026-12-22
 permalink: /blog/matrescencia-crisis-identidad-posparto-duelo/
 categories: [Salud Perinatal]
 tags: [matrescencia, posparto, psicologia-perinatal, identidad-materna, terapia-emdr]

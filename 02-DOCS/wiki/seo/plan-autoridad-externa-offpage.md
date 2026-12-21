@@ -30,6 +30,13 @@ Según [auditoria-search-console-2026-12-10.md](file:///Users/antoniolu/Document
 - **Coherencia de Entidad (NAP + Credenciales):** En todos los perfiles externos usar siempre la misma firma canónica:
   > **Alexandra Barroso** — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) · Terapeuta EMDR acreditada · `https://alexandrabarroso.com` · `contacto@alexandrabarroso.com` · Valencia (Atención 100 % Online en España y Europa).
 
+### Actualización 2026-12-22 (Auditoría Profunda GSC y Estado Doctoralia)
+Según la verificación en vivo de [auditoria-search-console-profunda-2026-12-22.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/auditoria-search-console-profunda-2026-12-22.md):
+- **Enlaces externos verificados en GSC:** **`0`** (*No data* en *top linked pages*, *top linking sites* y *top linking text*). Este dato confirma que la autoridad externa sigue siendo el cuello de botella principal para sacar a `/terapia-emdr/` (pos. `60,0`), `/duelo/` (pos. `37,8`) y `/psicologia-perinatal/` (pos. `36,2`) de las páginas 4–6.
+- **Enlaces internos indexados en GSC:** **`103`** repartidos solo en 10 URLs (`/infertilidad/`, `/sobre-mi/` y `/trauma-apego/` aparecen aún como `Discovered - currently not indexed`, último rastreo `N/A`, aunque en `_site/` local sí están enlazadas y en `sitemap.xml`).
+- **Vigilancia de marca:** `alexandra barroso` pasó de pos. **`1,0` → `5,8`** (`18` imp, `4` clics, `22,2 %` CTR en 28d). Reforzar señales de entidad (`sobre-mi`, COPCV, EMDR España, Doctoralia, LinkedIn) es prioritario.
+- **Estado verificado de Doctoralia (`2026-12-22`):** `https://www.doctoralia.es/perfil/alexandra-barroso-diaz` devuelve actualmente **`301 → /psicologo/valencia`** (sigue en moderación). **No añadir esta URL a `schema.sameAs` en `_data/seo.yml` hasta confirmar HTTP `200`.**
+
 ---
 
 ## 2. Bloque 1: Directorios Sanitarios, Colegiados y Expat (Semanas 1–3)
@@ -45,7 +52,7 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 ### B. Portales Sanitarios Españoles con Alta Autoridad de Dominio
 *(Priorizar fichas gratuitas o de perfil profesional verificado que incluyan enlace web y mención de marca)*:
 - [ ] **Doctoralia (España) — En moderación (2026-12-21):** Perfil profesional gratuito creado y configurado al completo (`slug: alexandra-barroso-diaz`, **80 puntos de visibilidad**): foto de perfil (`alexandra-hero.webp`), colegiada `CV-13539`, bio canónica con `https://alexandrabarroso.com`, 4 subespecialidades (`Psicología Clínica`, `Terapia EMDR`, `Psicología Perinatal`, `Psicología de la Reproducción Asistida`), 13 áreas clínicas, **Consulta online** completa (web `https://alexandrabarroso.com/`, instrucciones de videollamada cifrada 50 min, 3 métodos de pago —transferencia, tarjeta y Bizum—, factura PIR para seguros de reembolso, política de cancelación 24 h y 6 servicios del catálogo oficial incluida `Primera entrevista telefónica` a `0 €`, sin exponer dirección privada), además de experiencia, educación, idiomas y LinkedIn guardados. Único pendiente: aprobación de moderación de `CV-13539` (~24–48 h laborables) y, al activarse la URL pública, incorporarla a `schema.sameAs` en `_data/seo.yml`.
-- [ ] **MundoPsicólogos (`mundopsicologos.com`):** Alta básica **gratuita** verificando `CV-13539` (modalidad online). Usar bio **Versión Media** de `kit-fase-1-autoridad-externa.md` enlazando a `https://alexandrabarroso.com/`.
+- [ ] **MundoPsicólogos (`mundopsicologos.com`) — En moderación (2026-12-22):** Perfil profesional gratuito completado (`com=489065`, plan básico sin coste, sin exponer dirección privada): nombre `Alexandra Barroso Díaz`, `CV13539` (COPCV), foto de perfil, bio canónica de 1.015 caracteres con `https://alexandrabarroso.com/`, modalidad `Consulta online` (`Valencia`), 9 especialidades (`Psicología Perinatal`, `EMDR`, `Trauma`, `Duelo`, `TOC`, `Ansiedad`, `Depresión`, `Psicoterapia`, `Terapias de adultos`), formación completa (UCM, PIR Arnau de Vilanova, UAH, EMDR España, Vithas Valencia al Mar), LinkedIn enlazado y primera consulta gratuita. Pendientes: (1) ajustar la franja de precio orientativo en `/menu/company/advanced_data` (quedó marcada `Menos de 40 euros` por error), (2) aprobación de moderación (~48 h) y (3) al activarse la URL pública (`https://www.mundopsicologos.com/procard/alexandra-barroso-diaz/social` o ficha final), añadirla a `schema.sameAs` en `_data/seo.yml`.
 - [ ] **Psicología y Mente / TopDoctors:** Evaluar alta en perfiles con enlace a web y posibilidad de publicar 1–2 artículos de divulgación clínica firmados con bio y enlace a `alexandrabarroso.com`.
 
 ### C. Directorios y Portales de Españoles en Europa (Suiza, Francia, Reino Unido, Alemania)
@@ -149,3 +156,74 @@ Actualmente tienes activo **LinkedIn** (`https://www.linkedin.com/in/alexandraba
    - `/terapia-emdr/`: bajar de pos. **63,84** a **< 35**.
    - `/infertilidad/`: empujar `apoyo psicológico fiv valencia` de pos. **18,87** a **Top 10**.
 3. **Tracción internacional (GSC + GA4):** Monitorizar impresiones y eventos `generate_lead` desde `GBR`, `DEU`, `FRA` y `NLD`.
+
+---
+
+## 7. Playbook Operativo P2 (Enlaces Contextuales — Red Clínica Valencia/España + Podcasts y Guest Posts)
+
+> **Objetivo operativo:** Revertir el dato de **`0` enlaces externos** verificado en Google Search Console el `22 dic 2026` mediante menciones y enlaces **100 % editoriales, orgánicos y deontológicos** (cero compra de enlaces, cero granjas de backlinks, cero promesas garantistas). En toda colaboración se firma con la identidad canónica: **Alexandra Barroso — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**. Si se menciona la posibilidad de reembolso por seguro privado, usar siempre la fórmula prudente *"según condiciones particulares de cada póliza"*.
+
+### 7.1. Tres Ángulos Editoriales de *Guest Post* (1 por pilar)
+
+| Pilar / Landing objetivo | Ángulo editorial sugerido (título de trabajo) | Medio / blog objetivo | *Anchor text* semántico sugerido | *Linkable asset* ya publicado (apoyo) |
+|---|---|---|---|---|
+| **1. `/psicologia-perinatal/`** | *Pensamientos intrusivos en el posparto: por qué no significan que vayas a hacer daño a tu bebé y cuándo pedir ayuda clínica* | Blogs de matronas, portales de maternidad basada en evidencia, prensa sanitaria de divulgación | `acompañamiento en psicología perinatal online` · `atención psicológica en el posparto` | `/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/` (`+8.900 %` imp, pos. `6,4`) y `/blog/baby-blues-vs-depresion-posparto-diferencias/` |
+| **2. `/duelo/`** *(+ puente a `/duelo-gestacional/`)* | *El duelo que no siempre se nombra: cómo sostener una pérdida gestacional temprana sin minimizarla* | Asociaciones de duelo perinatal, blogs de doulas/crianza respetuosa, medios locales de Valencia | `acompañamiento psicológico en el duelo online` · `psicoterapia para el duelo gestacional` | `/blog/duelo-perinatal-gestacional-fases-apoyo/` y `/blog/duelo-desautorizado-aborto-espontaneo-primer-trimestre/` |
+| **3. `/infertilidad/` + `/terapia-emdr/`** | *Cuando la reproducción asistida deja huella: trauma acumulativo, fallos de implantación y el papel de la terapia EMDR* | Blogs de ginecología/fertilidad independientes, foros rigurosos de reproducción asistida, portales de fisioterapia de suelo pélvico | `apoyo psicológico en fertilidad y FIV` · `terapia EMDR online para adultos` | `/blog/impacto-psicologico-reproduccion-asistida-fiv/`, `/blog/fallos-implantacion-embarazos-bioquimicos-trauma/` y `/blog/parto-traumatico-tept-posparto-terapia-emdr/` |
+
+**Regla de inserción natural:** cada *guest post* incluye **1 único enlace contextual** hacia la landing pilar correspondiente en el cuerpo del texto (anchor descriptivo, nunca sobre-optimizado) y la **bio de autora** con enlace canónico a `https://alexandrabarroso.com` o `/sobre-mi/`.
+
+### 7.2. Plantilla Sobria de *Pitch* para Podcasts en Español + 3 Propuestas de Episodio
+
+> **Asunto:** Propuesta de episodio clínico: [Título breve] (Psicóloga Clínica PIR · CV-13539)
+>
+> Hola [Nombre / equipo de Nombre del Podcast],
+>
+> Escucho vuestro espacio sobre [maternidad / fertilidad y reproducción asistida / vida en el extranjero] y valoro especialmente el tono riguroso y cercano con el que abordáis temas complejos.
+>
+> Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, con consulta 100 % online en España y Europa. Me gustaría proponeros una conversación divulgativa —sin enfoque comercial— sobre un tema que vuestra audiencia suele vivir en silencio:
+>
+> - **[Insertar 1 de las 3 propuestas de abajo según el perfil del podcast]**
+>
+> Como material de contexto previo, podéis revisar esta guía gratuita publicada en mi web: [URL del *linkable asset* correspondiente].
+>
+> Si os encaja para próximas grabaciones, me adapto con facilidad a vuestra agenda en horario europeo (`CET/GMT`). Y si finalmente incluís mi web o un recurso clínico en las notas del episodio, os lo agradezco mucho.
+>
+> Un saludo cordial,
+> Alexandra Barroso — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)
+> `https://alexandrabarroso.com`
+
+**3 propuestas de episodio listas para alternar:**
+1. **Podcasts de maternidad:** *"Pensamientos intrusivos y crisis de identidad en el posparto (matrescencia): qué es esperable, qué necesita acompañamiento clínico y cómo quitar la culpa"*. (Recurso para *show notes*: `/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/` o `/blog/matrescencia-crisis-identidad-posparto-duelo/`).
+2. **Podcasts de fertilidad / FIV:** *"La montaña rusa emocional de la FIV: cómo atravesar la betaespera, los fallos de implantación y el momento de decidir si seguir o parar"*. (Recurso para *show notes*: `/blog/impacto-psicologico-reproduccion-asistida-fiv/` o `/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/`).
+3. **Podcasts de españolas en Europa:** *"Dar a luz, criar o atravesar una ruptura lejos de casa: soledad, baja maternal corta en Europa y por qué la terapia en lengua materna ayuda a regular el sistema nervioso"*. (Recurso para *show notes*: `/blog/maternidad-en-el-extranjero-sin-tribu-posparto/`, `/blog/baja-maternal-14-semanas-suiza-culpa-posparto/` o `/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/`).
+
+*(Si algún oyente pregunta en directo por seguros privados, aclarar siempre que la factura PIR puede ser reembolsable "según condiciones particulares de cada póliza", sin prometer cobertura universal).*
+
+### 7.3. Tracker de Aliados Clínicos (Primeros 10–15 Contactos)
+
+| # | Perfil / Categoría | Nombre / Centro | Ciudad / País | Canal / Contacto | Plantilla usada | Fecha 1.er contacto | Estado | Colaboración / Enlace obtenido |
+|---:|---|---|---|---|---|---|---|---|
+| 1 | Matrona independiente | `[Por completar]` | Valencia | Web / email | Plantilla 1 (peer-to-peer) | `[AAAA-MM-DD]` | Pendiente | — |
+| 2 | Matrona / prep. al parto | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 3 | Matrona / prep. al parto | `[Por completar]` | España (online) | Web / LinkedIn | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 4 | Fisio suelo pélvico | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 5 | Fisio suelo pélvico | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 6 | Osteópata perinatal / IBCLC | `[Por completar]` | Valencia / España | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 7 | Asociación duelo perinatal | `[Por completar]` | Valencia / Comunitat | Web / email | Guest post / recurso | `[AAAA-MM-DD]` | Pendiente | — |
+| 8 | Asociación duelo perinatal | `[Por completar]` | España | Web / email | Guest post / recurso | `[AAAA-MM-DD]` | Pendiente | — |
+| 9 | Ginecología privada | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
+| 10 | Clínica FIV (apoyo externo) | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
+| 11 | Clínica FIV (apoyo externo) | `[Por completar]` | España | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
+| 12 | Matrona / comunidad expat | `[Por completar]` | Suiza / Alemania / UK / FR | Web / email | Plantilla 2 (expat) | `[AAAA-MM-DD]` | Pendiente | — |
+| 13 | Podcast maternidad | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 14 | Podcast fertilidad / FIV | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #2 | `[AAAA-MM-DD]` | Pendiente | — |
+| 15 | Podcast expat | `[Por completar]` | Europa (audio) | Email / formulario | Pitch podcast #3 | `[AAAA-MM-DD]` | Pendiente | — |
+
+### 7.4. Checkpoints de Revisión `30 / 60 / 90` Días en GSC
+
+| Checkpoint | Qué revisar en GSC (`sc-domain:alexandrabarroso.com`) | Línea base (`22 dic 2026`) | Meta orientativa | Acción correctiva si no avanza |
+|---|---|---|---|---|
+| **Día 30** | `Enlaces externos` (dominios únicos), `estado Doctoralia` (HTTP `200` para `schema.sameAs`), `pos. media` de las 3 landings pilar y vigilancia de marca `alexandra barroso` | `0` enlaces · Doctoralia `301` · `/psicologia-perinatal/` `36,2` · `/duelo/` `37,8` · `/terapia-emdr/` `60,0` · marca `5,8` (desde `1,0`) | `2–4` dominios · COPCV + EMDR activos · marca `≤ 2,5` | Repriorizar directorios gratuitos con validación rápida y confirmar indexación de `/sobre-mi/`. |
+| **Día 60** | `Enlaces externos`, `pos. media` de `/psicologia-perinatal/`, `/duelo/` y `/terapia-emdr/`, y consultas `salud perinatal online` / `apoyo psicológico fiv valencia` | `0` enlaces · marca `5,8` · `fiv valencia` `16,6` | `6–8` dominios · perinatal `< 25` · duelo `< 26` · EMDR `< 42` · marca `≤ 1,5` | Segundo envío de *guest post* + seguimiento educado a contactos clínicos sin respuesta. |
+| **Día 90** | Consolidación de `Enlaces externos`, `pos. media` de las 3 landings pilar, `top linking text` (anchors naturales) y recuperación de marca `alexandra barroso` | `0` enlaces · perinatal `36,2` · duelo `37,8` · EMDR `60,0` · marca `5,8` | `10–15` dominios · perinatal `< 20` · duelo `< 22` · EMDR `< 35` · marca `1,0` | Evaluar nuevos socios en Valencia/Europa y ampliar cartera de podcasts para el siguiente trimestre. |
