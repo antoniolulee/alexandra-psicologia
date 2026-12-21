@@ -1,7 +1,7 @@
 ---
 title: "Pensamientos intrusivos en el posparto: por qué tienes miedo a hacer daño a tu bebé (y por qué no lo harás)"
-seo_title: "Pensamientos Intrusivos Posparto: Por Qué Pasan y Alivio"
-seo_description: "¿Miedo a hacer daño a tu bebé? Tener pensamientos intrusivos posparto (fobias de impulsión) NO significa que vayas a hacerlo. Causas y alivio clínico."
+seo_title: "Pensamientos Intrusivos Posparto: Causas y Alivio Clínico"
+seo_description: "¿Miedo a hacer daño a tu bebé? Tener pensamientos intrusivos posparto (fobias de impulsión) no significa que vayas a hacerlo. Causas y alivio clínico."
 last_modified_at: 2026-12-21
 seo_keywords:
   - "pensamientos intrusivos posparto"

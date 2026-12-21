@@ -1,6 +1,6 @@
 ---
 title: "Baby blues vs. depresión posparto: diferencias clave, duración y cuándo pedir ayuda profesional"
-seo_title: "Baby Blues o Depresión Posparto: 5 Diferencias y Duración"
+seo_title: "Baby Blues o Depresión Posparto: 7 Diferencias y Duración"
 seo_description: "¿Tristeza normal o depresión posparto? Descubre si es baby blues (dura <14 días) o depresión clínica: tabla comparativa, test de Edimburgo y cuándo actuar."
 last_modified_at: 2026-12-21
 seo_keywords:
