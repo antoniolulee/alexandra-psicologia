@@ -152,6 +152,7 @@ schema:
   sameAs:
     # - "https://instagram.com/alexandrabarroso.psicologa" # Descomentar para activar
     - "https://www.linkedin.com/in/alexandrabarrosodiaz/"
+    - "https://www.cop-cv.org/sede-electronica/busqueda-de-psicologos/psicologo/CV13539"
 
   # Entidad Person para E-E-A-T y grafo semántico
   person:

@@ -1,7 +1,7 @@
 ---
 title: "El impacto psicológico de la reproducción asistida: cómo sostener tu salud mental en la FIV, la betaespera y el duelo genético"
-seo_title: "Apoyo Psicológico en Fertilidad, FIV y Betaespera | PIR"
-seo_description: "Desgaste emocional en fertilidad, reproducción asistida y FIV: cómo gestionar la betaespera, el duelo genético en ovodonación y los negativos. Psicóloga PIR."
+seo_title: "Apoyo Psicológico en FIV y Reproducción Asistida (Guía)"
+seo_description: "¿Desgaste emocional en FIV o betaespera? Guía clínica para sostener tu salud mental en fertilidad, negativos y duelo genético. Psicóloga online y Valencia."
 seo_keywords:
   - "psicologia reproduccion asistida"
   - "impacto psicologico fiv"
@@ -13,7 +13,7 @@ seo_keywords:
   - "psicologa infertilidad online"
   - "beta negativa apoyo emocional"
 date: 2026-11-13
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 permalink: /blog/impacto-psicologico-reproduccion-asistida-fiv/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, betaespera, duelo-genetico, psicologia-perinatal, terapia-emdr]
@@ -90,7 +90,9 @@ Si estás atravesando precisamente esta etapa, puedes profundizar en nuestra gu�
 
 Cada **beta negativa, cancelación de ciclo o embarazo bioquímico** inaugura un duelo reproductivo real aunque no haya existido una gestación avanzada visible para el entorno. Cuando los fallos de implantación se acumulan tras múltiples transferencias, el sistema nervioso interpreta los intentos repetidos como un trauma acumulativo que erosiona la autoestima y la identidad.
 
-El entorno suele minimizar estos golpes porque, desde fuera, *"solo era un embrión de cinco días"* o *"ni siquiera estabas embarazada todavía"*. Sin embargo, desde el momento en que ves la imagen del blastocisto en la pantalla del quirófano o sostienes la esperanza de la transferencia, tu psique ya ha construido un vínculo real con ese proyecto de hijo. Negarte el derecho a llorarlo convierte el dolor en un silencio crónico.
+El entorno suele minimizar estos golpes porque, desde fuera, *"solo era un embrión de cinco días"* o *"ni siquiera estabas embarazada todavía"*. Sin embargo, desde el momento en que ves la imagen del blastocisto en la pantalla del quirófano o sostienes la esperanza de la transferencia, tu psique ya ha construido un vínculo real con ese proyecto de hijo. Negarte el derecho a llorarlo convierte el dolor en un silencio crónico. Cuando los resultados negativos se repiten y aparece la duda sobre si descansar o cerrar etapa, puedes consultar nuestra guía sobre [beta negativa y cuándo parar los tratamientos de fertilidad](/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/).
+
+Del mismo modo, quienes ya tienen un hijo y atraviesan una búsqueda prolongada para el segundo suelen vivir un silencio añadido; abordamos esta vivencia y la culpa ante embarazos cercanos en el artículo sobre [infertilidad secundaria y envidia hacia otros embarazos](/blog/infertilidad-secundaria-envidia-embarazos-culpa/). Y cuando por fin llega el positivo tras meses o años de tratamientos, el sistema nervioso suele seguir en alerta: explicamos cómo transitarlo en nuestra guía sobre el [miedo y la ansiedad en el embarazo tras FIV o infertilidad](/blog/miedo-embarazo-tras-fiv-infertilidad/).
 
 Cuando tras lograr un test positivo sobreviene además una pérdida gestacional o un aborto espontáneo, la herida previa de la infertilidad se entrelaza con el vacío del embarazo interrumpido. En esos momentos resulta esencial acudir a un acompañamiento especializado en [duelo gestacional y perinatal](/duelo-gestacional/) y comprender [cómo transitar el duelo perinatal y gestacional](/blog/duelo-perinatal-gestacional-fases-apoyo/) sin exigirte recomponerte de inmediato para el siguiente tratamiento.
 
@@ -106,7 +108,7 @@ Proponer el paso a ovodonación suele provocar un segundo terremoto emocional tr
 
 La psicología clínica y la evidencia actual sobre epigenética materna ofrecen una base sólida para trabajar esta transición. Durante los nueve meses de gestación, el entorno uterino de la madre gestante modula la expresión genética del embrión mediante señales metabólicas y bioquímicas propias; al mismo tiempo, el apego humano se construye a través del cuidado cotidiano, la mirada y la disponibilidad afectiva, nunca desde un porcentaje de ADN. Puedes leer un desarrollo completo en nuestra guía clínica sobre [duelo genético en ovodonación, epigenética y cómo contarlo](/blog/duelo-genetico-ovodonacion-epigenetica-vinculo/).
 
-Cuando el proceso se vive en pareja, es muy frecuente que ambos miembros avancen a velocidades distintas o gestionen la frustración de manera opuesta, generando distanciamiento afectivo y tensión en la intimidad. Trabajar estas dinámicas desde la [terapia para el trauma y el apego](/trauma-apego/) ayuda a validar los ritmos de cada uno, consensuar los límites sobre la privacidad del tratamiento y recuperar la complicidad más allá de la agenda médica.
+Cuando el proceso se vive en pareja, es muy frecuente que ambos miembros avancen a velocidades distintas o gestionen la frustración de manera opuesta, generando distanciamiento afectivo y tensión en la intimidad. Puedes profundizar en estas dinámicas en nuestra guía sobre [infertilidad y pareja: crisis, desgaste y sexo programado](/blog/infertilidad-pareja-crisis-sexo-programado/) y trabajar el vínculo desde la [terapia para el trauma y el apego](/trauma-apego/) para validar los ritmos de cada uno, consensuar los límites sobre la privacidad del tratamiento y recuperar la complicidad más allá de la agenda médica.
 
 ---
 

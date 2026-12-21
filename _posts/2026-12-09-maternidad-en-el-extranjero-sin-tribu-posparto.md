@@ -90,7 +90,7 @@ Cuidar tu salud mental en el posparto viviendo fuera de España requiere combina
 ## Preguntas frecuentes sobre maternidad y posparto en el extranjero
 
 ### ¿Es más frecuente sufrir ansiedad o depresión posparto cuando eres madre en el extranjero?
-Sí. La literatura científica internacional confirma que la falta de red de apoyo social y familiar, sumada al estrés migratorio y a las barreras culturales o lingüísticas con el sistema sanitario local, incrementa significativamente el riesgo de depresión y ansiedad posparto en mujeres migrantes.
+Sí. La literatura científica internacional confirma que la falta de red de apoyo social y familiar, sumada al estrés migratorio y a las barreras culturales o lingüísticas con el sistema sanitario local, incrementa significativamente el riesgo de depresión, ansiedad y [pensamientos intrusivos en el posparto](/blog/pensamientos-intrusivos-posparto-miedo-hacer-dano-bebe/) en mujeres migrantes.
 
 ### ¿Por qué el embarazo o el nacimiento del bebé reabren el duelo migratorio que creía superado?
 Porque la maternidad transforma tu identidad (matrescencia) y despierta una necesidad profunda de cuidado y pertenencia. Desear que tu madre, tus hermanas o tus amigas de siempre sostengan al bebé o cocinen para ti en el puerperio hace visible la distancia física de una forma que antes no pesaba igual.

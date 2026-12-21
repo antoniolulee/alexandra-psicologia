@@ -11,7 +11,7 @@ seo_keywords:
   - "apoyo psicologico betaespera fiv"
   - "progesterona sintomas betaespera"
 date: 2026-12-18
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 permalink: /blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, betaespera, psicologia-perinatal]
@@ -22,7 +22,7 @@ about:
   - "Psicología de la fertilidad"
 author: "Alexandra Barroso"
 reading_time: "10 min"
-image: /assets/images/blog/reproduccion-asistida-fiv.webp
+image: /assets/images/blog/ansiedad-betaespera-fiv.webp
 excerpt: "La betaespera concentra el mayor pico de ansiedad de un ciclo de FIV o inseminación. Explicamos por qué la progesterona confunde las señales corporales y qué pautas clínicas reducen la obsesión por los síntomas."
 faq:
   - question: "¿Es normal no sentir ningún síntoma durante la betaespera o significa que el ciclo ha fallado?"

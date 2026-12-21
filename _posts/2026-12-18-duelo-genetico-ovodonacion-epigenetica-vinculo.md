@@ -11,7 +11,7 @@ seo_keywords:
   - "miedo ovodonacion no se parezca a mi"
   - "adopcion embriones duelo genetico"
 date: 2026-12-18
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 permalink: /blog/duelo-genetico-ovodonacion-epigenetica-vinculo/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, duelo-genetico, ovodonacion, psicologia-perinatal]
@@ -22,7 +22,7 @@ about:
   - "Psicología de la fertilidad"
 author: "Alexandra Barroso"
 reading_time: "11 min"
-image: /assets/images/blog/fallos-implantacion-bioquimicos.webp
+image: /assets/images/blog/duelo-genetico-ovodonacion.webp
 excerpt: "Pasar a ovodonación o adopción de embriones abre un proceso de duelo genético legítimo. Analizamos desde la psicología clínica PIR el papel de la epigenética materna, el apego y las pautas sobre la revelación de orígenes."
 faq:
   - question: "¿Qué es exactamente el duelo genético en ovodonación?"

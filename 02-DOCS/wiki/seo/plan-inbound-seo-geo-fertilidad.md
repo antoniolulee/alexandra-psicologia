@@ -43,10 +43,10 @@ El análisis de rendimiento de Google Search Console (`02-DOCS/wiki/seo/auditori
 | **Duelo genético y ovodonación** | `duelo genetico`, `duelo genetico ovodonacion`, `epigenetica ovodonacion`, `como contar ovodonacion` | MOFU (Alta conversión) | **Publicado (Fase 2)** |
 | **Fallos de implantación y bioquímicos** | `fallos de implantacion psicologia`, `embarazo bioquimico duelo`, `trauma acumulativo fiv` | MOFU (EMDR) | Publicado y optimizado |
 | **FIV viviendo en el extranjero** | `psicologa fertilidad fiv extranjero`, `fiv en espana viviendo en londres`, `fiv en espana viviendo en alemania` | MOFU–BOFU Expat | Publicado y optimizado |
-| **Infertilidad y pareja (Fase 3)** | `infertilidad y pareja crisis`, `desgaste pareja reproduccion asistida`, `sexo programado fertilidad` | TOFU–MOFU | Planificado |
-| **Beta negativa y decidir parar FIV (Fase 3)** | `beta negativa como superarlo`, `cuando parar tratamientos fertilidad`, `cerrar etapa fertilidad` | MOFU | Planificado |
-| **Infertilidad secundaria y envidia (Fase 3)** | `infertilidad secundaria psicologia`, `envidia embarazos infertilidad culpa` | TOFU | Planificado |
-| **Embarazo tras infertilidad / FIV (Fase 3)** | `miedo embarazo tras fiv`, `ansiedad embarazo tras infertilidad` | MOFU | Planificado |
+| **Infertilidad y pareja (Fase 3)** | `infertilidad y pareja crisis`, `desgaste pareja reproduccion asistida`, `sexo programado fertilidad` | TOFU–MOFU | **Publicado (Fase 3)** |
+| **Beta negativa y decidir parar FIV (Fase 3)** | `beta negativa como superarlo`, `cuando parar tratamientos fertilidad`, `cerrar etapa fertilidad` | MOFU | **Publicado (Fase 3)** |
+| **Infertilidad secundaria y envidia (Fase 3)** | `infertilidad secundaria psicologia`, `envidia embarazos infertilidad culpa` | TOFU | **Publicado (Fase 3)** |
+| **Embarazo tras infertilidad / FIV (Fase 3)** | `miedo embarazo tras fiv`, `ansiedad embarazo tras infertilidad` | MOFU | **Publicado (Fase 3)** |
 
 ---
 
@@ -83,7 +83,12 @@ El análisis de rendimiento de Google Search Console (`02-DOCS/wiki/seo/auditori
 - **Artículo 2:** `/blog/duelo-genetico-ovodonacion-epigenetica-vinculo/` (`duelo genetico`, `duelo genetico ovodonacion`, `epigenetica ovodonacion`, `como contar ovodonacion`).
 - Enlazado bidireccional completo entre `/infertilidad/`, el post pilar de FIV y los dos satélites.
 
-### Fase 3: Expansión Editorial y Autoridad Externa (Próximos 30–90 días)
-- Publicar los 4 satélites restantes del clúster (pareja e infertilidad, beta negativa / decidir parar, infertilidad secundaria, embarazo tras FIV).
-- Activar backlinks y menciones de entidad (COPCV, SEF/perinatal, asociaciones de pacientes como Red Nacional de Infértiles, colaboraciones editoriales y GBP Valencia optimizado para `apoyo psicológico FIV Valencia`).
-- Medir mensualmente en GSC (impresiones, CTR y posición de `/infertilidad/` y los 5 artículos del clúster), GA4 (`generate_lead` WhatsApp vs. Email) y pruebas de citabilidad en ChatGPT Search, Perplexity y Google AI Overviews.
+### Fase 3: Expansión Editorial (Ejecutado) y Autoridad Externa (Próximos 30–90 días)
+- **Editorial (Ejecutado — 4 satélites restantes publicados el 2026-12-21):**
+  - `/blog/infertilidad-pareja-crisis-sexo-programado/`
+  - `/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/`
+  - `/blog/infertilidad-secundaria-envidia-embarazos-culpa/`
+  - `/blog/miedo-embarazo-tras-fiv-infertilidad/`
+- **Off-Page y Medición (Pendiente — 30–90 días):**
+  - Activar backlinks y menciones de entidad (COPCV, SEF/perinatal, asociaciones de pacientes como Red Nacional de Infértiles, colaboraciones editoriales y GBP Valencia optimizado para `apoyo psicológico FIV Valencia`).
+  - Medir mensualmente en GSC (impresiones, CTR y posición de `/infertilidad/` y los 9 artículos del clúster), GA4 (`generate_lead` WhatsApp vs. Email) y pruebas de citabilidad en ChatGPT Search, Perplexity y Google AI Overviews.
