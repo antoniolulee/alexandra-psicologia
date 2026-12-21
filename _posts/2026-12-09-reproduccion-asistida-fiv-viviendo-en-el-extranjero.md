@@ -1,6 +1,6 @@
 ---
 title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España): cómo sostener la betaespera a distancia"
-seo_title: "FIV y Reproducción Asistida Viviendo en el Extranjero | Alexandra Barroso"
+seo_title: "Fertilidad y FIV Viviendo en el Extranjero | Psicóloga PIR"
 seo_description: "¿Vives en Londres, Berlín u otro país europeo y atraviesas un tratamiento de FIV allí o viajando a España? Guía clínica para sostener la betaespera y el desgaste emocional."
 seo_keywords:
   - "psicologa fertilidad fiv extranjero"
@@ -10,9 +10,11 @@ seo_keywords:
   - "betaespera ansiedad psicologa online"
   - "apoyo psicologico infertilidad europa"
 date: 2026-12-09
+last_modified_at: 2026-12-18
 permalink: /blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/
 categories: [Salud Perinatal]
 tags: [infertilidad, extranjero, psicologia-perinatal, duelo-gestacional, terapia-emdr]
+cta_cluster: infertilidad
 author: "Alexandra Barroso"
 reading_time: "9 min"
 image: /assets/images/blog/reproduccion-asistida-fiv-extranjero.webp

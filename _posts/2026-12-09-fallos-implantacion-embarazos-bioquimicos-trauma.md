@@ -1,6 +1,6 @@
 ---
 title: "Fallos de implantación de repetición y embarazos bioquímicos: cómo sanar el trauma acumulativo en FIV"
-seo_title: "Fallos de Implantación y Embarazos Bioquímicos: Trauma en FIV | Alexandra Barroso"
+seo_title: "Fallos de Implantación y Bioquímicos en FIV: Trauma | PIR"
 seo_description: "¿Has vivido fallos de implantación de repetición o embarazos bioquímicos en FIV? Comprende el duelo desautorizado y cómo sanar el trauma acumulativo con EMDR."
 seo_keywords:
   - "fallos de implantacion de repeticion psicologia"
@@ -11,9 +11,11 @@ seo_keywords:
   - "terapia emdr infertilidad"
   - "psicologa perinatal online"
 date: 2026-12-09
+last_modified_at: 2026-12-18
 permalink: /blog/fallos-implantacion-embarazos-bioquimicos-trauma/
 categories: [Salud Perinatal]
 tags: [infertilidad, duelo-gestacional, terapia-emdr, psicologia-perinatal, fiv]
+cta_cluster: infertilidad
 author: "Alexandra Barroso"
 reading_time: "10 min"
 image: /assets/images/blog/fallos-implantacion-bioquimicos.webp

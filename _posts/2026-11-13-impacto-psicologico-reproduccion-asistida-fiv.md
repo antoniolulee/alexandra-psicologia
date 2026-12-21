@@ -1,20 +1,23 @@
 ---
 title: "El impacto psicológico de la reproducción asistida: cómo sostener tu salud mental en la FIV, la betaespera y el duelo genético"
-seo_title: "Apoyo Psicológico en FIV, Betaespera y Ovodonación | PIR"
-seo_description: "Desgaste emocional en reproducción asistida y FIV: cómo gestionar la betaespera, el duelo genético en ovodonación y los negativos. Psicóloga Clínica PIR."
+seo_title: "Apoyo Psicológico en Fertilidad, FIV y Betaespera | PIR"
+seo_description: "Desgaste emocional en fertilidad, reproducción asistida y FIV: cómo gestionar la betaespera, el duelo genético en ovodonación y los negativos. Psicóloga PIR."
 seo_keywords:
   - "psicologia reproduccion asistida"
   - "impacto psicologico fiv"
   - "ansiedad betaespera"
+  - "apoyo psicologico fertilidad"
   - "apoyo psicologico infertilidad"
   - "duelo genetico ovodonacion"
   - "desgaste emocional fertilidad"
   - "psicologa infertilidad online"
   - "beta negativa apoyo emocional"
 date: 2026-11-13
+last_modified_at: 2026-12-18
 permalink: /blog/impacto-psicologico-reproduccion-asistida-fiv/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, betaespera, duelo-genetico, psicologia-perinatal, terapia-emdr]
+cta_cluster: infertilidad
 author: "Alexandra Barroso"
 reading_time: "10 min"
 image: /assets/images/blog/reproduccion-asistida-fiv.webp
@@ -79,6 +82,8 @@ En consulta trabajamos cuatro pautas prácticas de base cognitivo-conductual y s
 3. **Sostener rutinas de anclaje sensorial y distracción activa:** Prioriza actividades que requieran atención presente moderada —caminar al aire libre, cocinar en compañía, escuchar un audiolibro o realizar respiraciones diafragmáticas lentas— para bajar la activación del sistema nervioso simpático.
 4. **Preparar un plan de contención para el día de la beta:** Decide con antelación dónde quieres estar al recibir la llamada o consultar los resultados, quién te acompañará y qué margen de descanso laboral o social necesitas tanto si el resultado es positivo como si es negativo.
 
+Si estás atravesando precisamente esta etapa, puedes profundizar en nuestra guía específica sobre [cómo sobrellevar la ansiedad en la betaespera sin obsesionarte con los síntomas](/blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/).
+
 ---
 
 ## El duelo invisible tras cada beta negativa, fallo de implantación o aborto bioquímico
@@ -99,7 +104,7 @@ El **duelo genético en reproducción asistida** es el proceso emocional mediant
 
 Proponer el paso a ovodonación suele provocar un segundo terremoto emocional tras el primer diagnóstico de infertilidad. Aparecen preguntas cargadas de pudor que muchas pacientes apenas se atreven a pronunciar en voz alta: *"¿lo querré igual si no lleva mis genes?"*, *"¿sentiré rechazo si alguien comenta que no se parece a mí?"* o *"¿deberíamos contárselo al bebé en el futuro?"*. Estas dudas no reflejan falta de deseo maternal, sino la necesidad psicológica normal de despedirse del hijo biológico imaginado antes de recibir al hijo real.
 
-La psicología clínica y la evidencia actual sobre epigenética materna ofrecen una base sólida para trabajar esta transición. Durante los nueve meses de gestación, el entorno uterino de la madre gestante modula la expresión genética del embrión mediante señales metabólicas y bioquímicas propias; al mismo tiempo, el apego humano se construye a través del cuidado cotidiano, la mirada y la disponibilidad afectiva, nunca desde un porcentaje de ADN.
+La psicología clínica y la evidencia actual sobre epigenética materna ofrecen una base sólida para trabajar esta transición. Durante los nueve meses de gestación, el entorno uterino de la madre gestante modula la expresión genética del embrión mediante señales metabólicas y bioquímicas propias; al mismo tiempo, el apego humano se construye a través del cuidado cotidiano, la mirada y la disponibilidad afectiva, nunca desde un porcentaje de ADN. Puedes leer un desarrollo completo en nuestra guía clínica sobre [duelo genético en ovodonación, epigenética y cómo contarlo](/blog/duelo-genetico-ovodonacion-epigenetica-vinculo/).
 
 Cuando el proceso se vive en pareja, es muy frecuente que ambos miembros avancen a velocidades distintas o gestionen la frustración de manera opuesta, generando distanciamiento afectivo y tensión en la intimidad. Trabajar estas dinámicas desde la [terapia para el trauma y el apego](/trauma-apego/) ayuda a validar los ritmos de cada uno, consensuar los límites sobre la privacidad del tratamiento y recuperar la complicidad más allá de la agenda médica.
 
@@ -127,7 +132,7 @@ Una psicóloga especialista independiente de tu clínica te ofrece un espacio co
 
 ---
 
-*No tienes que atravesar otra betaespera, otro resultado negativo ni una decisión sobre ovodonación sintiendo que debes poder con todo en silencio. Si buscas un acompañamiento clínico riguroso, cálido y adaptado a los tiempos imprevistos de tu tratamiento, puedes conocer mi área de [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/#autoevaluacion).*
+*No tienes que atravesar otra betaespera, otro resultado negativo ni una decisión sobre ovodonación sintiendo que debes poder con todo en silencio. Si buscas un acompañamiento clínico riguroso, cálido y adaptado a los tiempos imprevistos de tu tratamiento, puedes conocer mi área de [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/?etapa=infertilidad#autoevaluacion).*
 
 ---
 
