@@ -47,7 +47,11 @@ Todos los artículos se producirán siguiendo el pipeline `redactor-clinico` →
 | 3 | *Ser madre en el extranjero sin tribu ni familia cerca: posparto, soledad y choque sanitario* **(Publicado: `/blog/maternidad-en-el-extranjero-sin-tribu-posparto/`)** | `maternidad en el extranjero psicóloga` | `/psicologia-perinatal/` + `/psicologa-espanola-londres/` |
 | 4 | *Reproducción asistida y FIV viviendo en el extranjero (o viajando a España): gestionar la betaespera a distancia* **(Publicado: `/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/`)** | `psicóloga fertilidad FIV extranjero` | `/infertilidad/` + `/psicologa-espanola-extranjero/` |
 | 5 | *Ruptura y crisis de pareja viviendo en el extranjero: reconstruir tu red emocional en otro país* **(Publicado: `/blog/ruptura-pareja-viviendo-en-el-extranjero/`)** | `ruptura pareja en el extranjero psicóloga` | `/trauma-apego/` + `/psicologa-espanola-berlin/` |
-| 6 | *Síndrome de la impostora y autoexigencia al trabajar en otro idioma en Londres o Berlín* **(Publicado: `/blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/`)** | `ansiedad trabajar en otro idioma extranjero` | `/psicologa-espanola-londres/` + `/psicologa-espanola-berlin/` |
+| 6 | *Síndrome de la impostora y autoexigencia al trabajar en otro idioma en Londres o Berlín* **(Publicado: `/blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/`)** | `ansiedad trabajar en otro idioma extranjero` | `/psicologa-espanola-londres/` + `/psicologa-espanola-berlin/` + `/psicologa-espanola-suiza/` |
+| 7 | *Baja maternal de 14 semanas en Suiza y vuelta al trabajo: culpa posparto y Kita* **(Publicado: `/blog/baja-maternal-14-semanas-suiza-culpa-posparto/`)** | `baja maternal 14 semanas suiza` | `/psicologa-espanola-suiza/` + `/psicologia-perinatal/` |
+| 8 | *Dar a luz en otro idioma en el extranjero: barrera lingüística, parto traumático y EMDR* **(Publicado: `/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/`)** | `dar a luz en otro idioma parto traumático` | `/terapia-emdr/` + `/psicologa-espanola-francia/` + `/psicologa-espanola-extranjero/` |
+
+> **Compatibilidad adicional Costa Este de EE. UU. (`EST/EDT`, `-6h`):** Añadida en `/psicologa-espanola-extranjero/` (franja de tardes en España `15:00–20:00 CET` / `09:00–14:00 EST` para Nueva York, Miami, Boston y Washington D. C.), `areaServed` y `llms.txt` sin diluir el posicionamiento europeo.
 
 ---
 

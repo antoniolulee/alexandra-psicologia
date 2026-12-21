@@ -1,7 +1,7 @@
 ---
 title: "Síndrome de la impostora y autoexigencia al trabajar en otro idioma en Londres o Berlín"
-seo_title: "Síndrome de la Impostora al Trabajar en Otro Idioma | Alexandra Barroso"
-seo_description: "¿Sientes que no suenas igual de inteligente en inglés o alemán y trabajas el doble para compensarlo? Guía clínica sobre síndrome de la impostora y burnout en Europa."
+seo_title: "Síndrome de la Impostora al Trabajar en Otro Idioma"
+seo_description: "¿Sientes que no suenas igual en inglés o alemán y trabajas el doble? Guía clínica sobre síndrome de la impostora, autoexigencia y burnout en Europa."
 seo_keywords:
   - "sindrome de la impostora otro idioma"
   - "autoexigencia trabajar en ingles aleman"
@@ -11,6 +11,7 @@ seo_keywords:
   - "burnout mujeres espanolas extranjero"
   - "terapia emdr perfeccionismo autoexigencia"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, ansiedad, duelo-migratorio, psicologa-espanola-extranjero, psicologa-espanola-londres, psicologa-espanola-berlin]
@@ -105,7 +106,7 @@ En el proceso terapéutico trabajamos de forma estructurada cuatro pilares prác
 3. **Regular la fisiología ante la exposición:** Incorporar herramientas somáticas de regulación autonómica para sostener la voz y el pensamiento claro cuando aparece un bloqueo léxico en directo.
 4. **Integrar tu identidad profesional bilingüe:** Construir una narrativa más compasiva que reconozca el mérito real de ejercer una profesión cualificada en una lengua que no es la materna, soltando la deuda de tener que justificar tu migración.
 
-Si notas que el miedo a fallar en otro idioma y la autoexigencia están pasando factura a tu descanso o a tu salud emocional, puedes conocer cómo trabajamos desde [psicóloga española en Londres y Reino Unido](/psicologa-espanola-londres/), [psicóloga española en Berlín y Alemania](/psicologa-espanola-berlin/) o desde cualquier país europeo a través del servicio de [terapia online para españolas en el extranjero](/psicologa-espanola-extranjero/), con horarios compatibles en CET y GMT.
+Si notas que el miedo a fallar en otro idioma y la autoexigencia están pasando factura a tu descanso o a tu salud emocional, puedes conocer cómo trabajamos desde [psicóloga española en Londres y Reino Unido](/psicologa-espanola-londres/), [psicóloga española en Berlín y Alemania](/psicologa-espanola-berlin/), [entornos corporativos en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [psicóloga española en Francia y París](/psicologa-espanola-francia/) o desde cualquier país europeo a través del servicio de [terapia online para españolas en el extranjero](/psicologa-espanola-extranjero/), con horarios compatibles en CET y GMT.
 
 ---
 

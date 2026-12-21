@@ -228,3 +228,163 @@ Un saludo cordial,
 Alexandra Barroso
 Psicóloga Clínica (PIR · CV-13539) · alexandrabarroso.com
 ```
+
+---
+
+## 6. Kit de Ejecución Rápida Off-Page + Inspección GSC (Post-Auditoría 21 Dic)
+
+> **Objetivo:** Cerrar en una sola sesión los bloqueantes sanitarios de máxima autoridad E-E-A-T, dar de alta los 4 directorios expat europeos prioritarios y lanzar la ronda priorizada de indexación manual en Google Search Console. Todos los textos mantienen la credencial exacta **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)** y la fórmula prudente de reembolso **según condiciones particulares de cada póliza**.
+
+### 6.1. Cierre de bloqueantes sanitarios
+
+#### Ficha A — COPCV (`Webs de Colegiad@s`)
+- **Dónde entrar:** `https://www.cop-cv.org/login/` → `https://www.cop-cv.org/sede-electronica/area-reservada-a-colegiados/pagina-web/`
+- **Nombre profesional / Entidad:** `Alexandra Barroso Psicología — Psicóloga Clínica (PIR · CV-13539)`
+- **URL a dar de alta:** `https://alexandrabarroso.com/`
+- **Email de contacto:** `contacto@alexandrabarroso.com`
+- **Teléfono:** `+34 644 873 567`
+- **Descripción breve para copiar y pegar:**
+```text
+Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, con más de 15 años de experiencia clínica y hospitalaria. Consulta 100 % online para mujeres en Valencia, toda España y españolas residentes en Europa (horario CET/GMT). Especialidades: psicología perinatal, infertilidad y reproducción asistida (FIV/ovodonación), duelo gestacional y perinatal, parto traumático (TEPT posparto) y terapia EMDR online. Factura sanitaria oficial para seguros privados de reembolso según condiciones particulares de cada póliza.
+```
+
+#### Ficha B — Asociación EMDR España (`emdr-es.org`)
+- **Dónde entrar:** `https://www.emdr-es.org/Account/Login` (`ACCESO SOCIOS` → activar visibilidad pública en `emdr-es.org/Terapeutas`)
+- **Nombre profesional:** `Alexandra Barroso Díaz`
+- **Credencial:** `Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)`
+- **Modalidad / Ámbito:** `Online · Adultos · Idioma: Español (España y Europa · CET/GMT)`
+- **URL destino prioritaria:** `https://alexandrabarroso.com/terapia-emdr/` *(si el formulario solo admite dominio raíz, usar `https://alexandrabarroso.com/`)*
+- **Email / Teléfono:** `contacto@alexandrabarroso.com` · `+34 644 873 567`
+- **Descripción para copiar y pegar:**
+```text
+Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, con más de 15 años de experiencia clínica y hospitalaria (residencia PIR en el Hospital Arnau de Vilanova de Valencia y etapa adjunta en el Hospital Vithas Valencia al Mar).
+
+Acompañamiento psicoterapéutico 100 % online en español (España y Europa · horario CET/GMT) orientado al reprocesamiento con terapia EMDR de parto traumático (TEPT posparto), pérdidas gestacionales y perinatales, trauma acumulativo en reproducción asistida (FIV/fallos de implantación), heridas de apego, trauma relacional y bloqueo emocional. Factura sanitaria oficial apta para solicitud de reembolso según condiciones particulares de cada póliza.
+
+Más información sobre el protocolo EMDR online: https://alexandrabarroso.com/terapia-emdr/
+```
+
+#### Snippet YAML exacto para `_data/seo.yml` (cuando Doctoralia apruebe `alexandra-barroso-diaz`)
+En cuanto moderación active la URL pública del perfil (verificar si el slug final es exactamente `https://www.doctoralia.es/alexandra-barroso-diaz/`), sustituir el bloque `sameAs:` en `_data/seo.yml` por:
+```yaml
+  sameAs:
+    # - "https://instagram.com/alexandrabarroso.psicologa" # Descomentar para activar
+    - "https://www.linkedin.com/in/alexandrabarrosodiaz/"
+    - "https://www.cop-cv.org/sede-electronica/busqueda-de-psicologos/psicologo/CV13539"
+    - "https://www.doctoralia.es/alexandra-barroso-diaz/"
+```
+*(Comprobar en navegador que la URL devuelva HTTP 200 antes de hacer el commit y desplegar).*
+
+---
+
+### 6.2. Cuatro fichas listas para Directorios Expat Europeos
+
+#### 1) TherapyRoute (`therapyroute.com`) — Prioridad 1 Europa
+- **URL destino:** `https://alexandrabarroso.com/psicologa-espanola-extranjero/`
+- **Titular / Tagline:** `Clinical Psychologist (PIR · Spain) & EMDR Therapist — Online in Spanish across Europe`
+- **Idiomas / Etiquetas:** `Spanish` · `Online Therapy` · `Expat` · `Perinatal` · `Infertility / IVF` · `Perinatal Grief` · `EMDR / Trauma`
+- **Área geográfica:** `Spain, Switzerland, France, United Kingdom, Germany, Netherlands (CET/GMT)`
+- **Descripción lista para copiar y pegar (español / inglés opcional):**
+```text
+Alexandra Barroso es Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, con más de 15 años de trayectoria clínica y hospitalaria en España (Hospital Arnau de Vilanova y Hospital Vithas Valencia al Mar).
+
+Ofrece psicoterapia 100 % online en español para mujeres residentes en Europa (Suiza, Francia, Reino Unido, Alemania, Países Bajos) en horario CET/GMT.
+
+Áreas de especialización clínica:
+• Psicología perinatal: embarazo, miedo al parto (tocofobia), depresión posparto, matrescencia y pensamientos intrusivos (TOC perinatal).
+• Infertilidad y reproducción asistida (FIV): acompañamiento emocional independiente de la clínica médica en betaespera, fallos de implantación y duelo genético en ovodonación.
+• Duelo gestacional y perinatal, IVET y embarazo arcoíris.
+• Terapia EMDR online: parto traumático (TEPT posparto), trauma relacional y apego.
+• Duelo migratorio y maternidad en el extranjero sin red familiar.
+
+Emisión de factura sanitaria oficial para tramitación de reembolso en seguros privados o internacionales según condiciones particulares de cada póliza.
+
+Web: https://alexandrabarroso.com/psicologa-espanola-extranjero/
+Contacto: contacto@alexandrabarroso.com | +34 644 873 567
+```
+
+#### 2) It's Complicated (`complicated.life`) — Prioridad 2 Europa
+- **URL destino:** `https://alexandrabarroso.com/psicologa-espanola-extranjero/`
+- **Titular:** `Psicóloga Especialista en Psicología Clínica (PIR · CV-13539) | Terapia Online y EMDR en Español`
+- **Ubicación / Modalidad:** `Online (Spain · CET/GMT)` · `Languages: Spanish`
+- **Temáticas:** `Expat life & relocation` · `Perinatal & postpartum` · `Fertility & IVF` · `Grief & loss` · `Trauma & EMDR` · `Perfectionism & burnout`
+- **Descripción lista para copiar y pegar:**
+```text
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), Licenciada en Psicología (Universidad Complutense de Madrid), Máster en Psicoterapia Integradora (Universidad de Alcalá) y terapeuta EMDR acreditada.
+
+Con más de 15 años de experiencia clínica y hospitalaria, acompaño online y en lengua materna a mujeres españolas e hispanohablantes que viven en Alemania, Suiza, Francia, Países Bajos o Reino Unido (horario CET/GMT).
+
+El encuadre terapéutico está orientado a procesos de alta sensibilidad clínica: duelo migratorio, maternidad sin red familiar, reincorporación laboral tras bajas maternales cortas, depresión posparto, ansiedad perinatal, infertilidad y FIV (de forma externa e independiente a tu clínica), duelo gestacional y reprocesamiento de parto traumático o trauma de apego con EMDR.
+
+Se emite factura sanitaria oficial española apta para valorar reembolso parcial o total según condiciones particulares de cada póliza privada o internacional.
+
+Información y primera toma de contacto: https://alexandrabarroso.com/psicologa-espanola-extranjero/
+```
+
+#### 3) Psico.org (`psico.org`) — Secciones Suiza y Alemania
+- **URL destino:** `https://alexandrabarroso.com/psicologa-espanola-suiza/`
+- **Nombre de ficha:** `Alexandra Barroso — Psicóloga Clínica Online (PIR · CV-13539)`
+- **Categorías:** `Psicología Clínica` · `Terapia EMDR` · `Psicología Perinatal` · `Terapia Online en Español`
+- **Descripción lista para copiar y pegar:**
+```text
+Alexandra Barroso es Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, con más de 15 años de experiencia clínica y hospitalaria.
+
+Consulta 100 % online en español (mismo huso horario CET) para mujeres residentes en Suiza (Zúrich, Ginebra, Basilea, Lausana) y Alemania (Berlín, Múnich, Fráncfort). Atención en salud perinatal (embarazo, depresión posparto, tocofobia y reincorporación laboral tras la baja maternal de 14 semanas en Suiza), infertilidad y FIV, duelo gestacional, parto traumático (TEPT posparto con EMDR) y duelo migratorio.
+
+Factura sanitaria oficial española para solicitar reembolso en seguros privados o internacionales según condiciones particulares de cada póliza. Nota: en Suiza la cobertura dentro de la aseguradora básica (LAMal) suele requerir prescripción y proveedor acreditado localmente.
+
+Más información: https://alexandrabarroso.com/psicologa-espanola-suiza/
+Contacto: contacto@alexandrabarroso.com
+```
+
+#### 4) Expat.com (`expat.com`) — Directorios Profesionales de Suiza y Francia
+- **URL destino (ficha Suiza):** `https://alexandrabarroso.com/psicologa-espanola-suiza/`
+- **URL destino (ficha Francia):** `https://alexandrabarroso.com/psicologa-espanola-francia/`
+- **Categoría:** `Salud y Bienestar` → `Psicólogos / Terapeutas en español`
+- **Texto para ficha Suiza:**
+```text
+Alexandra Barroso — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada (+15 años de experiencia hospitalaria y privada).
+
+Consulta 100 % online en español en horario CET para mujeres españolas en Zúrich, Ginebra, Basilea, Lausana y toda Suiza. Especializada en psicología perinatal (embarazo, posparto, pensamientos intrusivos y vuelta al trabajo tras la baja maternal de 14 semanas), infertilidad y reproducción asistida (FIV), duelo gestacional, parto traumático (EMDR) y duelo migratorio.
+
+Emisión de factura sanitaria oficial española apta para valorar reembolso en pólizas privadas o internacionales según condiciones particulares de cada póliza.
+
+Web: https://alexandrabarroso.com/psicologa-espanola-suiza/
+Email: contacto@alexandrabarroso.com
+```
+- **Texto para ficha Francia:**
+```text
+Alexandra Barroso — Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada (+15 años de experiencia hospitalaria y privada).
+
+Consulta 100 % online en español en horario CET para mujeres españolas en París, Lyon, Toulouse, Marsella y toda Francia. Especializada en psicología perinatal (embarazo, tocofobia, depresión posparto y matrescencia en el extranjero), infertilidad y reproducción asistida (FIV/ovodonación), duelo gestacional, parto traumático (TEPT posparto con EMDR) y adaptación migratoria.
+
+Emisión de factura sanitaria oficial española para tramitación de reembolso en mutuelles o seguros privados/internacionales según condiciones particulares de cada póliza.
+
+Web: https://alexandrabarroso.com/psicologa-espanola-francia/
+Email: contacto@alexandrabarroso.com
+```
+
+---
+
+### 6.3. Lista priorizada de URLs para Solicitar Indexación Manual en GSC (por ROI)
+
+> **Instrucción operativa:** Entra en **Google Search Console → Inspección de URLs**, pega cada URL en orden, pulsa **Solicitar indexación** (respetando la cuota diaria de GSC si se alcanza límite) y verifica posteriormente con:
+> `node 01-TOOLS/gsc-query.mjs --inspect "<URL>"`
+
+| Orden | URL completa | Motivo / Acción |
+|---:|---|---|
+| 1 | `https://alexandrabarroso.com/blog/parto-traumatico-tept-posparto-terapia-emdr/` | Indexación prioritaria (pilar EMDR + parto traumático) |
+| 2 | `https://alexandrabarroso.com/psicologa-espanola-suiza/` | Mercado europeo de alto valor (`CHE`) |
+| 3 | `https://alexandrabarroso.com/blog/baja-maternal-14-semanas-suiza-culpa-posparto/` | Long-tail transaccional Suiza |
+| 4 | `https://alexandrabarroso.com/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/` | Puente expat + parto traumático EMDR |
+| 5 | `https://alexandrabarroso.com/psicologa-espanola-francia/` | Mercado europeo (`FRA`) |
+| 6 | `https://alexandrabarroso.com/psicologa-espanola-paises-bajos/` | Mercado europeo (`NLD`) |
+| 7 | `https://alexandrabarroso.com/psicologa-espanola-londres/` | Mercado europeo (`GBR`) |
+| 8 | `https://alexandrabarroso.com/psicologa-espanola-berlin/` | Mercado europeo (`DEU`) |
+| 9 | `https://alexandrabarroso.com/blog/duelo-perinatal-gestacional-fases-apoyo/` | Re-indexar desambiguación frente a la landing pilar |
+| 10 | `https://alexandrabarroso.com/duelo-gestacional/` | Re-indexar snippet optimizado |
+| 11 | `https://alexandrabarroso.com/psicologa-espanola-extranjero/` | Re-indexar hub europeo y enlazado hacia países |
+| 12 | `https://alexandrabarroso.com/blog/infertilidad-pareja-crisis-sexo-programado/` | Post fertilidad publicado 21 dic |
+| 13 | `https://alexandrabarroso.com/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/` | Post fertilidad publicado 21 dic |
+| 14 | `https://alexandrabarroso.com/blog/infertilidad-secundaria-envidia-embarazos-culpa/` | Post fertilidad publicado 21 dic |
+| 15 | `https://alexandrabarroso.com/blog/miedo-embarazo-tras-fiv-infertilidad/` | Post fertilidad publicado 21 dic |

@@ -1,6 +1,6 @@
 ---
 title: "Embarazo arcoíris: cómo gestionar el miedo, la hipervigilancia y la ambivalencia tras una pérdida gestacional"
-seo_title: "Embarazo Arcoíris: Miedo e Hipervigilancia tras Pérdida | Alexandra Barroso"
+seo_title: "Embarazo Arcoíris: Miedo e Hipervigilancia tras Pérdida"
 seo_description: "¿Vives un embarazo arcoíris con miedo constante, pánico antes de cada ecografía y culpa por no disfrutar? Guía clínica PIR y EMDR para sostener esta etapa."
 seo_keywords:
   - "embarazo arcoiris miedo"
@@ -11,6 +11,7 @@ seo_keywords:
   - "terapia duelo gestacional online"
   - "terapia emdr embarazo tras perdida"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/
 categories: [Salud Perinatal]
 tags: [duelo-gestacional, psicologia-perinatal, embarazo-arcoiris, terapia-emdr]

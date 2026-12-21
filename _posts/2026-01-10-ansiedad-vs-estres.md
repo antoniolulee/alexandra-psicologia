@@ -1,8 +1,9 @@
 ---
 title: "Ansiedad vs Estrés: Cómo Diferenciarlos y Qué Hacer"
-seo_title: "Ansiedad vs. Estrés: Diferencias, Síntomas y Qué Hacer | Alexandra Barroso"
+seo_title: "Ansiedad vs. Estrés: Diferencias, Síntomas y Qué Hacer"
 seo_description: "Aprende a diferenciar entre ansiedad y estrés, identifica sus síntomas físicos y emocionales y descubre estrategias clínicas para recuperar la calma."
 date: 2026-01-10
+last_modified_at: 2026-12-22
 permalink: /bienestar-emocional/2026/01/10/ansiedad-vs-estres/
 categories: [Bienestar Emocional]
 author: "Alexandra Barroso"

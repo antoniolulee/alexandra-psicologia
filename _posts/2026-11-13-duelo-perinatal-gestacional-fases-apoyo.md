@@ -1,7 +1,7 @@
 ---
 title: "Duelo perinatal y gestacional: cómo transitar la pérdida de un bebé y validar el dolor que nadie nombra"
-seo_title: "Duelo Perinatal y Gestacional: Fases, Apoyo y Terapia Online | Alexandra Barroso"
-seo_description: "¿Atraviesas un duelo perinatal o gestacional? Comprende las fases del duelo por la pérdida de un bebé, el duelo desautorizado y cómo sanar en terapia online."
+seo_title: "Fases del Duelo Perinatal: Síntomas y Cómo Afrontarlo"
+seo_description: "Qué es el duelo perinatal, sus 4 etapas emocionales y físicas, rituales de despedida y señales de duelo complicado. Guía clínica para afrontarlo."
 seo_keywords:
   - "duelo perinatal"
   - "duelo gestacional"
@@ -12,6 +12,8 @@ seo_keywords:
   - "cómo afrontar la pérdida de un bebé"
   - "psicóloga duelo perinatal online"
 date: 2026-11-13
+last_modified_at: 2026-12-22
+about: ["Duelo perinatal", "Fases del duelo gestacional", "Duelo desautorizado"]
 permalink: /blog/duelo-perinatal-gestacional-fases-apoyo/
 categories: [Salud Perinatal]
 tags: [duelo-perinatal, duelo-gestacional, psicologia-perinatal, terapia-emdr, duelo-desautorizado]
@@ -30,9 +32,9 @@ faq:
     answer: "No hay un plazo único tras una pérdida, pero clínicamente recomendamos esperar a que el dolor agudo permita diferenciar al bebé fallecido de una futura gestación. Iniciar un acompañamiento en psicología perinatal online antes o durante el embarazo arcoíris ayuda a regular la ansiedad anticipatoria en las ecografías y a construir un vínculo seguro sin negar el duelo previo."
 ---
 
-Hay silencios que pesan más que cualquier palabra: el silencio de una sala de ecografías cuando el profesional detiene el monitor, o el silencio al regresar a casa con el cuerpo todavía habitado por los cambios del embarazo pero con los brazos vacíos. Si estás leyendo esto porque has perdido a tu bebé —ya sea en las primeras semanas de gestación, en una etapa avanzada o poco después de nacer—, lo primero que necesito decirte como psicóloga clínica es que **tu dolor es legítimo y tu bebé existió**.
+Hay silencios que pesan más que cualquier palabra: el silencio de una sala de ecografías cuando el profesional detiene el monitor, o el silencio al regresar a casa con el cuerpo todavía habitado por los cambios del embarazo pero con los brazos vacíos. Si estás leyendo esto porque has perdido a tu bebé —ya sea en las primeras semanas de gestación, en una etapa avanzada o poco después de nacer—, lo primero que necesito decirte como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)** es que **tu dolor es legítimo y tu bebé existió**.
 
-En nuestra cultura cuesta sostener la paradoja de que la vida y la muerte coincidan en el mismo origen. Cuando el entorno responde con frases bienintencionadas pero hirientes como *"eres joven, ya tendrás otro"* o *"al menos fue de pocas semanas"*, al desgarro de la pérdida se le suma una profunda soledad. Contar con un espacio seguro de [terapia de duelo perinatal online](/duelo-gestacional/) te permite nombrar lo ocurrido, desactivar la culpa y transitar este proceso a tu propio ritmo, dentro de un marco especializado de [psicología perinatal online](/psicologia-perinatal/).
+En nuestra cultura cuesta sostener la paradoja de que la vida y la muerte coincidan en el mismo origen. Cuando el entorno responde con frases bienintencionadas pero hirientes como *"eres joven, ya tendrás otro"* o *"al menos fue de pocas semanas"*, al desgarro de la pérdida se le suma una profunda soledad. Esta guía reúne información clínica para ayudarte a comprender las fases y señales de la pérdida; si además necesitas acompañamiento terapéutico individual, puedes acudir a mi servicio de [psicóloga especialista en duelo gestacional y perinatal online](/duelo-gestacional/), dentro de un marco especializado de [psicología perinatal online](/psicologia-perinatal/).
 
 > **Puntos clave del artículo (Resumen Clínico):**
 > - **El vínculo no se mide en semanas:** El apego prenatal comienza desde el deseo y la proyección de un hijo; una pérdida en el primer trimestre duele como la pérdida de un proyecto vital completo.
@@ -149,7 +151,7 @@ No hay un plazo único tras una pérdida, pero clínicamente recomendamos espera
 
 ---
 
-*Si sientes que este dolor te sobrepasa o necesitas un espacio clínico seguro, cálido y sin juicios donde poner palabras a lo vivido, no tienes por qué transitarlo en soledad. Puedes conocer cómo trabajo en mi área de [terapia especializada en duelo gestacional y perinatal](/duelo-gestacional/) o [solicitar una primera sesión de valoración online](/) para que podamos hablar con calma sobre cómo acompañarte.*
+*Si sientes que este dolor te sobrepasa o necesitas un espacio clínico seguro, cálido y sin juicios donde poner palabras a lo vivido, no tienes por qué transitarlo en soledad. Puedes conocer cómo trabajo en mi área de [terapia especializada en duelo gestacional y perinatal](/duelo-gestacional/) o [solicitar una primera sesión de valoración online](/#autoevaluacion) para que podamos hablar con calma sobre cómo acompañarte.*
 
 ---
 

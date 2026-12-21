@@ -1,7 +1,7 @@
 ---
 title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España): cómo sostener la betaespera a distancia"
 seo_title: "Fertilidad y FIV Viviendo en el Extranjero | Psicóloga PIR"
-seo_description: "¿Vives en Londres, Berlín u otro país europeo y atraviesas un tratamiento de FIV allí o viajando a España? Guía clínica para sostener la betaespera y el desgaste emocional."
+seo_description: "¿Vives en Europa y atraviesas una FIV allí o viajando a España? Guía clínica para sostener la betaespera y el desgaste emocional lejos de casa."
 seo_keywords:
   - "psicologa fertilidad fiv extranjero"
   - "reproduccion asistida viviendo en el extranjero"
@@ -10,7 +10,7 @@ seo_keywords:
   - "betaespera ansiedad psicologa online"
   - "apoyo psicologico infertilidad europa"
 date: 2026-12-09
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 permalink: /blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/
 categories: [Salud Perinatal]
 tags: [infertilidad, extranjero, psicologia-perinatal, duelo-gestacional, terapia-emdr]
@@ -32,7 +32,7 @@ faq:
 
 Llevas la medicación hormonal refrigerada en una bolsa térmica dentro de tu maleta de mano en el aeropuerto, calculando días de teletrabajo, vuelos a España o citas en una clínica privada de Londres o Berlín mientras nadie en tu oficina sabe lo que estás atravesando. Al volver a tu piso en el extranjero comienza la parte más silenciosa: los diez o doce días de **betaespera**, lejos de tu familia, observando cada molestia corporal y temiendo abrir el correo con el resultado.
 
-Como **Psicóloga Especialista en Psicología Clínica (vía PIR, Colegiada CV-13539)** especializada en [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/), acompaño habitualmente a mujeres españolas residentes en [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/) y otros países europeos que atraviesan tratamientos de FIV, inseminación u ovodonación entre dos fronteras.
+Como **Psicóloga Especialista en Psicología Clínica (vía PIR, Colegiada CV-13539)** especializada en [apoyo psicológico en infertilidad y reproducción asistida](/infertilidad/), acompaño habitualmente a mujeres españolas residentes en [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/) y [Francia y París](/psicologa-espanola-francia/) que atraviesan tratamientos de FIV, inseminación u ovodonación entre dos fronteras.
 
 > **Puntos clave del artículo (Resumen Clínico):**
 > - **Doble carga emocional:** A la montaña rusa hormonal de la FIV se suman vuelos, controles ecográficos en otro idioma, costes elevados y aislamiento social en el país de residencia.

@@ -1,6 +1,6 @@
 ---
 title: "Tocofobia o pánico al parto: qué es, tipos y preparación psicológica para recuperar la seguridad"
-seo_title: "Tocofobia o Pánico al Parto: Causas y Tratamiento | Alexandra Barroso"
+seo_title: "Tocofobia o Pánico al Parto: Causas y Tratamiento | PIR"
 seo_description: "¿Sientes pánico al embarazo o al parto? Guía clínica sobre tocofobia primaria y secundaria, síntomas, preparación psicológica perinatal y terapia EMDR."
 seo_keywords:
   - "tocofobia"
@@ -11,6 +11,7 @@ seo_keywords:
   - "terapia emdr miedo al parto"
   - "preparacion psicologica al parto"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/tocofobia-panico-al-parto-causas-tratamiento/
 categories: [Salud Perinatal]
 tags: [psicologia-perinatal, tocofobia, parto-traumatico, terapia-emdr]
@@ -59,7 +60,7 @@ El miedo fisiológico al parto es una inquietud adaptativa que se alivia con inf
 | **Impacto en decisiones** | Permite valorar opciones obstétricas con calma y flexibilidad. | Evitación estricta de la concepción pese al deseo de ser madre, o demanda urgente de cesárea por pánico. | Renuncia a tener más hijos pese a desearlos, o bloqueo severo al confirmar una nueva gestación. |
 | **Abordaje recomendado** | Educación maternal, red de apoyo y resolución de dudas con el equipo obstétrico. | Psicoterapia perinatal, regulación del sistema nervioso y trabajo cognitivo-emocional / EMDR preventivo. | Evaluación clínica PIR, reprocesamiento del trauma obstétrico previo con terapia EMDR y plan de seguridad. |
 
-En los casos de tocofobia secundaria, el sistema nervioso guarda el recuerdo del hospital como si el peligro siguiera ocurriendo en tiempo presente. Si reconoces que tu miedo nació a raíz de una experiencia obstétrica difícil, puede resultarte muy útil profundizar en cómo se manifiesta un [parto traumático y estrés postraumático posparto](/blog/parto-traumatico-tept-posparto-terapia-emdr/) y por qué no basta con que el informe médico diga que "todo salió bien".
+> **Tocofobia secundaria tras una mala experiencia obstétrica:** En los casos de tocofobia secundaria, el sistema nervioso guarda el recuerdo del hospital como si el peligro siguiera ocurriendo en tiempo presente. Si reconoces que tu miedo nació a raíz de una experiencia obstétrica difícil, consulta nuestra guía clínica sobre [cómo superar un parto traumático y el TEPT posparto con terapia EMDR](/blog/parto-traumatico-tept-posparto-terapia-emdr/) y por qué no basta con que el informe médico diga que "todo salió bien".
 
 ---
 

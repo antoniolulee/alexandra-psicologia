@@ -4,8 +4,8 @@
 # ============================================
 
 seo:
-  title: "Psicóloga Española en el Extranjero | Terapia Online Europa | Alexandra Barroso"
-  description: "Psicóloga Clínica vía PIR (CV-13539) para mujeres españolas en Europa (Londres, Berlín, UE). Terapia online en tu lengua materna: duelo migratorio, fertilidad, perinatal y EMDR."
+  title: "Psicóloga Española en el Extranjero Online | PIR"
+  description: "Psicóloga Clínica PIR (CV-13539) online en español para mujeres en Europa (CET/GMT). Lengua materna: duelo migratorio, fertilidad, perinatal y EMDR."
   breadcrumb: "Psicóloga Española en el Extranjero"
   keywords:
     - "psicóloga española online extranjero"
@@ -32,6 +32,8 @@ seo:
       name: "Bélgica"
     - "@type": "Country"
       name: "Francia"
+    - "@type": "Country"
+      name: "Estados Unidos"
 
 hero:
   badge: "Psicoterapia Clínica PIR en Español · Europa (CET / GMT)"
@@ -59,14 +61,15 @@ que_es:
 
     ### Ciudades europeas donde más acompaño a pacientes españolas
 
-    Si resides en alguno de los cuatro países con mayor comunidad de pacientes en mi consulta, puedes consultar la información específica sobre husos horarios, sistemas sanitarios y contexto local:
+    Si resides en alguno de los cinco países con mayor comunidad de pacientes en mi consulta, puedes consultar la información específica sobre husos horarios, sistemas sanitarios y contexto local:
 
     - **[Psicóloga española online en Londres y Reino Unido](/psicologa-espanola-londres/):** Diferencia de solo `-1h` (`GMT/BST`), alternativa clínica a las listas del NHS y acompañamiento en maternidad o fertilidad desde UK.
     - **[Psicóloga española online en Berlín y Alemania](/psicologa-espanola-berlin/):** Exactamente el mismo huso horario (`CET/CEST`), sin esperas de *Krankenkasse* y con enfoque en duelo migratorio, inviernos largos y maternidad lejos de casa.
     - **[Psicóloga española online en Francia y París](/psicologa-espanola-francia/):** Mismo huso horario (`CET/CEST`), sesiones clínicas de 50 min frente a las limitaciones de *Mon Soutien Psy* y apoyo en *congé maternité*, *PMA* y duelo migratorio.
     - **[Psicóloga española online en Países Bajos y Ámsterdam](/psicologa-espanola-paises-bajos/):** Mismo huso horario (`CET/CEST`), inicio ágil sin esperas de *huisarts* / *GGZ* y acompañamiento en maternidad (*verloskundige* / *kraamzorg*), fertilidad y EMDR.
-    - **[Psicóloga española online en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/):** Mismo huso horario (`CET/CEST`), atención confidencial 1 a 1 sin necesidad de *Anordnung* previa y factura sanitaria oficial PIR compatible con seguros privados de reembolso (según póliza).
+    - **[Psicóloga española online en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/):** Mismo huso horario (`CET/CEST`), atención confidencial 1 a 1 sin necesidad de *Anordnung* previa y factura sanitaria oficial PIR compatible con seguros privados de reembolso (según condiciones de tu póliza).
     - También acompaño habitualmente a mujeres españolas en **Dublín, Bruselas, Múnich y Luxemburgo**, manteniendo total sincronía horaria.
+    - **Costa Este de Estados Unidos (`EST/EDT`, `-6h`):** Compatibilidad horaria en horario de tarde en España (`15:00–20:00 CET`) para mujeres españolas e hispanohablantes residentes en Nueva York, Miami, Boston o Washington D. C. (`09:00–14:00 EST`).
 
 cuando_acudir:
   title: "¿Cuándo ayuda contar con una psicóloga española en el extranjero?"
@@ -111,6 +114,8 @@ enfoque:
     - **[Terapia EMDR Online](/terapia-emdr/) y [Trauma y Apego](/trauma-apego/):** Reprocesamiento de trauma relacional, heridas de apego, duelos a distancia o trauma obstétrico vivido en hospitales extranjeros, siempre en tu lengua materna.
     - **Psicoterapia integradora para el duelo migratorio:** Validación de la ambivalencia migratoria, regulación de la ansiedad y reconstrucción de tu identidad y red emocional en Europa.
 
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si necesitas atención urgente en Europa, recurre al **112** (Emergencias en la Unión Europea y España). En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Recursos locales: **999 / 111 NHS** y *Samaritans* **116 123** (Reino Unido); *TelefonSeelsorge* **0800 111 0 111** (Alemania); **3114** y **15** SAMU (Francia); **113 / 0800-0113** (Países Bajos); **143** y **144** (Suiza). Si resides en **Estados Unidos**, llama o envía SMS al **988** (*Suicide & Crisis Lifeline*, atención gratuita 24/7) o al **911** (emergencias).
+
 prueba_social:
   quote: "Hacer terapia en tu lengua materna te permite dejar de traducir lo que sientes y trabajar directamente en lo que necesitas sanar, sin listas de espera ni barreras culturales."
   highlights:
@@ -141,6 +146,8 @@ faq:
       answer: "La residencia hospitalaria PIR de 4 años en España equivale al máximo nivel de Psicología Clínica en Europa. Además de evitar meses de lista de espera local, te permite realizar terapia profunda o EMDR en tu lengua materna y con alguien que entiende sin explicaciones tu contexto familiar y cultural español."
     - question: "¿Cómo funcionan el pago y las facturas para seguros de reembolso desde Europa?"
       answer: "Puedes abonar cada sesión mediante enlace seguro con tarjeta (compatible con euros, libras o francos suizos) o por transferencia bancaria SEPA. Siempre recibes factura sanitaria oficial de Psicóloga Especialista en Psicología Clínica (PIR · Colegiada CV-13539) con NIF, que muchas pacientes presentan ante seguros privados de reembolso o pólizas internacionales (como Cigna Global, Bupa, Allianz Care o AXA) según las condiciones de su seguro."
+    - question: "¿Atiendes también a españolas residentes en Estados Unidos (Costa Este) o fuera de Europa?"
+      answer: "Sí, siempre que exista compatibilidad horaria con mi franja de tarde en España (15:00–20:00 CET), lo que cubre con comodidad la mañana en la Costa Este de Estados Unidos (EST/EDT, -6h: 09:00–14:00 EST en Nueva York, Miami, Boston o Washington D. C.). El acompañamiento se realiza en modalidad ambulatoria online bajo colegiación sanitaria española como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), con pago mediante tarjeta internacional (USD/EUR con conversión automática) y factura sanitaria oficial. La terapia online es un proceso programado y no cubre emergencias agudas: si estás en Estados Unidos y atraviesas una crisis urgente, contacta con el 988 (Suicide & Crisis Lifeline, gratuito 24/7) o con el 911 (emergencias)."
 
 cta_final:
   title: "Tu espacio terapéutico en español, estés en la ciudad europea que estés"

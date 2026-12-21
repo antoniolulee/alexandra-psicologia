@@ -1,7 +1,7 @@
 ---
 title: "Duelo migratorio en mujeres españolas en el extranjero: el síndrome de la vida partida y la culpa familiar"
-seo_title: "Duelo Migratorio en Mujeres Españolas en el Extranjero | Alexandra Barroso"
-seo_description: "¿Vives en Londres, Berlín u otra ciudad europea y sientes culpa familiar o sensación de no pertenecer a ningún sitio? Guía clínica sobre el duelo migratorio."
+seo_title: "Duelo Migratorio en Mujeres Españolas: Guía Clínica"
+seo_description: "¿Vives en Europa y sientes culpa familiar o sensación de no pertenecer a ningún sitio? Guía clínica sobre el duelo migratorio y la vida partida."
 seo_keywords:
   - "duelo migratorio psicologa online"
   - "duelo migratorio sintomas"
@@ -11,6 +11,7 @@ seo_keywords:
   - "psicologa espanola en berlin online"
   - "sindrome de la vida partida"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/duelo-migratorio-mujeres-espanolas-extranjero/
 categories: [Españolas en el Extranjero]
 tags: [duelo-migratorio, extranjero, psicologa-espanola-extranjero, ansiedad, duelo]
@@ -93,7 +94,7 @@ Elaborar el **duelo migratorio** no significa olvidar tus raíces ni forzarte a 
 3. **Pon límites sanos a la sobrecompensación:** Las visitas a España no tienen que convertirse en maratones agotadores para cumplir con todo el mundo; proteger tu descanso también protege tus relaciones.
 4. **Busca acompañamiento clínico en tu idioma materno:** Cuando el malestar se cronifica, se suma a un proceso de [maternidad en el extranjero](/blog/maternidad-en-el-extranjero-sin-tribu-posparto/) o reactiva viejas heridas vinculares, iniciar psicoterapia con una especialista que comparte tu idioma y contexto cultural acelera la regulación emocional.
 
-Si vives en Reino Unido o Alemania y sientes que llevas demasiado tiempo sosteniendo esta carga en silencio, puedes conocer cómo trabajamos desde [Londres y Reino Unido](/psicologa-espanola-londres/) o desde [Berlín y Alemania](/psicologa-espanola-berlin/), siempre en horario europeo compatible.
+Si vives en Europa y sientes que llevas demasiado tiempo sosteniendo esta carga en silencio, puedes conocer cómo trabajamos desde [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [Francia y París](/psicologa-espanola-francia/) o [Países Bajos y Ámsterdam](/psicologa-espanola-paises-bajos/), siempre en horario europeo compatible.
 
 ---
 

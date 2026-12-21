@@ -1,7 +1,7 @@
 ---
 title: "Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán: memoria emocional y EMDR"
-seo_title: "Terapia en tu Lengua Materna en el Extranjero y EMDR | Alexandra Barroso"
-seo_description: "¿Hablas inglés o alemán a diario pero te cuesta expresar lo que sientes en terapia? Descubre qué dice la neuropsicología sobre hacer psicoterapia y EMDR en español."
+seo_title: "Terapia en tu Lengua Materna y EMDR en el Extranjero"
+seo_description: "¿Hablas inglés o alemán pero te cuesta abrirte en terapia? Qué dice la neuropsicología sobre hacer psicoterapia y EMDR en español viviendo fuera."
 seo_keywords:
   - "terapia en lengua materna extranjero"
   - "hacer terapia en espanol en el extranjero"
@@ -10,6 +10,7 @@ seo_keywords:
   - "psicologa espanola en berlin online"
   - "bilinguismo y emociones psicoterapia"
 date: 2026-12-09
+last_modified_at: 2026-12-22
 permalink: /blog/terapia-lengua-materna-extranjero-emdr/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, terapia-emdr, trauma-apego, psicologa-espanola-extranjero, lengua-materna]
@@ -67,14 +68,14 @@ En **terapia EMDR (Desensibilización y Reprocesamiento por Movimientos Oculares
 Para que ese reprocesamiento sea completo, necesitamos trabajar con tres elementos profundamente ligados a la lengua materna:
 
 1. **La creencia negativa nuclear:** No resuena igual en el cuerpo decir *"I am not safe"* o *"Ich bin allein"* que escuchar internamente la frase exacta con la que te hablas desde niña en español (*"no puedo contar con nadie"*, *"si fallo dejarán de quererme"*).
-2. **La regulación somática y la voz terapéutica:** En momentos de alta activación emocional —como al abordar un [parto traumático](/blog/parto-traumatico-tept-posparto-terapia-emdr/) vivido en un hospital extranjero o un [duelo migratorio](/blog/duelo-migratorio-mujeres-espanolas-extranjero/)—, el sistema nervioso se calma mucho antes con cadencias, matices y contención en tu idioma nativo.
+2. **La regulación somática y la voz terapéutica:** En momentos de alta activación emocional —como al abordar un [parto traumático y el TEPT posparto con terapia EMDR](/blog/parto-traumatico-tept-posparto-terapia-emdr/) vivido en un hospital extranjero o un [duelo migratorio](/blog/duelo-migratorio-mujeres-espanolas-extranjero/)—, el sistema nervioso se calma mucho antes con cadencias, matices y contención en tu idioma nativo.
 3. **La precisión en el diagnóstico diferencial:** En cuadros complejos como los pensamientos intrusivos posparto, la ansiedad generalizada o el trauma relacional, explicar con exactitud cómo suena tu diálogo interno en español evita malentendidos clínicos.
 
 ---
 
 ## El valor invisible de compartir el código sociocultural
 
-Más allá del vocabulario, la psicoterapia ocurre dentro de una **cultura compartida**. Las españolas que residen en [Londres y Reino Unido](/psicologa-espanola-londres/) o en [Berlín y Alemania](/psicologa-espanola-berlin/) suelen señalar el alivio que supone no tener que justificar ante su psicóloga por qué su relación con sus padres tiene un nivel de cercanía distinto al del entorno anglosajón o centroeuropeo, qué pesa en una comida familiar de Navidad o cómo se vive en España la exigencia sobre la maternidad.
+Más allá del vocabulario, la psicoterapia ocurre dentro de una **cultura compartida**. Las españolas que residen en [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/) o [Francia y París](/psicologa-espanola-francia/) suelen señalar el alivio que supone no tener que justificar ante su psicóloga por qué su relación con sus padres tiene un nivel de cercanía distinto al del entorno anglosajón, francófono o centroeuropeo, qué pesa en una comida familiar de Navidad o cómo se vive en España la exigencia sobre la maternidad.
 
 Cuando tu terapeuta comprende ese trasfondo sin que tengas que dar contexto antropológico en cada sesión, el vínculo terapéutico se construye más rápido y el espacio se siente genuinamente seguro. Además, al tratarse de psicoterapia 100% online en horario europeo (`CET/GMT`), mantienes continuidad total incluso si cambias de ciudad o viajas temporalmente a España.
 

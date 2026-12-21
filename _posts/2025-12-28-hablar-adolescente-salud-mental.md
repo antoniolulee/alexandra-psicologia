@@ -1,8 +1,9 @@
 ---
 title: "Cómo Hablar con tu Hija Adolescente sobre Salud Mental"
-seo_title: "Cómo Hablar con tu Hija Adolescente sobre Salud Mental | Alexandra Barroso"
+seo_title: "Cómo Hablar de Salud Mental con tu Hija Adolescente | PIR"
 seo_description: "Guía clínica para madres y padres: cómo hablar de emociones y salud mental con tu hija adolescente, errores a evitar y señales de alerta."
 date: 2025-12-28
+last_modified_at: 2026-12-22
 permalink: /adolescentes/2025/12/28/hablar-adolescente-salud-mental/
 categories: [Bienestar Emocional]
 tags: [adolescentes, bienestar-emocional]
