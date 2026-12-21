@@ -93,7 +93,11 @@
   <meta name="author" content="{{ site.data.site.identity.name }}">
 
   <!-- Open Graph -->
+  {% if page.layout == 'post' %}
+  <meta property="og:type" content="article">
+  {% else %}
   <meta property="og:type" content="{{ site.data.seo.og.type }}">
+  {% endif %}
   <meta property="og:title"
     content="{% if seo_title %}{{ seo_title }}{% else %}{{ site.data.seo.meta.title }}{% endif %}">
   <meta property="og:description" content="{{ seo_description }}">
@@ -118,34 +122,60 @@
   {% endunless %}
 
   {% assign schema_area_served = page_data.seo.area_served | default: site.data.seo.schema.areaServed %}
-  <!-- Schema.org JSON-LD -->
+  <!-- Schema.org JSON-LD (@graph: MedicalBusiness + Person) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": {{ site.data.seo.schema.type | jsonify }},
-    "name": {{ site.data.seo.schema.name | jsonify }},
-    "description": {{ site.data.seo.schema.description | jsonify }},
-    "url": {{ site.data.seo.schema.url | jsonify }},
-    "telephone": {{ site.data.seo.schema.telephone | jsonify }},
-    "email": {{ site.data.seo.schema.email | jsonify }},
-    "address": {
-      "@type": {{ site.data.seo.schema.address.type | jsonify }},
-      "addressLocality": {{ site.data.seo.schema.address.addressLocality | jsonify }},
-      "addressRegion": {{ site.data.seo.schema.address.addressRegion | jsonify }},
-      "addressCountry": {{ site.data.seo.schema.address.addressCountry | jsonify }}
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": {{ site.data.seo.schema.geo.latitude | jsonify }},
-      "longitude": {{ site.data.seo.schema.geo.longitude | jsonify }}
-    },
-    "priceRange": {{ site.data.seo.schema.priceRange | jsonify }},
-    "medicalSpecialty": {{ site.data.seo.schema.medicalSpecialty | jsonify }},
-    "knowsAbout": {{ site.data.seo.schema.knowsAbout | jsonify }},
-    "areaServed": {{ schema_area_served | jsonify }},
-    "availableService": {{ site.data.seo.schema.availableService | jsonify }},
-    "availableLanguage": {{ site.data.seo.schema.availableLanguage | jsonify }},
-    "sameAs": {{ site.data.seo.schema.sameAs | jsonify }}
+    "@graph": [
+      {
+        "@type": {{ site.data.seo.schema.type | jsonify }},
+        "@id": {{ site.data.seo.schema.id | jsonify }},
+        "name": {{ site.data.seo.schema.name | jsonify }},
+        "description": {{ site.data.seo.schema.description | jsonify }},
+        "url": {{ site.data.seo.schema.url | jsonify }},
+        "image": {{ site.data.seo.schema.image | jsonify }},
+        "telephone": {{ site.data.seo.schema.telephone | jsonify }},
+        "email": {{ site.data.seo.schema.email | jsonify }},
+        "address": {
+          "@type": {{ site.data.seo.schema.address.type | jsonify }},
+          "addressLocality": {{ site.data.seo.schema.address.addressLocality | jsonify }},
+          "addressRegion": {{ site.data.seo.schema.address.addressRegion | jsonify }},
+          "addressCountry": {{ site.data.seo.schema.address.addressCountry | jsonify }}
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ site.data.seo.schema.geo.latitude | jsonify }},
+          "longitude": {{ site.data.seo.schema.geo.longitude | jsonify }}
+        },
+        "priceRange": {{ site.data.seo.schema.priceRange | jsonify }},
+        "medicalSpecialty": {{ site.data.seo.schema.medicalSpecialty | jsonify }},
+        "knowsAbout": {{ site.data.seo.schema.knowsAbout | jsonify }},
+        "areaServed": {{ schema_area_served | jsonify }},
+        "availableService": {{ site.data.seo.schema.availableService | jsonify }},
+        "availableLanguage": {{ site.data.seo.schema.availableLanguage | jsonify }},
+        "founder": {
+          "@id": {{ site.data.seo.schema.person.id | jsonify }}
+        },
+        "sameAs": {{ site.data.seo.schema.sameAs | jsonify }}
+      },
+      {
+        "@type": "Person",
+        "@id": {{ site.data.seo.schema.person.id | jsonify }},
+        "name": {{ site.data.seo.schema.person.name | jsonify }},
+        "url": {{ site.data.seo.schema.person.url | jsonify }},
+        "image": {{ site.data.seo.schema.person.image | jsonify }},
+        "jobTitle": {{ site.data.seo.schema.person.jobTitle | jsonify }},
+        "description": {{ site.data.seo.schema.person.description | jsonify }},
+        "hasCredential": {{ site.data.seo.schema.person.hasCredential | jsonify }},
+        "alumniOf": {{ site.data.seo.schema.person.alumniOf | jsonify }},
+        "memberOf": {{ site.data.seo.schema.person.memberOf | jsonify }},
+        "knowsAbout": {{ site.data.seo.schema.knowsAbout | jsonify }},
+        "worksFor": {
+          "@id": {{ site.data.seo.schema.id | jsonify }}
+        },
+        "sameAs": {{ site.data.seo.schema.sameAs | jsonify }}
+      }
+    ]
   }
   </script>
 

@@ -59,26 +59,30 @@ twitter:
   image: "/assets/images/alexandra-hero.webp"
 
 # Schema.org (JSON-LD)
-# Definimos "Psychologist" con énfasis en servicio virtual
+# Grafo semántico válido: MedicalBusiness (#practice) + Person (#alexandra-barroso)
 schema:
-  type: "Psychologist"
-  name: "Alexandra Barroso"
-  description: "Psicóloga clínica colegiada vía PIR especializada en terapia online en español para mujeres en Europa (Londres, Berlín, UE) y España. Experta en Fertilidad, Psicología Perinatal, Duelo Gestacional, EMDR, Trauma, Apego y Duelo Migratorio."
+  id: "https://alexandrabarroso.com/#practice"
+  type: "MedicalBusiness"
+  name: "Alexandra Barroso Psicología"
+  description: "Consulta de Psicología Clínica Online (vía PIR · Colegiada CV-13539) especializada en salud reproductiva de la mujer, fertilidad, reproducción asistida (FIV), psicología perinatal, duelo gestacional, EMDR y terapia en español para mujeres en Europa y España."
   url: "https://alexandrabarroso.com"
+  image: "https://alexandrabarroso.com/assets/images/alexandra-hero.webp"
   telephone: "+34644873567"
   email: "contacto@alexandrabarroso.com"
-  
+
   # Especialidades médicas / psicológicas
   medicalSpecialty:
     - "Psychology"
     - "Clinical Psychology"
-  
+
   knowsAbout:
+    - "Psicología de la Fertilidad y Reproducción Asistida"
+    - "Infertilidad, FIV, Betaespera y Ovodonación"
+    - "Duelo Genético"
     - "Psicología Perinatal"
     - "Salud Perinatal Online"
     - "Duelo Gestacional y Perinatal"
     - "Depresión Posparto"
-    - "Infertilidad y Reproducción Asistida"
     - "Terapia EMDR Online para Adultos"
     - "Especialista en Trauma EMDR"
     - "Trauma y Apego"
@@ -87,22 +91,21 @@ schema:
     - "Psicoterapia para Españoles en el Extranjero"
     - "Maternidad en el Extranjero"
 
-  # Dirección física real (Valencia) para Google My Business y confianza
-  # Aunque el servicio sea online, Google necesita ubicar al profesional en un sitio.
+  # Dirección física real (Valencia) para SEO local y entidad sanitaria
   address:
     type: "PostalAddress"
     addressLocality: "Valencia"
     addressRegion: "Valencia"
     addressCountry: "ES"
-  
+
   # Coordenadas de Valencia (centro aprox)
   geo:
     latitude: "39.4699"
     longitude: "-0.3763"
-  
+
   priceRange: "€€"
-  
-  # CRÍTICO: Alcance internacional europeo en español (Reino Unido, Alemania, Francia, Países Bajos, Europa y España)
+
+  # Alcance internacional europeo en español (Reino Unido, Alemania, Francia, Países Bajos, Suiza, Europa y España)
   areaServed:
     - "@type": "Country"
       name: "Reino Unido"
@@ -130,20 +133,55 @@ schema:
       name: "España"
     - "@type": "Place"
       name: "Europa"
-  
-  # Propiedad específica para indicar servicio online (si es soportado por Google)
+
+  # Servicio clínico online (claves JSON-LD válidas con @type)
   availableService:
-    type: "PsychologicalTreatment"
+    "@type": "PsychologicalTreatment"
+    name: "Psicoterapia Clínica Online (Fertilidad, Perinatal y EMDR)"
     serviceType: "Online Therapy"
     availableChannel:
-      type: "ServiceChannel"
+      "@type": "ServiceChannel"
       serviceUrl: "https://alexandrabarroso.com"
       serviceLocation:
-        type: "VirtualLocation"
+        "@type": "VirtualLocation"
+        url: "https://alexandrabarroso.com"
 
   availableLanguage:
     - "Spanish"
-  
+
   sameAs:
     # - "https://instagram.com/alexandrabarroso.psicologa" # Descomentar para activar
     - "https://www.linkedin.com/in/alexandrabarrosodiaz/"
+
+  # Entidad Person para E-E-A-T y grafo semántico
+  person:
+    id: "https://alexandrabarroso.com/#alexandra-barroso"
+    name: "Alexandra Barroso"
+    url: "https://alexandrabarroso.com/sobre-mi/"
+    image: "https://alexandrabarroso.com/assets/images/alexandra-hero.webp"
+    jobTitle: "Psicóloga Especialista en Psicología Clínica (vía PIR)"
+    description: "Psicóloga Especialista en Psicología Clínica vía PIR (Colegiada CV-13539) con más de 15 años de experiencia clínica y hospitalaria. Especializada en fertilidad, reproducción asistida, psicología perinatal, duelo gestacional y terapia EMDR online."
+    hasCredential:
+      - "@type": "EducationalOccupationalCredential"
+        credentialCategory: "Especialidad Sanitaria Oficial"
+        name: "Psicóloga Especialista en Psicología Clínica (vía PIR)"
+        recognizedBy:
+          "@type": "Organization"
+          name: "Ministerio de Sanidad de España"
+      - "@type": "EducationalOccupationalCredential"
+        credentialCategory: "Colegiación Profesional"
+        name: "Psicóloga Colegiada CV-13539"
+        recognizedBy:
+          "@type": "Organization"
+          name: "Colegio Oficial de Psicología de la Comunitat Valenciana (COPCV)"
+    alumniOf:
+      - "@type": "CollegeOrUniversity"
+        name: "Universidad Complutense de Madrid"
+      - "@type": "CollegeOrUniversity"
+        name: "Universidad de Alcalá"
+      - "@type": "Hospital"
+        name: "Hospital Arnau de Vilanova de Valencia"
+    memberOf:
+      "@type": "Organization"
+      name: "Colegio Oficial de Psicología de la Comunitat Valenciana (COPCV)"
+      url: "https://www.cop-cv.org/"

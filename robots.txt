@@ -1,7 +1,21 @@
-# Robots.txt for Alexandra Barroso - Psicóloga Clínica
+# Robots.txt for Alexandra Barroso - Psicóloga Clínica (vía PIR · Colegiada CV-13539)
 
 User-agent: *
 Allow: /
 
-# Sitemap location
+# Motores de búsqueda y respuesta con IA (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Sitemap & LLM Entity Map
 Sitemap: https://alexandrabarroso.com/sitemap.xml
+# llms.txt: https://alexandrabarroso.com/llms.txt
