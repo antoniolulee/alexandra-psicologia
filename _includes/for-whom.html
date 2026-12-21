@@ -54,13 +54,13 @@
     {% if site.data.site.for_whom.expat_highlight %}
     {% assign expat = site.data.site.for_whom.expat_highlight %}
     <div
-      class="mt-10 p-8 bg-white dark:bg-dark-secondary rounded-xl shadow-sm border border-primary/25 dark:border-dark-primary/30 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-      <div class="flex items-start gap-4 max-w-2xl">
+      class="mt-10 p-8 bg-white dark:bg-dark-secondary rounded-xl shadow-sm border border-primary/25 dark:border-dark-primary/30 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
+      <div class="flex items-start gap-4 flex-1 min-w-0 max-w-2xl">
         <div
           class="w-12 h-12 rounded-full bg-primary/10 dark:bg-dark-primary/10 text-primary dark:text-dark-primary flex items-center justify-center flex-shrink-0">
           {% include icon.html name="globe" class="w-6 h-6" %}
         </div>
-        <div>
+        <div class="min-w-0">
           <span
             class="inline-block text-xs font-bold uppercase tracking-wider text-accent-strong dark:text-dark-accent mb-1">
             {{ expat.badge }}
@@ -73,7 +73,7 @@
           </p>
         </div>
       </div>
-      <div class="flex flex-wrap gap-3 lg:justify-end flex-shrink-0">
+      <div class="flex flex-wrap gap-3 lg:flex-1 lg:max-w-xl lg:justify-end min-w-0">
         {% for link in expat.links %}
         <a href="{{ link.url }}"
           class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2.5 rounded-md border border-primary/35 dark:border-dark-primary/40 bg-secondary/40 dark:bg-dark-secondary-alt text-sm font-medium text-primary dark:text-dark-primary hover:bg-primary hover:text-white dark:hover:bg-dark-primary dark:hover:text-dark-secondary transition-colors duration-300">
