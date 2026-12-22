@@ -1,7 +1,9 @@
 ---
 author: Antonio Lu Lee
 branch: enlaces-tocofobia
-status: completed
+status: done
+merged: 2026-12-22
+merged_by: Antonio Lu Lee
 ---
 # Refuerzo de enlazado contextual hacia `/blog/tocofobia-panico-al-parto-causas-tratamiento/`
 
@@ -38,4 +40,4 @@ Sacar a `/blog/tocofobia-panico-al-parto-causas-tratamiento/` (pos. `14,2` y 1 c
 - **Verificación deontológica sobre el diff:** `DEONTOLOGY_DIFF_CLEAN` (anclas semánticas descriptivas, sin `PGS` ni promesas garantistas).
 
 ## Next
-- Cuando la sesión paralela cierre y haga commit en `main`, commitear esta rama (`enlaces-tocofobia`), fusionarla en `main`, enlazar este FTD en `02-DOCS/wiki/index.md` y eliminar el worktree `.worktrees/enlaces-tocofobia`.
+Fusionado en main el 2026-12-22 (6b68bad).
