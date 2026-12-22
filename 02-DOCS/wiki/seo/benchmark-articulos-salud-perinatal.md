@@ -358,7 +358,7 @@ Para dominar el vertical no basta con recibir visitas: el tráfico debe **canali
 
 ## 8. Alineación con Datos Reales de Google Search Console
 
-Los 10 artículos priorizados refuerzan directamente las consultas donde `alexandrabarroso.com` ya tiene tracción comprobada en Google España (auditoría de los últimos 3 meses en `02-DOCS/wiki/seo/auditoria-search-console-2026-11-11.md`):
+Los 10 artículos priorizados refuerzan directamente las consultas donde `alexandrabarroso.com` ya tiene tracción comprobada en Google España (auditoría de los últimos 3 meses en `02-DOCS/wiki/seo/auditorias/auditoria-search-console-2026-11-11.md`):
 
 * **`/psicologia-perinatal/` (1.342 impresiones):** `salud perinatal online` (107 imp, pos. 17,6), `psicologia perinatal online` (470 imp, pos. 34,1), `psicologa perinatal online` (273 imp, pos. 34,2) y `psicologa postparto online` (30 imp, pos. 34,3).
 * **`/duelo-gestacional/` (100 impresiones, 2 clics):** `duelo gestacional` (pos. 17,6) y `terapia de duelo perinatal` (17 imp, pos. 30,3).

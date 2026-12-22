@@ -31,7 +31,7 @@ tags: [seo, geo, aeo, internacional, europa, londres, berlin, salud-perinatal, f
   3. `/psicologa-espanola-berlin/` — Ola 1: Berlín y Alemania (`0h CET/CEST`, listas de espera *Krankenkasse*, *Elternzeit*/*Hebamme*, inviernos y duelo migratorio).
   4. `/psicologa-espanola-francia/` — Ola 2: Francia y París (`0h CET/CEST`, limitaciones de *Mon Soutien Psy*, *congé maternité* / *sage-femme*, *PMA* y recursos `3114`/`15`/`112`).
   5. `/psicologa-espanola-paises-bajos/` — Ola 2: Países Bajos y Ámsterdam (`0h CET/CEST`, filtro *huisarts* / listas *GGZ*, choque sanitario *verloskundige* / *kraamzorg* y recursos `113`/`0800-0113`/`112`).
-  6. `/psicologa-espanola-suiza/` — Perfil Privado / Alto Poder Adquisitivo: Suiza — Zúrich y Ginebra (`0h CET/CEST`, comparativa *LAMal/Anordnung* vs. `160–220 CHF` vs. PIR, baja maternal 14 semanas, factura PIR para seguros de reembolso y recursos `143`/`144`/`112`).
+  6. `/psicologa-espanola-suiza/` — Perfil Privado / Alto Poder Adquisitivo: Suiza — Zúrich y Ginebra (`0h CET/CEST`, comparativa de cobertura *LAMal/Anordnung*, consulta privada local y consulta privada online desde España, baja maternal 14 semanas, factura PIR para seguros de reembolso y recursos `143`/`144`/`112`).
 - **Integración Home, Footer y Autoevaluación:** Enlazado interno a 1 clic desde la Home (`for_whom.expat_highlight` y 3.er pilar en `#especialidades`), Footer global y nueva rama `extranjero` en la autoevaluación interactiva Alpine.js.
 
 ---
@@ -57,10 +57,10 @@ Todos los artículos se producirán siguiendo el pipeline `redactor-clinico` →
 
 ## 4. Autoridad Externa y Medios de la Diáspora Europea
 
-Coordinado con [plan-autoridad-externa-offpage.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md) y [kit-fase-1-autoridad-externa.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md):
-- **Directorios expat compatibles con colegiación COP/PIR española (100 % online):** **TherapyRoute** (`therapyroute.com`), **It's Complicated** (`complicated.life`), **Psico.org** (`psico.org`, secciones Suiza y Alemania), **Expat.com** (`expat.com`, Suiza/Francia/UK/Alemania), **LocalNative** (`localnative.space`) y **My International Therapy** (`my-international-therapy.com`). *(Descartados por exigir homologación local: FSP, HCPC/BACP, Kassenzulassung y Doctolib).*
+Coordinado con [estrategia.md](offpage/estrategia.md) y [plantillas.md](offpage/plantillas.md):
+- **Directorios expat compatibles con colegiación COP/PIR española (100 % online):** **TherapyRoute** (`therapyroute.com`, plan gratuito cerrado desde 2026-12-22; solo *Pro* de pago), **It's Complicated** (`complicated.life`), **Psico.org** (`psico.org`, secciones Suiza y Alemania), **Expat.com** (`expat.com`, Suiza/Francia/UK/Alemania), **LocalNative** (`localnative.space`) y **My International Therapy** (`my-international-therapy.com`). *(Descartados por exigir homologación local: FSP, HCPC/BACP, Kassenzulassung y Doctolib).*
 - **Medios y guías de españoles en Europa (backlinks contextuales + guías de salud):**
-  - **Suiza:** **`roadtoswiss.com`** (apartado de *Salud en español* → `/psicologa-espanola-suiza/`).
+  - **Suiza:** **`roadtoswiss.com`** (apartado de *Salud en español* → `/psicologa-espanola-suiza/`), `espanoles.ch`, `suizaespanol.com`, `noticiassuiza.ch` y SWI swissinfo.ch en español. Plan detallado del vertical en [estrategia-vertical-suiza.md](estrategia-vertical-suiza.md).
   - **Berlín / Alemania:** **`berlinamateurs.com`** (guías prácticas y colaboraciones de duelo migratorio → `/psicologa-espanola-berlin/`).
   - **Londres / Reino Unido:** ***El Ibérico*** (guía de servicios y colaboraciones editoriales → `/psicologa-espanola-londres/`).
 - **Digital PR internacional:** **Qwoted** y **Featured** para menciones como especialista clínica PIR en medios internacionales o ediciones globales en español.

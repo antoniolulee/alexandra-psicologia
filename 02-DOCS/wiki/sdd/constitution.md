@@ -5,13 +5,13 @@ description: The non-negotiable principles every development and content phase o
 tags: [sdd, constitution]
 timestamp: 2026-11-11T20:22:00Z
 topic: sdd
-version: v1.0.0
+version: v1.0.1
 status: ratified
 ---
 
 # Alexandra Barroso Psicología — Constitution
 
-> Version: v1.0.0 · Ratified: 2026-11-11 · Last amended: 2026-11-11
+> Version: v1.0.1 · Ratified: 2026-11-11 · Last amended: 2026-12-22
 > The non-negotiable principles every rsc-sdd phase obeys.
 
 ## 1. Stack canon
@@ -53,7 +53,7 @@ status: ratified
 
 ## 8. Knowledge & decisions
 
-17. **Registro de decisiones:** Toda decisión técnica o de diseño relevante se añade a `02-DOCS/wiki/harness/decisions.md`.
+17. **Registro de decisiones:** Las decisiones técnicas y de arquitectura se registran en [Harness](../harness/decisions.md). Las de posicionamiento, captación y conversión se registran en [Negocio](../negocio/decisiones.md).
 
 ---
 
@@ -76,3 +76,4 @@ Un cambio solo está listo para merge y producción cuando:
 | Date | Version | Change | Why |
 |------|---------|--------|-----|
 | 2026-11-11 | v1.0.0 | Ratificación formal de la constitución del proyecto. | Aprobada por el usuario responsable para gobernar las fases de desarrollo ASDD. |
+| 2026-12-22 | v1.0.1 | Se documentan los dos registros de decisiones y sus rutas. | Reorganización de la memoria del proyecto. |

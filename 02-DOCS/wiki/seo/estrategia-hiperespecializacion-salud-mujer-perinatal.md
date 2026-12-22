@@ -18,7 +18,7 @@ tags: [seo, cro, psicologia-perinatal, reproduccion-asistida, duelo-gestacional,
 El mercado de la **psicología perinatal y reproductiva online en España** presenta tres dinámicas estructurales favorables:
 
 1. **Auge de la reproducción asistida y necesidad de acompañamiento independiente:** España lidera Europa en tratamientos de fertilidad (más de 160.000 ciclos anuales entre FIV, inseminación artificial y ovodonación). Un porcentaje elevado de pacientes experimenta ansiedad clínica o síntomas depresivos durante los ciclos y busca apoyo psicológico **externo a su clínica de fertilidad** para disponer de un espacio neutral sin temor a interferir en su tratamiento médico.
-2. **Búsqueda nocturna en soledad y alta conversión móvil:** Las dudas de crisis (betaespera, aborto espontáneo, miedo al parto, pensamientos intrusivos posparto) se consultan principalmente en franja nocturna desde dispositivos móviles. Los datos reales de Search Console (`02-DOCS/wiki/seo/auditoria-search-console-2026-11-11.md`) confirman que el CTR móvil (`1,01 %`) duplica al de escritorio (`0,54 %`).
+2. **Búsqueda nocturna en soledad y alta conversión móvil:** Las dudas de crisis (betaespera, aborto espontáneo, miedo al parto, pensamientos intrusivos posparto) se consultan principalmente en franja nocturna desde dispositivos móviles. Los datos reales de Search Console (`02-DOCS/wiki/seo/auditorias/auditoria-search-console-2026-11-11.md`) confirman que el CTR móvil (`1,01 %`) duplica al de escritorio (`0,54 %`).
 3. **Encaje nativo de la terapia 100 % online:** En psicología perinatal y reproductiva la modalidad online no es un sustituto menor, sino una ventaja asistencial objetiva: permite atender a mujeres en reposo gestacional, en el puerperio inmediato con el bebé en brazos, tras un parto traumático o entre citas médicas impredecibles de FIV.
 
 ### Los 5 Viajes Clínicos de la Paciente
@@ -112,7 +112,7 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
 
 ## 5. Estrategia de Autoridad Externa y Backlinks Perinatales, Duelo y Marca (Actualización Dic 2026)
 
-Para romper el techo de autoridad detectado en GSC (`0` enlaces externos) y empujar `/psicologia-perinatal/`, `/duelo/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/sobre-mi/` al Top 10, esta estrategia se coordina directamente con [plan-autoridad-externa-offpage.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md):
+Para romper el techo de autoridad detectado en GSC (`0` enlaces externos) y empujar `/psicologia-perinatal/`, `/duelo/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/sobre-mi/` al Top 10, esta estrategia se coordina directamente con [estrategia.md](offpage/estrategia.md):
 
 1. **Sociedades y asociaciones hiper-temáticas (Perinatal y Duelo):**
    - **AEPP (`asociacionpsicologiaperinatal.es`):** directorio nacional de especialistas en psicología perinatal (online).
