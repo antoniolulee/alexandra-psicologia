@@ -89,6 +89,7 @@ El análisis de rendimiento de Google Search Console (`02-DOCS/wiki/seo/auditori
   - `/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/`
   - `/blog/infertilidad-secundaria-envidia-embarazos-culpa/`
   - `/blog/miedo-embarazo-tras-fiv-infertilidad/`
-- **Off-Page y Medición (Pendiente — 30–90 días):**
-  - Activar backlinks y menciones de entidad (COPCV, SEF/perinatal, asociaciones de pacientes como Red Nacional de Infértiles, colaboraciones editoriales y GBP Valencia optimizado para `apoyo psicológico FIV Valencia`).
-  - Medir mensualmente en GSC (impresiones, CTR y posición de `/infertilidad/` y los 9 artículos del clúster), GA4 (`generate_lead` WhatsApp vs. Email) y pruebas de citabilidad en ChatGPT Search, Perplexity y Google AI Overviews.
+- **Off-Page y Medición (En curso — 30–90 días, coordinado con `plan-autoridad-externa-offpage.md`):**
+  - **Directorios y sociedades de fertilidad:** alta como gabinete colaborador en **Red Nacional de Infértiles (`redinfertiles.com`)** (con cobertura Valencia/online), alta en el directorio de Psicología y colaboraciones firmadas en **Reproducción Asistida ORG (`reproduccionasistida.org`)**, y valoración de vinculación con el *Grupo de Interés en Psicología* de la **SEF (`sefertilidad.net`)**.
+  - **Autoridad general y Digital PR:** cierre de **COPCV** (`Webs de Colegiad@s`), **Reportaro (`reportaro.com`)** (alertas de prensa en Salud Mental), portales de salud (**Webconsultas**, **CuídatePlus**, **Bebés y Más**) y **GBP Valencia** optimizado para empujar `apoyo psicológico FIV Valencia` (ya en pos. `16,6` en GSC) al Top 10.
+  - Medir mensualmente en GSC (indexación de `/infertilidad/`, impresiones, CTR y posición de los 9 artículos del clúster), GA4 (`generate_lead` WhatsApp vs. Email) y pruebas de citabilidad en ChatGPT Search, Perplexity y Google AI Overviews.

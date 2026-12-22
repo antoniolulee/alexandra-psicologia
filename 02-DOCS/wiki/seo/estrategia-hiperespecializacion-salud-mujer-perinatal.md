@@ -108,3 +108,17 @@ Este mapa amplía la hoja de ruta inicial de `02-DOCS/wiki/seo/benchmark-articul
    - Caja CTA final contextualizada por clúster (mensaje de WhatsApp pre-rellenado con el título del artículo + enlace secundario hacia la landing pilar correspondiente).
    - Filtros interactivos por categoría/etapa en `/blog/` con Alpine.js manteniendo todos los nodos en el DOM para el rastreo SEO.
 
+---
+
+## 5. Estrategia de Autoridad Externa y Backlinks Perinatales, Duelo y Marca (Actualización Dic 2026)
+
+Para romper el techo de autoridad detectado en GSC (`0` enlaces externos) y empujar `/psicologia-perinatal/`, `/duelo/`, `/duelo-gestacional/`, `/terapia-emdr/` y `/sobre-mi/` al Top 10, esta estrategia se coordina directamente con [plan-autoridad-externa-offpage.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md):
+
+1. **Sociedades y asociaciones hiper-temáticas (Perinatal y Duelo):**
+   - **AEPP (`asociacionpsicologiaperinatal.es`):** directorio nacional de especialistas en psicología perinatal (online).
+   - **Sociedad Marcé Española (MARES):** sociedad científica de referencia en salud mental perinatal.
+   - **Asociaciones de duelo gestacional y perinatal:** **Nubesma** (Comunidad Valenciana), **Umamanita** (`umamanita.es`), **FEDUP** (`fedupduelo.org`), **Petits amb Llum** (`petitsambllum.org`) y **Red El Hueco de mi Vientre** (`redelhuecodemivientre.es`) para red de derivación clínica y recursos recomendados.
+2. **Directorios sanitarios y colegiados en España:** **COPCV** (`Webs de Colegiad@s`), **Asociación EMDR España** (`emdr-es.org`), **Doctoralia**, **MundoPsicólogos**, **`psicologos.org.es`** y **`cliini.es`**.
+3. **Digital PR y prensa sanitaria (DA 70–90+ sin coste):** **Reportaro (`reportaro.com`)** (alertas diarias en *Salud Mental* con respuesta `< 2 h`), **Infocop (`infocop.es`)**, y artículos firmados por especialista PIR en **Webconsultas**, **CuídatePlus** y **Bebés y Más**.
+4. **Entidad académica y defensa de marca (`alexandra barroso`):** perfiles de docencia/alumni (academias PIR, UCM, UAH) y nodos académicos (**ORCID**, **ResearchGate**, **Google Scholar**, **Dialnet**) enlazando a `/sobre-mi/`.
+

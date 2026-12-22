@@ -388,3 +388,80 @@ Email: contacto@alexandrabarroso.com
 | 13 | `https://alexandrabarroso.com/blog/beta-negativa-cuando-parar-tratamientos-fertilidad/` | Post fertilidad publicado 21 dic |
 | 14 | `https://alexandrabarroso.com/blog/infertilidad-secundaria-envidia-embarazos-culpa/` | Post fertilidad publicado 21 dic |
 | 15 | `https://alexandrabarroso.com/blog/miedo-embarazo-tras-fiv-infertilidad/` | Post fertilidad publicado 21 dic |
+
+---
+
+### 6.4. Plantillas de Correo Ético para Nuevas Fuentes Prioritarias
+
+> **Uso:** Correos sobrios, no comerciales y alineados con el Código Deontológico del Psicólogo. Mantienen la firma canónica (**Psicóloga Especialista en Psicología Clínica · vía PIR · Colegiada CV-13539**) y la fórmula prudente de reembolso (**según condiciones particulares de cada póliza**).
+
+#### 1) Asociación Red Nacional de Infértiles (`redinfertiles.com`) — Directorio de Gabinetes Colaboradores
+- **Objetivo:** Alta en el listado de gabinetes psicológicos colaboradores (cobertura Valencia y 100 % online España/Europa) enlazando a `https://alexandrabarroso.com/infertilidad/`.
+```text
+Asunto: Solicitud de colaboración como Psicóloga Clínica PIR (Valencia / Online) — Red Nacional de Infértiles
+
+Hola equipo de Red Nacional de Infértiles,
+
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada, afincada en Valencia y con consulta privada 100 % online para España y Europa.
+
+Acompaño de forma independiente a las clínicas de fertilidad a mujeres y parejas que atraviesan infertilidad, ciclos de FIV, ansiedad en la betaespera, fallos de implantación de repetición, duelo genético en ovodonación y el momento de decidir si continuar o cerrar tratamientos.
+
+Me pongo en contacto porque valoro mucho la labor de apoyo que hacéis y me gustaría consultar los requisitos para incorporarme a vuestro directorio de gabinetes psicológicos colaboradores, ofreciendo condiciones preferentes para vuestras asociadas.
+
+Os dejo mi página especializada y una guía clínica gratuita que suelo compartir con pacientes:
+- Servicio especializado: https://alexandrabarroso.com/infertilidad/
+- Guía clínica gratuita: https://alexandrabarroso.com/blog/impacto-psicologico-reproduccion-asistida-fiv/
+
+Quedo a vuestra disposición para ampliar cualquier documentación de colegiación o concertar una breve llamada.
+
+Un saludo cordial,
+Alexandra Barroso
+Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)
+https://alexandrabarroso.com | contacto@alexandrabarroso.com
+```
+
+#### 2) Asociación Nubesma (Comunidad Valenciana) — Red de Derivación y Recursos en Duelo Perinatal
+- **Objetivo:** Puesta a disposición en su red de psicólogas perinatales de confianza en Valencia/Comunitat y posible inclusión en recursos recomendados enlazando a `https://alexandrabarroso.com/duelo-gestacional/` (y `/duelo/`).
+```text
+Asunto: Presentación clínica y puesta a disposición en duelo gestacional y perinatal (PIR · Valencia)
+
+Hola equipo de Nubesma,
+
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539, residencia hospitalaria en el Hospital Arnau de Vilanova de Valencia) y terapeuta EMDR acreditada.
+
+Sigo con mucho respeto la labor que realizáis acompañando a familias en duelo gestacional y neonatal en la Comunidad Valenciana. En mi consulta privada (100 % online para Valencia, toda España y españolas en Europa) acompaño habitualmente procesos de duelo tras aborto espontáneo, muerte perinatal, interrupción del embarazo por motivos médicos (IVET) y el tránsito emocional del embarazo arcoíris.
+
+Os escribo sin ningún fin comercial, simplemente para ponerme en vuestro radar por si en algún momento alguna familia necesita derivación a psicoterapia clínica individual o de pareja especializada, o por si os resulta útil alguna de las guías divulgativas gratuitas que publico con rigor clínico:
+- Guía sobre duelo gestacional y perinatal: https://alexandrabarroso.com/blog/duelo-perinatal-gestacional-fases-apoyo/
+- Acompañamiento especializado: https://alexandrabarroso.com/duelo-gestacional/
+
+Si os encaja conocernos en una breve llamada o colaborar en alguna charla informativa para familias o sanitarios, estaré encantada.
+
+Un abrazo y gracias por vuestro trabajo,
+Alexandra Barroso
+Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)
+https://alexandrabarroso.com | contacto@alexandrabarroso.com
+```
+
+#### 3) `roadtoswiss.com` (Guía de Salud en Español en Suiza) — Directorio y Colaboración Editorial
+- **Objetivo:** Inclusión en el apartado de **Salud en español en Suiza** o colaboración con recurso práctico enlazando a `https://alexandrabarroso.com/psicologa-espanola-suiza/`.
+```text
+Asunto: Recurso de psicología clínica en español para vuestra guía de salud en Suiza (PIR · horario CET)
+
+Hola equipo de Road to Swiss,
+
+Soy Alexandra Barroso, Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539 en España) y terapeuta EMDR acreditada, con más de 15 años de experiencia clínica y hospitalaria.
+
+Acompaño en consulta privada 100 % online y en español (mismo huso horario CET) a mujeres españolas residentes en Zúrich, Ginebra, Basilea y otras ciudades suizas que buscan apoyo en lengua materna para duelo migratorio, maternidad sin red familiar, reincorporación laboral tras la baja maternal de 14 semanas, infertilidad/FIV o terapia EMDR. Emito factura sanitaria oficial española apta para valorar reembolso en seguros privados o internacionales según condiciones particulares de cada póliza (aclarando siempre que la cobertura básica LAMal suele requerir proveedor acreditado localmente en Suiza).
+
+Os escribo para consultar si existe la posibilidad de incluir mi consulta en vuestra sección de recursos de salud en español, o de compartir con vuestra comunidad esta guía gratuita específica para madres en Suiza:
+- Psicóloga española online en Suiza: https://alexandrabarroso.com/psicologa-espanola-suiza/
+- Guía gratuita sobre la baja maternal de 14 semanas en Suiza: https://alexandrabarroso.com/blog/baja-maternal-14-semanas-suiza-culpa-posparto/
+
+Quedo a vuestra disposición para enviaros una ficha breve o responder cualquier duda.
+
+Un saludo cordial,
+Alexandra Barroso
+Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)
+https://alexandrabarroso.com | contacto@alexandrabarroso.com
+```

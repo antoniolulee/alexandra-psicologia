@@ -47,12 +47,19 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 - [ ] **Colegio Oficial de Psicología de la Comunitat Valenciana (COPCV) — Ficha pública localizada y enlazada en `schema.sameAs` (2026-12-21):** Existe ficha oficial pública en `https://www.cop-cv.org/sede-electronica/busqueda-de-psicologos/psicologo/CV13539` (muestra `CV13539`, `ALEXANDRA BARROSO DÍAZ`, `Título de Especialista en Psicología Clínica` y `Licenciatura en Psicología`, sin dirección profesional ni enlace web). Ya añadida a `schema.sameAs` en `_data/seo.yml`. Pendiente: iniciar sesión en `https://www.cop-cv.org/login/` y dar de alta `https://alexandrabarroso.com/` en **Webs de Colegiad@s** (`https://www.cop-cv.org/sede-electronica/area-reservada-a-colegiados/pagina-web/`). Textos listos para copiar y pegar en la Sección 6 de `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md`.
 - [ ] **Asociación EMDR España (`emdr-es.org`) — Pendiente:** Comprobado en `emdr-es.org/Terapeutas` (2026-12-21) que Alexandra no aparece todavía en el directorio público; requiere entrar en `ACCESO SOCIOS` (`https://www.emdr-es.org/Account/Login`) para activar visibilidad y enlazar directamente a `https://alexandrabarroso.com/terapia-emdr/` (o a la Home si solo admite dominio raíz). Es el backlink temático más potente para desbloquear `/terapia-emdr/`. Textos listos para copiar y pegar en la Sección 6 de `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md`.
 - [x] **Google Business Profile (Valencia · Área de servicio Online):** Completado (2026-12-21). Ficha verificada sin exponer domicilio privado, área de servicio configurada (Valencia, España y Europa), LinkedIn enlazado, categorías secundarias, atributos, URL de reservas (`https://alexandrabarroso.com/#autoevaluacion`) y 5 servicios clínicos dados de alta. Pendiente a medio plazo: recopilar reseñas verificadas respetando confidencialidad.
-- [ ] **Sociedades y directorios perinatales / fertilidad:** Revisar requisitos de alta en directorios profesionales del ámbito perinatal (p. ej. redes de profesionales de salud mental perinatal, grupos de interés de psicología en reproducción asistida / SEF si aplica membresía).
+- [ ] **Asociación Española de Psicología Perinatal — AEPP (`asociacionpsicologiaperinatal.es`):** Dispone de **Directorio nacional de especialistas** filtrable por modalidad online y provincia. Es el equivalente perinatal a EMDR España en autoridad temática (evaluar requisitos de asociación). Enlazar a `https://alexandrabarroso.com/psicologia-perinatal/`.
+- [ ] **Sociedad Marcé Española para la Salud Mental Perinatal (MARES):** Sociedad científica referente en salud mental perinatal (congresos, investigación y red asistencial). Evaluar vinculación para reforzar E-E-A-T y redes de derivación.
+- [ ] **Sociedad Española de Fertilidad — SEF (`sefertilidad.net`):** *Grupo de Interés en Psicología* en medicina reproductiva (revisar requisitos de membresía y redes de derivación clínica).
+- [ ] **Asociación Red Nacional de Infértiles (`redinfertiles.com`) — Alta prioridad Fertilidad/Valencia:** Dispone de **directorio público de gabinetes psicológicos colaboradores** en España (incluida **Valencia**) ofreciendo condiciones preferentes a asociadas. Backlink hiper-temático + captación directa para `/infertilidad/`.
+- [ ] **Reproducción Asistida ORG (`reproduccionasistida.org`):** Portal médico líder en fertilidad en español con **directorio filtrable de especialistas en Psicología** y posibilidad de publicar artículos firmados con bio profesional. Enlazar a `https://alexandrabarroso.com/infertilidad/`.
+- [ ] **Asociaciones de duelo gestacional y perinatal (derivación + recursos):** **Nubesma** (fuerte arraigo en la **Comunidad Valenciana**), **Umamanita** (`umamanita.es`), **FEDUP** (`fedupduelo.org`), **Petits amb Llum** (`petitsambllum.org`) y **Red El Hueco de mi Vientre** (`redelhuecodemivientre.es`). Aunque son redes de apoyo mutuo (no directorios comerciales), mantienen listados de psicólogas perinatales colaboradoras y páginas de recursos recomendados → empuje directo a `/duelo/` y `/duelo-gestacional/`.
 
 ### B. Portales Sanitarios Españoles con Alta Autoridad de Dominio
 *(Priorizar fichas gratuitas o de perfil profesional verificado que incluyan enlace web y mención de marca)*:
 - [ ] **Doctoralia (España) — En moderación (2026-12-21):** Perfil profesional gratuito creado y configurado al completo (`slug: alexandra-barroso-diaz`, **80 puntos de visibilidad**): foto de perfil (`alexandra-hero.webp`), colegiada `CV-13539`, bio canónica con `https://alexandrabarroso.com`, 4 subespecialidades (`Psicología Clínica`, `Terapia EMDR`, `Psicología Perinatal`, `Psicología de la Reproducción Asistida`), 13 áreas clínicas, **Consulta online** completa (web `https://alexandrabarroso.com/`, instrucciones de videollamada cifrada 50 min, 3 métodos de pago —transferencia, tarjeta y Bizum—, factura PIR para seguros de reembolso, política de cancelación 24 h y 6 servicios del catálogo oficial incluida `Primera entrevista telefónica` a `0 €`, sin exponer dirección privada), además de experiencia, educación, idiomas y LinkedIn guardados. Único pendiente: aprobación de moderación de `CV-13539` (~24–48 h laborables) y, al activarse la URL pública, incorporarla a `schema.sameAs` en `_data/seo.yml`.
-- [ ] **MundoPsicólogos (`mundopsicologos.com`) — En moderación (2026-12-22):** Perfil profesional gratuito completado (`com=489065`, plan básico sin coste, sin exponer dirección privada): nombre `Alexandra Barroso Díaz`, `CV13539` (COPCV), foto de perfil, bio canónica de 1.015 caracteres con `https://alexandrabarroso.com/`, modalidad `Consulta online` (`Valencia`), 9 especialidades (`Psicología Perinatal`, `EMDR`, `Trauma`, `Duelo`, `TOC`, `Ansiedad`, `Depresión`, `Psicoterapia`, `Terapias de adultos`), formación completa (UCM, PIR Arnau de Vilanova, UAH, EMDR España, Vithas Valencia al Mar), LinkedIn enlazado y primera consulta gratuita. Pendientes: (1) ajustar la franja de precio orientativo en `/menu/company/advanced_data` (quedó marcada `Menos de 40 euros` por error), (2) aprobación de moderación (~48 h) y (3) al activarse la URL pública (`https://www.mundopsicologos.com/procard/alexandra-barroso-diaz/social` o ficha final), añadirla a `schema.sameAs` en `_data/seo.yml`.
+- [ ] **MundoPsicólogos (`mundopsicologos.com`) — En moderación (2026-12-22):** Perfil profesional gratuito completado (`com=489065`, plan básico sin coste, sin exponer dirección privada): nombre `Alexandra Barroso Díaz`, `CV13539` (COPCV), foto de perfil, bio canónica de 1.015 caracteres con `https://alexandrabarroso.com/`, modalidad `Consulta online` (`Valencia`), 9 especialidades (`Psicología Perinatal`, `EMDR`, `Trauma`, `Duelo`, `TOC`, `Ansiedad`, `Depresión`, `Psicoterapia`, `Terapias de adultos`), formación completa (UCM, PIR Arnau de Vilanova, UAH, EMDR España, Vithas Valencia al Mar), LinkedIn enlazado, primera consulta gratuita y franja orientativa `De 40 a 80 euros`. Único pendiente: aprobación de moderación (~48 h) y, al activarse la URL pública (`https://www.mundopsicologos.com/procard/alexandra-barroso-diaz/social` o ficha final), añadirla a `schema.sameAs` en `_data/seo.yml`.
+- [ ] **`psicologos.org.es` (Directorio de Psicólogos España):** Alta básica **gratuita** de perfil profesional con enlace directo a `https://alexandrabarroso.com/` y bio canónica (10 min).
+- [ ] **`cliini.es` (Directorio de Psicólogos en España):** Alta básica **gratuita** con modalidad online y contacto directo por WhatsApp (alineado con el flujo CRO de la web).
 - [ ] **Psicología y Mente / TopDoctors:** Evaluar alta en perfiles con enlace a web y posibilidad de publicar 1–2 artículos de divulgación clínica firmados con bio y enlace a `alexandrabarroso.com`.
 
 ### C. Directorios y Portales de Españoles en Europa (Suiza, Francia, Reino Unido, Alemania)
@@ -62,7 +69,15 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 - [ ] **Expat.com (`expat.com`):** Directorio profesional por país (**Suiza**, **Francia**, **Reino Unido**, **Alemania**) para servicios de salud/psicología en español. Textos listos para copiar y pegar (Suiza y Francia) en la Sección 6 de `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md`.
 - [ ] **Psico.org (`psico.org`):** Secciones específicas para **Suiza** y **Alemania** (online en español). Ficha lista para copiar y pegar en la Sección 6 de `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md` enlazando a `https://alexandrabarroso.com/psicologa-espanola-suiza/`.
 - [ ] **LocalNative (`localnative.space`) y My International Therapy (`my-international-therapy.com`):** Directorios nicho de terapia en lengua materna para expatriados en **París/Francia** y **Berlín/Alemania**. Enlazar a `https://alexandrabarroso.com/psicologa-espanola-extranjero/`.
+- [ ] **Medios y guías de la diáspora española en Europa (colaboración editorial + guías de salud):**
+  - **Suiza — `roadtoswiss.com`:** Guía de referencia para españoles en Suiza con apartado específico de **Salud en español** → enlazar a `https://alexandrabarroso.com/psicologa-espanola-suiza/`.
+  - **Berlín / Alemania — `berlinamateurs.com`:** Revista y guía hispanohablante de referencia en Berlín que publica guías prácticas y colabora con psicólogos en español para duelo migratorio → enlazar a `https://alexandrabarroso.com/psicologa-espanola-berlin/`.
+  - **Londres / Reino Unido — *El Ibérico*:** Periódico de referencia de la comunidad hispanohablante en UK con guías de servicios y colaboraciones editoriales → enlazar a `https://alexandrabarroso.com/psicologa-espanola-londres/`.
 - **Descartados por exigir homologación/colegiación local:** FSP (Suiza), HCPC/BACP/Counselling Directory (UK), *Kassenzulassung* (Alemania) y Doctolib (Francia, exige RPPS/ADELI).
+
+### D. Entidad Académica, Docente y de Marca (Recuperación pos. 1 en `alexandra barroso`)
+- [ ] **Perfiles de docencia y alumni:** Solicitar/actualizar menciones con enlace a `https://alexandrabarroso.com/sobre-mi/` en páginas de docente de academias PIR donde se impartió clase, ponencias o directorios de antiguos alumnos (Universidad Complutense de Madrid, Universidad de Alcalá).
+- [ ] **ORCID / ResearchGate / Google Scholar / Dialnet:** Si existen comunicaciones, pósteres de congresos PIR o publicaciones clínicas, crear/actualizar perfil canónico enlazando a `https://alexandrabarroso.com/sobre-mi/` para reforzar la entidad YMYL y la citabilidad GEO/AEO.
 
 ---
 
@@ -122,9 +137,12 @@ No necesitas crear contenido nuevo para conseguir enlaces; ya tienes **4 piezas 
 4. **Ser madre en el extranjero sin tribu** (`/blog/maternidad-en-el-extranjero-sin-tribu-posparto/`) — Ideal para comunidades de expatriadas en Londres, Berlín, París y Ámsterdam.
 
 ### Acciones de Digital PR y Entidad GEO/AEO
-- **Artículos invitados (Guest Posts) de autoridad:** Proponer 1 artículo cada 3 semanas a blogs de matronas, portales de maternidad/fertilidad o medios locales de Valencia, firmando siempre con bio canónica y **1 enlace contextual hacia la landing pilar correspondiente** (`/psicologia-perinatal/`, `/terapia-emdr/`, `/duelo-gestacional/` o `/infertilidad/`).
-- **Podcasts de maternidad, fertilidad y expatriados:** Participar como invitada clínica PIR en 2–4 podcasts en español (maternidad real, infertilidad/FIV, españoles en Londres/Berlín). Cada episodio suele generar un backlink desde las *show notes* (Spotify, Apple Podcasts, web del podcast) y menciones de entidad que los modelos de IA indexan.
-- **Menciones en prensa sanitaria/divulgación:** Responder a peticiones de periodistas que busquen fuentes sanitarias colegiadas (PIR) sobre depresión posparto, violencia obstétrica o duelo migratorio.
+- **Reportaro (`reportaro.com`) — Prioridad Digital PR España (DA 70–90+ gratis):** Registrarse como fuente sanitaria colegiada en la sección de **Salud Mental** y monitorizar alertas diarias de periodistas de medios españoles (*El País, El Mundo, El Confidencial, elEconomista*, etc.). Regla operativa: responder en **< 2 horas** con titular claro, cita clínica basada en evidencia y firma canónica (`Psicóloga Especialista en Psicología Clínica vía PIR · Colegiada CV-13539`).
+- **Qwoted y Featured:** Plataformas internacionales de *expert pitching* útiles para aparecer en medios extranjeros o ediciones globales en español (especialmente ángulo expat, maternidad en el extranjero y terapia en lengua materna).
+- **Portales editoriales de salud y crianza con firma de experto:** Enviar propuestas de 2–3 titulares con evidencia científica y bio corta + enlace a **Webconsultas**, **CuídatePlus** (*Unidad Editorial*) y **Bebés y Más** (*Webedia*).
+- **Infocop (`infocop.es`):** Portal oficial del Consejo General de la Psicología de España; valorar colaboraciones o artículos de divulgación clínica/técnica como especialista PIR (máxima autoridad institucional).
+- **Artículos invitados (Guest Posts) de autoridad:** Proponer 1 artículo cada 3 semanas a blogs de matronas, portales de maternidad/fertilidad o medios locales de Valencia, firmando siempre con bio canónica y **1 enlace contextual hacia la landing pilar correspondiente** (`/psicologia-perinatal/`, `/terapia-emdr/`, `/duelo-gestacional/`, `/duelo/` o `/infertilidad/`).
+- **Podcasts de maternidad, fertilidad y expatriados:** Participar como invitada clínica PIR en 2–4 podcasts en español (maternidad real, infertilidad/FIV, españoles en Londres/Berlín/Suiza). Cada episodio suele generar un backlink desde las *show notes* (Spotify, Apple Podcasts, web del podcast) y menciones de entidad que los modelos de IA indexan.
 
 ---
 
@@ -200,25 +218,37 @@ Actualmente tienes activo **LinkedIn** (`https://www.linkedin.com/in/alexandraba
 
 *(Si algún oyente pregunta en directo por seguros privados, aclarar siempre que la factura PIR puede ser reembolsable "según condiciones particulares de cada póliza", sin prometer cobertura universal).*
 
-### 7.3. Tracker de Aliados Clínicos (Primeros 10–15 Contactos)
+### 7.3. Tracker de Aliados Clínicos, Asociaciones y Medios (Top 20 Priorizados)
+
+> **Top 5 nuevas fuentes por rapidez vs. impacto (tras cerrar EMDR España y COPCV):**
+> 1. **Reportaro (`reportaro.com`)** — Gratis, 10 min de alta, potencial de prensa nacional DA 80+.
+> 2. **Red Nacional de Infértiles (`redinfertiles.com`)** — Match directo con Valencia + `/infertilidad/`.
+> 3. **AEPP (`asociacionpsicologiaperinatal.es`)** — Backlink temático #1 en psicología perinatal (si encaja asociarse).
+> 4. **Nubesma (Comunidad Valenciana) + Umamanita / FEDUP** — Empuje directo a `/duelo/` y `/duelo-gestacional/`.
+> 5. **`psicologos.org.es` + `cliini.es` + `roadtoswiss.com`** — Altas rápidas y gratuitas para empezar a sumar dominios limpios esta semana.
 
 | # | Perfil / Categoría | Nombre / Centro | Ciudad / País | Canal / Contacto | Plantilla usada | Fecha 1.er contacto | Estado | Colaboración / Enlace obtenido |
 |---:|---|---|---|---|---|---|---|---|
-| 1 | Matrona independiente | `[Por completar]` | Valencia | Web / email | Plantilla 1 (peer-to-peer) | `[AAAA-MM-DD]` | Pendiente | — |
-| 2 | Matrona / prep. al parto | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 3 | Matrona / prep. al parto | `[Por completar]` | España (online) | Web / LinkedIn | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 4 | Fisio suelo pélvico | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 5 | Fisio suelo pélvico | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 6 | Osteópata perinatal / IBCLC | `[Por completar]` | Valencia / España | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 7 | Asociación duelo perinatal | `[Por completar]` | Valencia / Comunitat | Web / email | Guest post / recurso | `[AAAA-MM-DD]` | Pendiente | — |
-| 8 | Asociación duelo perinatal | `[Por completar]` | España | Web / email | Guest post / recurso | `[AAAA-MM-DD]` | Pendiente | — |
-| 9 | Ginecología privada | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
-| 10 | Clínica FIV (apoyo externo) | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
-| 11 | Clínica FIV (apoyo externo) | `[Por completar]` | España | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
-| 12 | Matrona / comunidad expat | `[Por completar]` | Suiza / Alemania / UK / FR | Web / email | Plantilla 2 (expat) | `[AAAA-MM-DD]` | Pendiente | — |
-| 13 | Podcast maternidad | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 14 | Podcast fertilidad / FIV | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #2 | `[AAAA-MM-DD]` | Pendiente | — |
-| 15 | Podcast expat | `[Por completar]` | Europa (audio) | Email / formulario | Pitch podcast #3 | `[AAAA-MM-DD]` | Pendiente | — |
+| 1 | Digital PR prensa España | **Reportaro (`reportaro.com`)** | España (online) | Registro experto Salud Mental | Bio canónica PIR + pitch <2h | `[AAAA-MM-DD]` | Pendiente | — |
+| 2 | Asociación fertilidad | **Red Nacional de Infértiles (`redinfertiles.com`)** | España / Valencia | Formulario colaboradores | Derivación + condiciones asociadas | `[AAAA-MM-DD]` | Pendiente | — |
+| 3 | Portal médico fertilidad | **Reproducción Asistida ORG (`reproduccionasistida.org`)** | España (online) | Directorio Psicología / redacción | Bio larga PIR + guest post | `[AAAA-MM-DD]` | Pendiente | — |
+| 4 | Asociación perinatal | **AEPP (`asociacionpsicologiaperinatal.es`)** | España (online) | Alta socia + Directorio | Bio corta/media PIR | `[AAAA-MM-DD]` | Pendiente | — |
+| 5 | Asociación duelo perinatal | **Nubesma** | Comunidad Valenciana | Web / email | Colaboración / recurso duelo | `[AAAA-MM-DD]` | Pendiente | — |
+| 6 | Asociación duelo perinatal | **Umamanita / FEDUP / Petits amb Llum / El Hueco de mi Vientre** | España | Web / email | Colaboración / recurso duelo | `[AAAA-MM-DD]` | Pendiente | — |
+| 7 | Directorios gratuitos ES | **`psicologos.org.es` y `cliini.es`** | España (online) | Registro gratuito | Bio media PIR + WhatsApp | `[AAAA-MM-DD]` | Pendiente | — |
+| 8 | Medios salud/crianza ES | **Webconsultas / CuídatePlus / Bebés y Más / Infocop** | España (online) | Redacción / contacto editorial | Propuesta 2–3 titulares + bio PIR | `[AAAA-MM-DD]` | Pendiente | — |
+| 9 | Medios diáspora Europa | **`roadtoswiss.com` / `berlinamateurs.com` / *El Ibérico*** | Suiza / Berlín / Londres | Contacto editorial / guía salud | Plantilla 2 (expat) + recurso | `[AAAA-MM-DD]` | Pendiente | — |
+| 10 | Digital PR internacional | **Qwoted / Featured** | Internacional (ES/EN) | Registro experto | Bio canónica PIR (ángulo expat) | `[AAAA-MM-DD]` | Pendiente | — |
+| 11 | Matrona independiente | `[Por completar]` | Valencia | Web / email | Plantilla 1 (peer-to-peer) | `[AAAA-MM-DD]` | Pendiente | — |
+| 12 | Matrona / prep. al parto | `[Por completar]` | Valencia / España | Web / LinkedIn | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 13 | Fisio suelo pélvico | `[Por completar]` | Valencia | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 14 | Osteópata perinatal / IBCLC | `[Por completar]` | Valencia / España | Web / email | Plantilla 1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 15 | Ginecología privada | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
+| 16 | Clínica FIV (apoyo externo) | `[Por completar]` | Valencia / España | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
+| 17 | Entidad académica / marca | **ORCID / ResearchGate / Dialnet / Alumni UCM-UAH** | España (online) | Perfiles académicos/docentes | Bio canónica → `/sobre-mi/` | `[AAAA-MM-DD]` | Pendiente | — |
+| 18 | Podcast maternidad | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #1 | `[AAAA-MM-DD]` | Pendiente | — |
+| 19 | Podcast fertilidad / FIV | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #2 | `[AAAA-MM-DD]` | Pendiente | — |
+| 20 | Podcast expat | `[Por completar]` | Europa (audio) | Email / formulario | Pitch podcast #3 | `[AAAA-MM-DD]` | Pendiente | — |
 
 ### 7.4. Checkpoints de Revisión `30 / 60 / 90` Días en GSC
 

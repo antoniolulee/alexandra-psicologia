@@ -55,7 +55,19 @@ Todos los artículos se producirán siguiendo el pipeline `redactor-clinico` →
 
 ---
 
-## 4. Seguimiento Orgánico (Search Console + GA4)
+## 4. Autoridad Externa y Medios de la Diáspora Europea
 
-- **Search Console (`sc-domain:alexandrabarroso.com`):** Monitorizar mensualmente impresiones, posición media y CTR filtrados por país `GBR` (Reino Unido) y `DEU` (Alemania) sobre las 3 nuevas URLs y el clúster perinatal/EMDR.
+Coordinado con [plan-autoridad-externa-offpage.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md) y [kit-fase-1-autoridad-externa.md](file:///Users/antoniolu/Documents/alexandra-psicologia/02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md):
+- **Directorios expat compatibles con colegiación COP/PIR española (100 % online):** **TherapyRoute** (`therapyroute.com`), **It's Complicated** (`complicated.life`), **Psico.org** (`psico.org`, secciones Suiza y Alemania), **Expat.com** (`expat.com`, Suiza/Francia/UK/Alemania), **LocalNative** (`localnative.space`) y **My International Therapy** (`my-international-therapy.com`). *(Descartados por exigir homologación local: FSP, HCPC/BACP, Kassenzulassung y Doctolib).*
+- **Medios y guías de españoles en Europa (backlinks contextuales + guías de salud):**
+  - **Suiza:** **`roadtoswiss.com`** (apartado de *Salud en español* → `/psicologa-espanola-suiza/`).
+  - **Berlín / Alemania:** **`berlinamateurs.com`** (guías prácticas y colaboraciones de duelo migratorio → `/psicologa-espanola-berlin/`).
+  - **Londres / Reino Unido:** ***El Ibérico*** (guía de servicios y colaboraciones editoriales → `/psicologa-espanola-londres/`).
+- **Digital PR internacional:** **Qwoted** y **Featured** para menciones como especialista clínica PIR en medios internacionales o ediciones globales en español.
+
+---
+
+## 5. Seguimiento Orgánico (Search Console + GA4)
+
+- **Search Console (`sc-domain:alexandrabarroso.com`):** Monitorizar mensualmente impresiones, posición media y CTR filtrados por país (`CHE`, `FRA`, `GBR`, `DEU`, `NLD` y `USA`) sobre las landings internacionales y el clúster perinatal/EMDR.
 - **Google Analytics 4:** Cruzar el evento `generate_lead` (`cta_location`, `page_path`) con la dimensión geográfica `Country` para medir conversiones orgánicas a WhatsApp desde Europa.
