@@ -132,7 +132,7 @@ Sí, los estudios clínicos confirman que la terapia EMDR online mediante estimu
 
 ### ¿Puedo superar el pánico a un segundo embarazo (tocofobia secundaria) tras un parto traumático?
 
-Sí. El miedo intenso a volver a gestar o parir tras una mala experiencia obstétrica se denomina tocofobia secundaria y responde muy bien al tratamiento con terapia EMDR y psicoterapia perinatal. Al desensibilizar la memoria traumática del primer parto y trabajar un plan de afrontamiento realista, recuperas la sensación de agencia y seguridad corporal.
+Sí. El miedo intenso a volver a gestar o parir tras una mala experiencia obstétrica se denomina [tocofobia secundaria o miedo extremo al parto](/blog/tocofobia-panico-al-parto-causas-tratamiento/) y responde muy bien al tratamiento con terapia EMDR y psicoterapia perinatal. Al desensibilizar la memoria traumática del primer parto y trabajar un plan de afrontamiento realista, recuperas la sensación de agencia y seguridad corporal.
 
 ---
 

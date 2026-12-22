@@ -113,7 +113,7 @@ Estas seis pautas, trabajadas habitualmente desde la terapia cognitivo-conductua
 
 Conviene consultar con una **psicóloga perinatal especializada en reproducción asistida** cuando la hipervigilancia interfiere con el descanso nocturno, desencadena crisis de angustia antes de cada revisión médica, te impide tolerar la vida cotidiana o prolonga la desconexión emocional hacia el embarazo. Intervenir a tiempo protege tu salud mental durante la gestación y el posparto.
 
-La guía clínica de la *European Society of Human Reproduction and Embryology* (ESHRE) subraya que las necesidades psicosociales no terminan con el resultado positivo del tratamiento, sino que requieren continuidad asistencial durante el embarazo y la transición a la maternidad o paternidad. Pedir apoyo desde la [psicología perinatal online](/psicologia-perinatal/) te ofrece un espacio riguroso, confidencial y libre de juicios donde integrar el desgaste de la infertilidad, aliviar la culpa y llegar al parto con herramientas reales de regulación.
+La guía clínica de la *European Society of Human Reproduction and Embryology* (ESHRE) subraya que las necesidades psicosociales no terminan con el resultado positivo del tratamiento, sino que requieren continuidad asistencial durante el embarazo y la transición a la maternidad o paternidad. Pedir apoyo desde la [psicología perinatal online](/psicologia-perinatal/) te ofrece un espacio riguroso, confidencial y libre de juicios donde integrar el desgaste de la infertilidad, aliviar la culpa y abordar cualquier [miedo intenso al parto o tocofobia](/blog/tocofobia-panico-al-parto-causas-tratamiento/) con herramientas reales de regulación.
 
 ---
 

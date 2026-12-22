@@ -97,7 +97,7 @@ Sí. La literatura científica internacional confirma que la falta de red de apo
 Porque la maternidad transforma tu identidad (matrescencia) y despierta una necesidad profunda de cuidado y pertenencia. Desear que tu madre, tus hermanas o tus amigas de siempre sostengan al bebé o cocinen para ti en el puerperio hace visible la distancia física de una forma que antes no pesaba igual.
 
 ### ¿Cómo manejar la ansiedad ante un parto en el NHS británico o en un hospital alemán en otro idioma?
-Preparar un plan de parto realista, comprender el vocabulario obstétrico esencial y contar con acompañamiento en psicología perinatal antes y después del nacimiento reduce la sensación de indefensión. Si el parto resultó traumático, la terapia EMDR online en español permite reprocesar el impacto con seguridad.
+Preparar un plan de parto realista, comprender el vocabulario obstétrico esencial y contar con acompañamiento en psicología perinatal antes y después del nacimiento reduce la sensación de indefensión. Si el miedo se vuelve paralizante durante la gestación, conviene abordar la [tocofobia y el pánico al parto](/blog/tocofobia-panico-al-parto-causas-tratamiento/) con apoyo perinatal especializado; si el parto resultó traumático, la terapia EMDR online en español permite reprocesar el impacto con seguridad.
 
 ### ¿Puedo conectarme a terapia perinatal online desde Londres o Berlín con mi bebé recién nacido?
 Sí. Las sesiones online de 50 minutos se adaptan al ritmo real del puerperio: puedes conectarte desde casa, dar el pecho o el biberón, portear o atender a tu bebé durante la consulta, en horario europeo compatible (CET/GMT).
