@@ -4,8 +4,8 @@
 # ============================================
 
 seo:
-  title: "Psicóloga en Español en Suiza Online (Zúrich) | PIR"
-  description: "Psicóloga Clínica PIR (CV-13539) online en español en Suiza (Zúrich y Ginebra). Mismo horario CET, sin Anordnung previa. Perinatal, fertilidad y EMDR."
+  title: "Psicóloga en Español en Suiza Online: Zúrich y Ginebra"
+  description: "Psicóloga clínica PIR online en español en Suiza (Zúrich, Ginebra, Basilea, Lausana). Mismo horario CET. Perinatal, fertilidad y EMDR. Valoración gratuita."
   breadcrumb: "Psicóloga Española en Suiza (Zúrich y Ginebra)"
   keywords:
     - "psicóloga española en suiza online"
@@ -18,19 +18,34 @@ seo:
     - "psicóloga perinatal español suiza"
     - "terapia emdr en español suiza"
     - "duelo migratorio suiza"
+    - "psicóloga suiza"
+    - "psicóloga en ginebra en español"
+    - "psicóloga en lausana en español"
+    - "psicóloga en basilea en español"
+    - "terapia en español zúrich"
   area_served:
     - "@type": "City"
       name: "Zúrich"
     - "@type": "City"
       name: "Ginebra"
+    - "@type": "City"
+      name: "Basilea"
+    - "@type": "City"
+      name: "Lausana"
+    - "@type": "City"
+      name: "Berna"
+    - "@type": "City"
+      name: "Zug"
+    - "@type": "City"
+      name: "Lugano"
     - "@type": "Country"
       name: "Suiza"
 
 hero:
-  badge: "Españolas en Suiza (Zúrich y Ginebra) · Mismo Huso Horario (CET)"
-  headline: "Psicoterapia clínica en español desde Suiza, con profundidad y sin traducir lo que sientes"
+  badge: "Españolas en Suiza alemana y Romandía · Zúrich, Basilea, Ginebra, Lausana · CET"
+  headline: "Psicoterapia en español si vives en Suiza"
   headline_seo: "Psicóloga Clínica Española Online para Mujeres en Zúrich, Ginebra y Suiza"
-  subtitle: "Atención confidencial 1 a 1 con Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR para acompañarte en duelo migratorio, ansiedad, maternidad, fertilidad y apego desde Zúrich, Ginebra, Basilea o Zug."
+  subtitle: "Consulta privada en español desde España con una Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR. Si resides en Suiza, consulta la disponibilidad según tu ubicación."
   image: "/assets/images/alexandra-hero.webp"
   cta_text: "Pedir valoración gratuita"
   microcopy: "Misma hora que Zúrich y Ginebra (CET/CEST) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
@@ -38,27 +53,31 @@ hero:
 
 que_es:
   title: "¿Por qué tantas mujeres españolas en Suiza buscan psicoterapia clínica en español?"
-  bluf: "La terapia online con una psicóloga clínica española (vía PIR) ofrece a las mujeres residentes en Suiza —Zúrich, Ginebra, Basilea o Zug— psicoterapia especializada de 50 minutos en su lengua materna y en el mismo huso horario (CET/CEST), evitando la prescripción médica (Anordnung), la franquicia de la LAMal y la escasez de especialistas clínicos hispanohablantes."
+  bluf: "La consulta de Alexandra Barroso se realiza desde España, en español y en el mismo huso horario que Suiza (CET/CEST). Es de pago privado y no factura al seguro básico suizo (LAMal/KVG). Si vives en Suiza, consulta la disponibilidad según tu lugar de residencia. Para acceder a la vía cubierta, pregunta a tu médico o aseguradora por la prescripción y los profesionales admitidos."
   content: |
-    Vivir en Suiza —ya sea en Zúrich, Ginebra, Basilea, Zug o Lausana— aporta estabilidad y orden cotidiano, pero también puede generar un desgaste silencioso que cuesta nombrar desde fuera. La distancia con tu familia y tus amistades de siempre, el esfuerzo diario de desenvolverte profesionalmente en alemán, francés o inglés y la dificultad para tejer vínculos cercanos en un entorno social más reservado pasan factura con el tiempo. Cuando decides pedir ayuda psicológica, el sistema suizo añade obstáculos prácticos: para que el seguro básico obligatorio (**LAMal / Grundversicherung**) cubra psicoterapia necesitas primero una prescripción médica (*Anordnung*), asumir tu franquicia anual (*Franchise*, habitualmente entre **300 y 2.500 CHF** además del copago) y encontrar agenda con profesionales que raramente atienden en español; mientras que acudir a una consulta privada en Zúrich o Ginebra suele situarse entre **160 y 220 CHF por sesión**, con oferta muy limitada en salud mental de la mujer.
+    Vivir en Suiza —ya sea en Zúrich, Ginebra, Basilea, Zug o Lausana— aporta estabilidad y orden cotidiano, pero también puede generar un desgaste silencioso que cuesta nombrar desde fuera. La distancia con tu familia y tus amistades de siempre, el esfuerzo diario de desenvolverte profesionalmente en alemán, francés o inglés y la dificultad para tejer vínculos cercanos en un entorno social más reservado pasan factura con el tiempo. Cuando decides pedir ayuda psicológica, conviene conocer bien las opciones. Desde el 1 de julio de 2022, el seguro básico obligatorio (**KVG / Grundversicherung** en alemán, **LAMal / assurance de base** en francés) cubre la psicoterapia psicológica cuando hay prescripción de un médico habilitado (*Anordnung* / *prescription*) y la realiza una profesional admitida por el cantón para facturar al seguro básico. Por lo general se aplican la franquicia anual (*Franchise* / *franchise*) y el copago. Es la vía adecuada si necesitas cobertura, coordinación con psiquiatría o atención presencial, aunque encontrar disponibilidad en español puede llevar tiempo. Las consultas privadas fijan su propia tarifa. Mi consulta es de pago privado y no factura a la LAMal/KVG. Si tienes un seguro complementario (*LCA / VVG*) o internacional, confirma directamente con tu aseguradora si tu póliza contempla un reembolso.
 
     ### Comparativa real para pacientes españolas en Suiza
 
-    Elegir entre el circuito del seguro básico suizo (*LAMal*), un psicólogo privado en Zúrich o Ginebra o una psicóloga clínica española online depende de la rapidez de acceso, el idioma terapéutico y la especialización clínica. Esta comparativa resume las diferencias prácticas en continuidad asistencial, trámites previos y coste real por sesión.
+    Elegir entre el circuito del seguro básico suizo (*LAMal / KVG*), un psicólogo privado en Zúrich o Ginebra o una psicóloga clínica española online depende de la rapidez de acceso, el idioma terapéutico y la especialización clínica. Esta comparativa resume las diferencias prácticas en continuidad asistencial, trámites previos y coste real por sesión.
 
-    | Aspecto | Seguro básico *LAMal* (*Anordnung*) | Psicólogo privado en Zúrich/Ginebra | Alexandra Barroso (Online PIR) |
+    | Aspecto | Seguro básico *KVG / LAMal* (*Anordnung / prescription*) | Psicólogo privado en Zúrich/Ginebra | Alexandra Barroso (Online PIR) |
     |---|---|---|---|
-    | **Acceso y requisitos** | Requiere prescripción médica (*Anordnung*) previa y listas de espera | Sin prescripción, pero agenda reducida en español | **Inicio ágil tras valoración gratuita, sin *Anordnung* previa** |
-    | **Idioma y código cultural** | Alemán, francés o inglés mayoritariamente | Muy escasa oferta clínica en español | **Español nativo y código sociocultural compartido** |
-    | **Duración y continuidad** | Sujeto a renovaciones de prescripción médica | 50 min; sin integración por áreas | **50 minutos completos con continuidad clínica directa 1 a 1** |
-    | **Coste y reembolso** | Sujeto a *Franchise* (300–2.500 CHF) + 10 % copago | 160–220 CHF por sesión | **Tarifa transparente + factura sanitaria oficial PIR (CV-13539)** |
-    | **Especialización mujer** | Enfoque generalista según disponibilidad | Fragmentada por especialidades | **Clínica PIR + EMDR + Perinatal, Fertilidad y Duelo Migratorio** |
+    | **Acceso y requisitos** | Cubierto por la *Grundversicherung* / *assurance de base* con prescripción médica (*Anordnung* / *prescription*) y profesional admitida por el cantón para facturar al seguro básico; puede haber espera | Sin prescripción, pago privado | **Consulta privada fuera de la LAMal/KVG: no requiere prescripción; inicio tras valoración gratuita** |
+    | **Idioma y código cultural** | Alemán, francés o inglés mayoritariamente | Depende de cada consulta | **Español nativo y código sociocultural compartido** |
+    | **Duración y continuidad** | Sujeto a renovaciones de prescripción médica | Depende de cada consulta | **50 minutos completos con continuidad clínica directa 1 a 1** |
+    | **Coste y reembolso** | Por lo general se aplican la franquicia anual y el copago | Tarifa de cada consulta; el reembolso complementario depende de la póliza | **Pago privado, sin cobertura LAMal/KVG. Factura oficial PIR (CV-13539) para solicitar reembolso a pólizas internacionales según sus condiciones, sin garantía** |
+    | **Especialización mujer** | Enfoque generalista según disponibilidad | Depende de cada profesional | **Clínica PIR + EMDR + Perinatal, Fertilidad y Duelo Migratorio** |
+
+    ### Suiza alemana y Suiza francófona (Romandía)
+
+    Si buscas terapia en español desde la Suiza alemana, la Romandía o el Ticino, puedes consultar la disponibilidad según tu lugar de residencia. Si vives en Francia y trabajas en Ginebra, indica desde qué país te conectarías. Para dudas sobre cobertura, consulta con tu aseguradora.
 
     ### Maternidad, fertilidad y carrera profesional en Suiza
 
     Afrontar la maternidad, un tratamiento de fertilidad o una etapa de alta exigencia laboral en Suiza intensifica el choque entre tus expectativas emocionales y el ritmo del país. Contar con psicoterapia especializada en tu lengua materna permite cuidar tu salud mental sin fragmentar tu proceso ni traducir tus emociones:
 
-    - **Baja maternal corta (*Mutterschaftsurlaub*), *Hebamme* / *sage-femme* y conciliación con *Kita*:** En Suiza la baja maternal legal es de 14 semanas, un plazo muy breve cuando atraviesas el posparto lejos de tu red familiar. Aunque el seguimiento con matrona (*Hebamme* en la Suiza alemana o *sage-femme* en la Suiza francófona) acompaña los primeros días, la reincorporación laboral, la adaptación a la guardería (*Kita* / *crèche*) y la presión en entornos internacionales —banca, industria farmacéutica, tecnología u organismos internacionales— suelen disparar culpa, agotamiento y ansiedad. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) te ofrece un espacio clínico seguro y desculpabilizador.
+    - **Baja maternal corta (*Mutterschaftsurlaub*), *Hebamme* / *sage-femme* y conciliación con *Kita*:** La baja maternal federal remunerada es de 14 semanas para quienes reúnen los requisitos. Puede ser mayor según el cantón, como en Ginebra, donde es de 16 semanas. Aunque el seguimiento con matrona (*Hebamme* en la Suiza alemana o *sage-femme* en la Suiza francófona) acompaña los primeros días, la reincorporación laboral, la adaptación a la guardería (*Kita* / *crèche*) y la presión en entornos internacionales —banca, industria farmacéutica, tecnología u organismos internacionales— suelen disparar culpa, agotamiento y ansiedad. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) te ofrece un espacio clínico seguro y desculpabilizador.
     - **Reproducción asistida, FIV y pérdidas gestacionales:** Te acompaño de forma **100 % independiente de tu clínica**, tanto si realizas tu tratamiento de reproducción asistida en Suiza como si viajas a España para ciclos de FIV o preservación de la fertilidad. Trabajamos el impacto emocional de las esperas, las decisiones médicas y los duelos silenciosos en [apoyo psicológico en infertilidad](/infertilidad/) y [duelo gestacional y perinatal](/duelo-gestacional/).
     - **Trauma obstétrico, autoexigencia y heridas de apego:** Reprocesar un parto difícil, un desgaste crónico por perfeccionismo o dinámicas relacionales dolorosas en tu idioma mediante [terapia EMDR online](/terapia-emdr/) y trabajo especializado en [trauma y apego](/trauma-apego/) evita el filtro cognitivo de hablar en otra lengua cuando trabajas emociones profundas.
 
@@ -91,42 +110,48 @@ cuando_acudir:
     - title: "Pareja intercultural y heridas de apego"
       description: "Choque de códigos afectivos o de crianza, sobrecarga emocional sobre la pareja y patrones vinculares que se reactivan lejos de casa."
       icon: "link"
-    - title: "Bloqueo con LAMal, Franchise y Anordnung"
-      description: "Frustración por los trámites médicos previos, la franquicia elevada o no encontrar especialistas clínicos con disponibilidad en español."
+    - title: "Dudas con LAMal/KVG y prescripción"
+      description: "No sabes si te conviene la vía cubierta por tu seguro básico (con prescripción médica) o una terapia privada en español: lo valoramos juntas con honestidad."
       icon: "alert"
 
 enfoque:
-  title: "Cómo trabajamos juntas desde Zúrich, Ginebra o cualquier ciudad de Suiza"
+  title: "Cómo funciona la consulta privada online desde España"
   content: |
     Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una acreditación sanitaria pública de cuatro años de residencia hospitalaria con sólida formación clínica. Trabajo en consulta confidencial 1 a 1, sin plataformas intermediarias ni rotación de profesionales, integrando psicoterapia basada en evidencia, teoría del apego y **terapia EMDR**.
 
-    ### Claves de este acompañamiento desde Suiza
+    ### Claves de la consulta online
 
-    El proceso terapéutico online desde Suiza se estructura en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real. Compartir el mismo huso horario que España peninsular y trabajar sin intermediarios administrativos facilita sostener el espacio terapéutico a medio y largo plazo:
+    Cuando la atención online está disponible para tu ubicación, el proceso terapéutico se estructura en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real. Compartir el mismo huso horario que España peninsular y trabajar sin intermediarios administrativos facilita sostener el espacio terapéutico a medio y largo plazo:
 
-    - **Confidencialidad clínica 1 a 1 sin plataformas:** Siempre trabajas directamente conmigo, en sesiones completas de 50 minutos, sin necesidad de pasar por prescripciones médicas previas (*Anordnung*) ni listas de espera.
+    - **Confidencialidad clínica 1 a 1 sin plataformas:** Siempre trabajas directamente conmigo, en sesiones completas de 50 minutos. Al ser una consulta privada fuera de la LAMal/KVG, no requiere prescripción médica (*Anordnung* / *prescription*).
     - **Mismo huso horario todo el año (CET/CEST):** Cero horas de diferencia entre Zúrich, Ginebra, Basilea, Zug o Lausana y mi consulta, para encajar tu sesión con comodidad en tu jornada laboral o en los horarios de tu bebé.
     - **Continuidad clínica en salud mental de la mujer:** Integración en un único espacio terapéutico de [psicología perinatal](/psicologia-perinatal/), [infertilidad y reproducción asistida](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
 
-    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si necesitas atención urgente en Suiza, recurre a los servicios públicos de emergencia: **143** (*Die Dargebotene Hand / La Main Tendue*, atención gratuita y confidencial 24/7 en Suiza), **144** (Urgencias médicas en Suiza) y **112** (Emergencias en Europa y España). En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Otros recursos europeos: **999 / 111 NHS** o *Samaritans* **116 123** (Reino Unido), y *TelefonSeelsorge* **0800 111 0 111** (Alemania).
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si hay una urgencia médica o riesgo inmediato en Suiza, llama al **144** o al **112**. Para apoyo emocional, el **143** (*Die Dargebotene Hand / La Main Tendue*) ofrece escucha confidencial las 24 horas. En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Otros recursos europeos: **999 / 111 NHS** o *Samaritans* **116 123** (Reino Unido), y *TelefonSeelsorge* **0800 111 0 111** (Alemania).
 
 prueba_social:
-  quote: "Poder hablar en español sobre tu posparto, tu proceso de fertilidad o el desgaste de vivir en Suiza, sin traducir tus emociones ni depender de trámites largos, aporta alivio y claridad desde el inicio."
+  quote: "Desde mi consulta en España, trabajo en español con personas que buscan apoyo en maternidad, fertilidad o duelo migratorio."
   highlights:
-    - "Experiencia clínica acompañando a mujeres españolas residentes en Zúrich, Ginebra, Basilea, Zug y toda Europa."
+    - "Acompañamiento en español en maternidad, fertilidad y duelo migratorio."
     - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
-    - "Mismo huso horario (CET/CEST), sin Anordnung previa y factura sanitaria oficial PIR."
+    - "Mismo huso horario (CET/CEST), consulta privada en español y factura sanitaria oficial PIR."
 
 articulos_relacionados:
+  - title: "Psicólogo en Suiza: LAMal/KVG, prescripción y terapia en español"
+    description: "Qué cubre el seguro básico suizo, cómo funciona la prescripción médica y cuándo encaja una terapia privada en español."
+    url: "/blog/psicologo-en-suiza-lamal-kvg-terapia-en-espanol/"
+  - title: "Soledad en Suiza siendo española: por qué cuesta hacer amigos"
+    description: "Claves para entender el aislamiento social en Suiza y cuidar tu red afectiva sin culparte."
+    url: "/blog/soledad-hacer-amigos-suiza-espanola/"
+  - title: "FIV u ovodonación en España viviendo en Suiza: impacto emocional"
+    description: "Viajes médicos, esperas y decisiones de fertilidad entre dos países, con acompañamiento independiente de tu clínica."
+    url: "/blog/fiv-ovodonacion-espana-viviendo-en-suiza/"
   - title: "Baja maternal de 14 semanas en Suiza y vuelta al trabajo: culpa y posparto"
     description: "Cómo sostener la reincorporación temprana tras el Mutterschaftsurlaub, la adaptación a la Kita y la ansiedad posparto sin red familiar."
     url: "/blog/baja-maternal-14-semanas-suiza-culpa-posparto/"
   - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
     description: "Claves clínicas para comprender el duelo migratorio y aliviar la culpa por la distancia viviendo en Suiza."
     url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
-  - title: "Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán"
-    description: "Memoria emocional en lengua materna y eficacia clínica del EMDR y la psicoterapia en español."
-    url: "/blog/terapia-lengua-materna-extranjero-emdr/"
 
 faq:
   title: "Preguntas Frecuentes desde Zúrich, Ginebra y Suiza"
@@ -135,12 +160,16 @@ faq:
     - question: "¿Hay alguna diferencia horaria entre Suiza y tu consulta online?"
       answer: "Ninguna: España peninsular y Suiza comparten exactamente el mismo huso horario todo el año (CET en invierno y CEST en verano, 0h de diferencia). Esto facilita mantener una franja semanal estable desde Zúrich, Ginebra, Basilea, Zug o Lausana sin desajustes."
     - question: "¿Tiene coste escribirte desde un móvil suizo (+41) o necesito una Anordnung médica previa?"
-      answer: "No tiene ningún coste internacional y no necesitas prescripción médica (Anordnung) previa. Puedes escribirme directamente por WhatsApp desde tu número suizo (+41) o español y agendamos tu primera valoración gratuita de 15 minutos por videollamada cifrada o llamada de WhatsApp."
+      answer: "Escribirme por WhatsApp no tiene coste internacional. Tampoco necesitas prescripción médica (Anordnung / prescription), porque es una consulta privada fuera de la LAMal/KVG: la prescripción solo es necesaria para la psicoterapia cubierta por el seguro básico suizo. Puedes escribirme por WhatsApp desde tu número suizo (+41) o español para consultar disponibilidad e indicar desde dónde te conectarías."
     - question: "¿Cómo puedo pagar desde Suiza y sirve la factura sanitaria para seguros internacionales?"
-      answer: "Puedes abonar las sesiones con tarjeta bancaria en francos suizos (CHF) —con conversión automática— o mediante transferencia SEPA en euros (€). Emito siempre factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica vía PIR (CV-13539), válida para presentar ante seguros complementarios o pólizas internacionales corporativas (como Cigna Global, Bupa, Allianz Care o AXA International). Dado que el reembolso depende de las condiciones particulares de cada póliza, conviene consultarlo previamente con tu aseguradora."
+      answer: "Puedes abonar las sesiones con tarjeta bancaria en francos suizos (CHF) —con conversión automática— o mediante transferencia SEPA en euros (€). Emito siempre factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), que puedes presentar si tienes una póliza internacional de expatriados (por ejemplo, Cigna Global, Bupa, Allianz Care o AXA International). Algunas pueden valorar el reembolso según las condiciones particulares de cada póliza, sin garantía, por lo que conviene consultarlo antes con tu aseguradora. Esta consulta no factura al seguro básico suizo (LAMal/KVG). Si tienes un seguro complementario suizo (LCA/VVG), consulta las condiciones de tu póliza."
+    - question: "¿Me cubre la LAMal/KVG la terapia online contigo?"
+      answer: "No. Mi consulta se realiza desde España, es de pago privado y no factura al seguro básico suizo. La vía cubierta requiere una prescripción de un médico habilitado y una profesional admitida por el cantón para facturar al seguro básico. Si necesitas cobertura del seguro, seguimiento psiquiátrico o atención presencial, la vía suiza es la adecuada: tu médico de cabecera (Hausarzt / médecin de famille) puede orientarte. Si prefieres una terapia en español con continuidad 1 a 1, lo valoramos juntas en la primera valoración gratuita."
+    - question: "¿Atiendes si vivo en Ginebra, Lausana, Lugano o trabajo en Suiza desde Francia?"
+      answer: "Puedes consultar la disponibilidad indicando el cantón o país donde resides y desde dónde te conectarías. La disponibilidad de la consulta online en español depende de los requisitos aplicables en tu ubicación. Para dudas sobre cobertura, consulta con tu aseguradora."
     - question: "¿Qué especialidades atiendes y qué debo hacer ante una urgencia sanitaria en Suiza?"
-      answer: "Acompaño a mujeres españolas en Suiza en duelo migratorio, ansiedad, trauma y apego con terapia EMDR, infertilidad y FIV, psicología perinatal (embarazo, posparto y conciliación) y duelo gestacional. La terapia online es un servicio ambulatorio programado y no cubre emergencias agudas: ante una crisis urgente en Suiza, acude de inmediato al 143 (Die Dargebotene Hand / La Main Tendue, 24/7), al 144 (Urgencias médicas en Suiza) o al 112."
+      answer: "Mis áreas de consulta incluyen el duelo migratorio, ansiedad, trauma y apego con terapia EMDR, infertilidad y FIV, psicología perinatal (embarazo, posparto y conciliación) y duelo gestacional. La terapia online es un servicio ambulatorio programado y no cubre emergencias agudas: si hay una urgencia médica o riesgo inmediato en Suiza, llama al 144 o al 112. El 143 (Die Dargebotene Hand / La Main Tendue) ofrece apoyo emocional confidencial las 24 horas."
 
 cta_final:
-  title: "Empieza tu terapia clínica en español desde Suiza hoy"
-  subtitle: "Escríbeme un mensaje breve por WhatsApp desde tu número suizo (+41) o español y agendamos tu primera valoración gratuita en tu mismo horario."
+  title: "Consulta la disponibilidad de terapia en español"
+  subtitle: "Escríbeme por WhatsApp e indica desde qué cantón o país te conectarías para consultar la disponibilidad."
