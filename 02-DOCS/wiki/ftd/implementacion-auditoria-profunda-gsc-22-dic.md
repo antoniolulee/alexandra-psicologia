@@ -44,8 +44,24 @@ Convertir los hallazgos verificados en vivo de la auditoría profunda de Google 
   - `https://alexandrabarroso.com/infertilidad/` (previa: `Discovered - currently not indexed`, `Last crawl: N/A`, `sitemap.xml` sí) → **`Indexing requested`**.
   - `https://alexandrabarroso.com/sobre-mi/` (previa: `URL is unknown to Google`, `Last crawl: N/A`, sin sitemaps previos detectados) → **`Indexing requested`**.
   - `https://alexandrabarroso.com/trauma-apego/` (previa: `URL is unknown to Google`, `Last crawl: N/A`, sin sitemaps previos detectados) → **`Indexing requested`**.
+- **Inspección en vivo de las 8 URLs prioritarias en GSC (22 dic 2026, tras el push `d2f5ab7`, subagente navegador):**
+
+  | URL | Estado inicial | Acción |
+  |---|---|---|
+  | `/infertilidad/` | `URL is on Google` | Ninguna |
+  | `/trauma-apego/` | `URL is on Google` | Ninguna |
+  | `/sobre-mi/` | `URL is on Google` | Ninguna |
+  | `/blog/parto-traumatico-tept-posparto-terapia-emdr/` | `URL is on Google` | Ninguna |
+  | `/psicologa-espanola-francia/` | `URL is on Google` | Ninguna |
+  | `/psicologa-espanola-paises-bajos/` | `URL is on Google` | Ninguna |
+  | `/blog/baja-maternal-14-semanas-suiza-culpa-posparto/` | `URL is unknown to Google` | **`Indexing requested`** |
+  | `/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/` | `URL is unknown to Google` | **`Indexing requested`** |
+
+  - Cuota diaria no agotada; ningún ajuste de la propiedad modificado.
+  - Las `3` URLs críticas (`/infertilidad/`, `/sobre-mi/`, `/trauma-apego/`) figuran ya como indexadas tras las solicitudes previas. Conviene confirmarlo en el informe de páginas, que puede ir con retraso.
 
 ## Next
-- Revisar el `git diff` y autorizar `git commit` + `git push` a `main` para desplegar los cambios en GitHub Pages.
+- Cambios ya desplegados en `main` (`d2f5ab7`, 22 dic 2026).
+- En ~7–10 días, comprobar que los 2 satélites del 22 dic (`baja-maternal-14-semanas-suiza-culpa-posparto` y `dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr`) pasan a indexados, y revisar el informe de páginas de GSC (línea base: `36` indexadas / `17` no indexadas).
 - Completar las 3 acciones externas con login personal (usando `02-DOCS/wiki/seo/kit-fase-1-autoridad-externa.md` y la Sección 7 de `02-DOCS/wiki/seo/plan-autoridad-externa-offpage.md`): **Asociación EMDR España**, **COPCV** y **MundoPsicólogos** (+ monitorizar HTTP `200` de Doctoralia antes de añadirla a `schema.sameAs`).
 - Revisar checkpoints de `30 / 60 / 90` días en `02-DOCS/wiki/seo/auditoria-search-console-profunda-2026-12-22.md`.
