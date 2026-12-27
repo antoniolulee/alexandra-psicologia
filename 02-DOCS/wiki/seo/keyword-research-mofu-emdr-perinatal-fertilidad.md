@@ -43,7 +43,7 @@ Competencia verificada dominada por webs independientes pequeñas (`tupsicologae
 |---:|---|---:|---:|---|---|---|---|
 | 8 | `toc posparto tratamiento` / `como quitar pensamientos intrusivos posparto` | 150 – 350 | **5/5** | Baja | **Muy alta (#1)** | `/psicologia-perinatal/` + `/toc/` | **Publicada (27 dic 2026 — Lote 6)** |
 | 9 | `rabia posparto` / `ira posparto por que me pasa` | 200 – 450 | **4/5** | Baja | **Alta** | `/psicologia-perinatal/` | **Publicada (27 dic 2026 — Lote 6)** |
-| 10 | `ansiedad nocturna posparto` / `miedo a quedarse sola con el bebe` | 150 – 350 | **4,5/5** | **Muy baja** | **Muy alta (#1)** | `/psicologia-perinatal/` | Backlog (Oleada 2) |
+| 10 | `ansiedad nocturna posparto` / `miedo a quedarse sola con el bebe` | 150 – 350 | **4,5/5** | **Muy baja** | **Muy alta (#1)** | `/psicologia-perinatal/` | **Publicada (27 dic 2026 — Lote 2)** |
 | 11 | `cuando ir al psicologo en el embarazo` / `psicologa perinatal cuando acudir` | 100 – 250 | **5/5** | Baja | **Alta** | `/psicologia-perinatal/` | Backlog (Oleada 2) |
 | 12 | `cesarea de urgencia trauma emocional` / `duelo por no tener parto vaginal` | 100 – 250 | **4,5/5** | Baja | **Muy alta (#1)** | `/terapia-emdr/` + `/psicologia-perinatal/` | Backlog (Oleada 2) |
 | 13 | `depresion posparto lactancia sin medicacion` / `terapia depresion posparto` | 150 – 300 | **4,5/5** | Media-baja | **Alta** | `/psicologia-perinatal/` | Backlog (Oleada 2) |
@@ -52,7 +52,7 @@ Competencia verificada dominada por webs independientes pequeñas (`tupsicologae
 
 | # | Keyword informacional / MOFU (y variantes) | Vol. est./mes | Cercanía | Competencia SERP | Viabilidad Top 1–3 | Landing destino | Estado |
 |---:|---|---:|---:|---|---|---|---|
-| 14 | `psicologo independiente clinica fertilidad` / `apoyo psicologico fiv fuera de la clinica` | 40 – 100 | **5/5** | **Casi nula** | **Muy alta (#1)** | `/infertilidad/` | Backlog (Oleada 3) |
+| 14 | `psicologo independiente clinica fertilidad` / `apoyo psicologico fiv fuera de la clinica` | 40 – 100 | **5/5** | **Casi nula** | **Muy alta (#1)** | `/infertilidad/` | **Publicada (27 dic 2026 — Lote 2)** |
 | 15 | `ansiedad antes de la transferencia embrionaria` / `miedo puncion ovarica fiv` | 150 – 300 | **4,5/5** | Baja | **Alta** | `/infertilidad/` | Backlog (Oleada 3) |
 | 16 | `como contarle a mi hijo que es de ovodonacion` / `revelacion origenes ovodonacion` | 200 – 450 | **4/5** | Baja | **Alta** | `/infertilidad/` | Backlog (Oleada 3) |
 | 17 | `como superar un aborto diferido` / `duelo tras legrado` | 300 – 700 | **4/5** | Media-baja | **Media-alta** | `/duelo-gestacional/` | Backlog (Oleada 3) |

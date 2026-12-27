@@ -12,7 +12,7 @@ seo_keywords:
 date: 2026-12-27
 last_modified_at: 2026-12-27
 permalink: /blog/cuantas-sesiones-emdr-se-necesitan-duracion-fases/
-categories: [Terapia EMDR]
+categories: [Relaciones]
 tags: ["terapia-emdr", "emdr-online", "trauma", "duracion-terapia"]
 cta_cluster: trauma_apego
 about:

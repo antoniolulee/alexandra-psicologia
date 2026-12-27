@@ -151,6 +151,8 @@ La psicoterapia online es ambulatoria y no sirve para crisis agudas ni riesgo vi
 
 ## Referencias científicas y sanitarias
 
+*(Para entender el valor de la titulación sanitaria en seguros de reembolso, consulta la guía sobre [diferencia entre Psicólogo Clínico (PIR) y Psicólogo General Sanitario](/blog/diferencia-psicologo-clinico-pir-psicologo-general-sanitario-reembolso/)).*
+
 La información sobre el acceso a servicios públicos en Inglaterra y las recomendaciones clínicas de psicoterapia procede de documentación oficial del NHS y del NICE. La evidencia sobre el trabajo terapéutico en lengua materna se apoya en literatura científica publicada. Consulta siempre los portales oficiales vigentes porque plazos y criterios pueden actualizarse.
 
 - **NHS England.** *NHS Talking Therapies for anxiety and depression* — Información oficial sobre acceso, *self-referral* y tratamientos escalonados en [nhs.uk](https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/).

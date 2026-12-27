@@ -142,6 +142,8 @@ La terapia online es ambulatoria y no atiende crisis graves ni riesgo inminente.
 
 ---
 
+Si además sientes desgaste por tener que rendir constantemente en inglés, puede ayudarte nuestra guía sobre el [síndrome de la impostora al trabajar en otro idioma](/blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/).
+
 ## Referencias científicas y sanitarias
 
 - **Ministry of Health Singapore (MOH).** *National Mental Health and Wellbeing Strategy.* Información oficial en [moh.gov.sg](https://www.moh.gov.sg/).

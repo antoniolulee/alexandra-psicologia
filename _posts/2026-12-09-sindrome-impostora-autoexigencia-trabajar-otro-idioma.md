@@ -5,11 +5,9 @@ seo_description: "¿Sientes que no suenas igual en inglés o alemán y trabajas 
 seo_keywords:
   - "sindrome de la impostora otro idioma"
   - "autoexigencia trabajar en ingles aleman"
-  - "psicologa espanola en londres online"
-  - "psicologa espanola en berlin online"
-  - "psicologa espanola online extranjero"
   - "burnout mujeres espanolas extranjero"
   - "terapia emdr perfeccionismo autoexigencia"
+  - "inseguridad profesional en otro idioma"
 date: 2026-12-09
 last_modified_at: 2026-12-22
 permalink: /blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/

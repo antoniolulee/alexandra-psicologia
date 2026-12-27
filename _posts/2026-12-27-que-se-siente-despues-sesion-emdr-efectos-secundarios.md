@@ -12,7 +12,7 @@ seo_keywords:
 date: 2026-12-27
 last_modified_at: 2026-12-27
 permalink: /blog/que-se-siente-despues-sesion-emdr-efectos-secundarios/
-categories: [Terapia EMDR]
+categories: [Relaciones]
 tags: ["terapia-emdr", "emdr-online", "trauma", "sistema-nervioso"]
 cta_cluster: trauma_apego
 about:

@@ -5,11 +5,9 @@ seo_description: "¿Vives en Europa y sientes culpa familiar o sensación de no 
 seo_keywords:
   - "duelo migratorio psicologa online"
   - "duelo migratorio sintomas"
-  - "psicologa espanola online extranjero"
   - "culpa por vivir en el extranjero"
-  - "psicologa espanola en londres online"
-  - "psicologa espanola en berlin online"
   - "sindrome de la vida partida"
+  - "como superar el duelo migratorio"
 date: 2026-12-09
 last_modified_at: 2026-12-22
 permalink: /blog/duelo-migratorio-mujeres-espanolas-extranjero/
@@ -94,7 +92,7 @@ Elaborar el **duelo migratorio** no significa olvidar tus raíces ni forzarte a 
 3. **Pon límites sanos a la sobrecompensación:** Las visitas a España no tienen que convertirse en maratones agotadores para cumplir con todo el mundo; proteger tu descanso también protege tus relaciones.
 4. **Busca acompañamiento clínico en tu idioma materno:** Cuando el malestar se cronifica, se suma a un proceso de [maternidad en el extranjero](/blog/maternidad-en-el-extranjero-sin-tribu-posparto/) o reactiva viejas heridas vinculares, iniciar psicoterapia con una especialista que comparte tu idioma y contexto cultural acelera la regulación emocional.
 
-Si vives en Europa y sientes que llevas demasiado tiempo sosteniendo esta carga en silencio, puedes conocer cómo trabajamos desde [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [Francia y París](/psicologa-espanola-francia/) o [Países Bajos y Ámsterdam](/psicologa-espanola-paises-bajos/), siempre en horario europeo compatible.
+Si vives fuera de España y sientes que llevas demasiado tiempo sosteniendo esta carga en silencio, puedes conocer cómo trabajamos en Europa desde [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [Francia y París](/psicologa-espanola-francia/) o [Países Bajos y Ámsterdam](/psicologa-espanola-paises-bajos/), y en Asia-Pacífico (tarde local = mañana en España) desde [Tokio y Japón](/psicologa-espanola-tokio/), [Singapur](/psicologa-espanola-singapur/) y [Hong Kong](/psicologa-espanola-hong-kong/). También pueden ayudarte nuestras guías sobre [soledad y hacer amigos en Suiza](/blog/soledad-hacer-amigos-suiza-espanola/), [ruptura de pareja viviendo en el extranjero](/blog/ruptura-pareja-viviendo-en-el-extranjero/) y [síndrome de la impostora al trabajar en otro idioma](/blog/sindrome-impostora-autoexigencia-trabajar-otro-idioma/).
 
 ---
 

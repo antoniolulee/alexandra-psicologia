@@ -40,6 +40,7 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | [Estrategia del Vertical Suiza](seo/estrategia-vertical-suiza.md) | Diagnóstico GSC y de mercado, 7 palancas (landing, clúster editorial, autoridad, comunidad, LinkedIn, CRO y medición), KPIs 30/60/90 y riesgos (seguros suizos y marco profesional) |
 | [Estrategia Expansión Europa y Asia-Pacífico](seo/estrategia-expansion-internacional-europa-asia.md) | Réplica del estándar Suiza en 4 mercados europeos (Londres, Berlín, París, NL) y 3 de Asia-Pacífico (Tokio, Singapur, Hong Kong) para mañanas CET |
 | [Keyword Research MOFU (EMDR, Perinatal, Fertilidad, PIR)](seo/keyword-research-mofu-emdr-perinatal-fertilidad.md) | Mapa de 20 keywords informacionales cercanas a la transacción, 5 Quick Wins en Top 10, Lote 6 ejecutado y backlog de 14 artículos |
+| [Auditoría Interlinking y Anti-Canibalización (27 dic 2026)](seo/auditoria-interlinking-canibalizacion-2026-12-27.md) | Análisis global de las 101 páginas (92 URLs sitemap, 6.039 enlaces internos), mejoras aplicadas y revisión de solapamientos |
 
 ## Subagentes Especializados (Antigravity & Workspace)
 

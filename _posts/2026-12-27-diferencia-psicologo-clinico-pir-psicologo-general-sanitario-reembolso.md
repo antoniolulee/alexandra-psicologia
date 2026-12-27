@@ -12,7 +12,7 @@ seo_keywords:
 date: 2026-12-27
 last_modified_at: 2026-12-27
 permalink: /blog/diferencia-psicologo-clinico-pir-psicologo-general-sanitario-reembolso/
-categories: [Psicología Clínica]
+categories: [Bienestar Emocional]
 tags: ["psicologia-clinica", "pir", "seguros-reembolso", "terapia-online"]
 cta_cluster: default
 about:

@@ -137,7 +137,7 @@ La consulta de Alexandra Barroso se realiza por videollamada desde España, en e
 - Sesiones de 50 minutos por videollamada segura, en horario europeo (CET), compatibles con tu jornada en Suiza.
 - Una primera fase de evaluación para entender qué te ocurre y acordar objetivos realistas; no se emiten diagnósticos sin esa evaluación ni se prometen resultados en un número fijo de sesiones.
 - Intervenciones basadas en evidencia, como terapia cognitivo-conductual de tercera generación o EMDR cuando está indicado, adaptadas a la experiencia migratoria.
-- Factura sanitaria oficial tras cada sesión, que puede presentarse a pólizas privadas o internacionales; el reembolso depende de las condiciones particulares de cada póliza, sin garantía.
+- Factura sanitaria oficial tras cada sesión, que puede presentarse a pólizas privadas o internacionales; el reembolso depende de las condiciones particulares de cada póliza, sin garantía. Puedes ampliar esta cuestión en la guía sobre [diferencia entre Psicólogo Clínico (PIR) y Psicólogo General Sanitario y seguros de reembolso](/blog/diferencia-psicologo-clinico-pir-psicologo-general-sanitario-reembolso/).
 
 **Qué no cubre:**
 

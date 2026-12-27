@@ -6,9 +6,8 @@ seo_keywords:
   - "terapia en lengua materna extranjero"
   - "hacer terapia en espanol en el extranjero"
   - "terapia emdr en espanol extranjero"
-  - "psicologa espanola en londres online"
-  - "psicologa espanola en berlin online"
   - "bilinguismo y emociones psicoterapia"
+  - "idioma emocional psicoterapia online"
 date: 2026-12-09
 last_modified_at: 2026-12-22
 permalink: /blog/terapia-lengua-materna-extranjero-emdr/

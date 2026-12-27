@@ -5,8 +5,6 @@ seo_description: "¿Ruptura o crisis de pareja en Londres, Berlín o Europa? Gu�
 seo_keywords:
   - "ruptura pareja viviendo en el extranjero"
   - "crisis de pareja en el extranjero"
-  - "psicologa espanola online extranjero"
-  - "psicologa espanola en berlin online"
   - "duelo ruptura en otro pais"
   - "pareja intercultural crisis idioma"
   - "apego ansioso pareja extranjero"
