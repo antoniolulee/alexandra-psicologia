@@ -2,7 +2,7 @@
 author: Antonio Lu Lee
 branch: main
 date: "2026-12-28"
-status: in_progress
+status: done
 ---
 # Lote 3 MOFU (6 Artículos) + 3 Micro-refuerzos On-Page (28 dic 2026)
 
@@ -35,7 +35,12 @@ status: in_progress
 - [x] Integrar en `terapia-emdr.yml`, `psicologia-perinatal.yml`, `infertilidad.yml`, `duelo-gestacional.yml`, `duelo.yml`, `llms.txt` y `keyword-research-mofu-emdr-perinatal-fertilidad.md`.
 - [x] Auditoría deontológica independiente (9/9 `APROBADO`).
 - [x] Build Jekyll + `node 01-TOOLS/audit-seo-health.mjs --strict-length` (0 errores, 0 avisos, `98` URLs en sitemap, `≥ 4` enlaces contextuales entrantes en los 6 nuevos posts).
-- [ ] Publicar en `origin/main` y verificar HTTP 200 + canonical + `sitemap.xml` en producción.
+- [x] Publicar en `origin/main` y verificar HTTP 200 + canonical + `sitemap.xml` en producción.
+
+## Evidence (actualización producción)
+- **Commit `a22a83c`:** GitHub Pages `✓` (`1m12s`).
+- **`https://alexandrabarroso.com/sitemap.xml`:** HTTP 200 (`98` URLs).
+- **Verificación en vivo:** **6/6 URLs** con HTTP `200`, `<link rel="canonical">` exacto y presencia confirmada en `sitemap.xml` (`sm:1`).
 
 ## Evidence
 - **Auditoría deontológica independiente (`85733dc1-ac70-4e3f-91c3-099659f967cb`):** **9/9 `APROBADO`** tras corregir 2 bloqueantes factuales sobre la clasificación de EMDR en APA 2017/2025 (recomendación condicional, no fuerte/primera elección) y precisar el alcance de NICE NG116 (adultos >3 meses tras trauma no bélico). También se matizó *"eficacia comparable"* en `como-funciona-terapia-emdr-online-adultos` y se añadieron teléfonos de Suiza (`144 / 112 / 143`).
