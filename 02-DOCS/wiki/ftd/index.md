@@ -8,13 +8,13 @@ Los FTD registran el alcance, las comprobaciones y el siguiente paso de cada cam
 
 | Fecha | Documento |
 |---|---|
-| 2026-12-27 | [Documentación Keyword Research MOFU + Lote de 6 Artículos MOFU](2026-12-27-lote-6-articulos-mofu-emdr-perinatal-pir.md) |
 | 2026-12-22 | [Vertical Suiza — ejecución del plan (22 dic 2026)](2026-12-22-vertical-suiza.md) |
 
 ## Terminados (`done`)
 
 | Fecha | Documento |
 |---|---|
+| 2026-12-27 | [Documentación Keyword Research MOFU + Lote de 6 Artículos MOFU](2026-12-27-lote-6-articulos-mofu-emdr-perinatal-pir.md) |
 | 2026-12-27 | [Expansión de Verticales Internacionales — Europa (4) + Asia-Pacífico (3)](2026-12-27-expansion-verticales-europa-asia.md) |
 | 2026-12-27 | [Incorporación de fuentes de backlinks de Suiza al plan off-page](2026-12-27-fuentes-backlinks-suiza.md) |
 | 2026-12-22 | [Refuerzo de enlazado contextual hacia `/blog/tocofobia-panico-al-parto-causas-tratamiento/`](2026-12-22-refuerzo-enlaces-tocofobia.md) |
