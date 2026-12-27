@@ -38,6 +38,8 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 | [Estrategia SEO Españolas en Europa (Londres/Berlín)](seo/estrategia-captacion-espanolas-europa.md) | Estrategia 100% orgánica (sin SEM), arquitectura `hreflang`/`areaServed`, 3 landings internacionales y hoja de ruta editorial expat |
 | [Plan Inbound SEO + GEO/AEO Fertilidad](seo/plan-inbound-seo-geo-fertilidad.md) | Estudio de palabras clave, análisis competitivo (Valencia y España), auditoría técnica y hoja de ruta SEO + IA para psicología de la fertilidad |
 | [Estrategia del Vertical Suiza](seo/estrategia-vertical-suiza.md) | Diagnóstico GSC y de mercado, 7 palancas (landing, clúster editorial, autoridad, comunidad, LinkedIn, CRO y medición), KPIs 30/60/90 y riesgos (seguros suizos y marco profesional) |
+| [Estrategia Expansión Europa y Asia-Pacífico](seo/estrategia-expansion-internacional-europa-asia.md) | Réplica del estándar Suiza en 4 mercados europeos (Londres, Berlín, París, NL) y 3 de Asia-Pacífico (Tokio, Singapur, Hong Kong) para mañanas CET |
+| [Keyword Research MOFU (EMDR, Perinatal, Fertilidad, PIR)](seo/keyword-research-mofu-emdr-perinatal-fertilidad.md) | Mapa de 20 keywords informacionales cercanas a la transacción, 5 Quick Wins en Top 10, Lote 6 ejecutado y backlog de 14 artículos |
 
 ## Subagentes Especializados (Antigravity & Workspace)
 

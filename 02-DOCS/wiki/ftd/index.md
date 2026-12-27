@@ -8,6 +8,7 @@ Los FTD registran el alcance, las comprobaciones y el siguiente paso de cada cam
 
 | Fecha | Documento |
 |---|---|
+| 2026-12-27 | [Documentación Keyword Research MOFU + Lote de 6 Artículos MOFU](2026-12-27-lote-6-articulos-mofu-emdr-perinatal-pir.md) |
 | 2026-12-22 | [Vertical Suiza — ejecución del plan (22 dic 2026)](2026-12-22-vertical-suiza.md) |
 
 ## Terminados (`done`)

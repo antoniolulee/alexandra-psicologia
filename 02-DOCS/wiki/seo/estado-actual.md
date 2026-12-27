@@ -12,3 +12,5 @@
 Las cifras de rastreo, enlaces y rendimiento proceden de la [auditoría profunda de Search Console](auditorias/auditoria-search-console-profunda-2026-12-22.md). El [índice de auditorías](auditorias/index.md) permite consultar los cortes anteriores.
 
 La [estrategia de autoridad externa](offpage/estrategia.md) recoge los objetivos a 90 días. Las [plantillas de alta y contacto](offpage/plantillas.md) incluyen los borradores para Suiza. TherapyRoute queda en pausa mientras su plan gratuito esté cerrado a nuevas altas.
+
+**Actualizaciones editoriales posteriores (27 dic 2026):** desplegada la [expansión internacional Europa + Asia-Pacífico](estrategia-expansion-internacional-europa-asia.md) (7 clústeres, 28 satélites) y documentado el [Keyword Research MOFU](keyword-research-mofu-emdr-perinatal-fertilidad.md) (20 keywords cercanas a la transacción, Lote 6 y backlog de 14 piezas futuras).
