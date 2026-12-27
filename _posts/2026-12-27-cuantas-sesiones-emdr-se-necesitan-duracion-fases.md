@@ -87,7 +87,7 @@ Esta tabla muestra **horquillas orientativas** habituales en la clínica y la li
 | **Trauma complejo o de apego** (infancia, abuso, desgaste crónico) | Extenso (semanas o meses) para regular disociación y emoción. | **25–40+ sesiones** por etapas, de medio o largo recorrido. | Seguridad interna, vergüenza y redes de memoria por capas. | Prioriza no desbordar al abordar [trauma relacional acumulativo](/blog/trauma-t-minuscula-trauma-relacional-acumulativo/). |
 | **Infertilidad y FIV acumulativa** (betas negativas, abortos repetidos) | Variable (3–6+ sesiones), separando pasado y ciclos activos. | **15–30+ sesiones** si se encadenan tratamientos y duelos. | Intervenciones médicas, duelos encadenados e hipervigilancia. | Ante [fallos de implantación o bioquímicos](/blog/fallos-implantacion-embarazos-bioquimicos-trauma/), combina contención y reprocesamiento. |
 
-Un proceso más largo no significa que el EMDR falle. En duelos desautorizados o [duelo perinatal y gestacional](/blog/duelo-perinatal-gestacional-fases-apoyo/), dosificar el ritmo previene recaídas.
+Un proceso más largo no significa que el EMDR falle. En duelos desautorizados o [duelo perinatal y gestacional](/blog/duelo-perinatal-gestacional-fases-apoyo/), dosificar el ritmo previene recaídas. Y si dudas entre iniciar este enfoque o un abordaje cognitivo-conductual, consulta cuándo conviene cada uno en [EMDR vs. terapia cognitivo-conductual (TCC)](/blog/emdr-vs-terapia-cognitivo-conductual-diferencias/).
 
 ---
 

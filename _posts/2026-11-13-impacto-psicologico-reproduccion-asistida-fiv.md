@@ -82,7 +82,7 @@ En consulta trabajamos cuatro pautas prácticas de base cognitivo-conductual y s
 3. **Sostener rutinas de anclaje sensorial y distracción activa:** Prioriza actividades que requieran atención presente moderada —caminar al aire libre, cocinar en compañía, escuchar un audiolibro o realizar respiraciones diafragmáticas lentas— para bajar la activación del sistema nervioso simpático.
 4. **Preparar un plan de contención para el día de la beta:** Decide con antelación dónde quieres estar al recibir la llamada o consultar los resultados, quién te acompañará y qué margen de descanso laboral o social necesitas tanto si el resultado es positivo como si es negativo.
 
-Si estás atravesando precisamente esta etapa, puedes profundizar en nuestra guía específica sobre [cómo sobrellevar la ansiedad en la betaespera sin obsesionarte con los síntomas](/blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/).
+Si estás atravesando precisamente esta etapa, puedes profundizar en nuestra guía específica sobre [cómo sobrellevar la ansiedad en la betaespera sin obsesionarte con los síntomas](/blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/) y en las pautas para manejar la [ansiedad antes de la transferencia embrionaria y la punción ovárica](/blog/ansiedad-antes-transferencia-embrionaria-miedo-puncion-fiv/). Si tu proceso incluye donación de óvulos, te resultará útil también nuestra guía por edades sobre [cómo contarle a tu hijo que nació por ovodonación](/blog/como-contarle-a-mi-hijo-que-es-de-ovodonacion-guia-por-edades/).
 
 ---
 

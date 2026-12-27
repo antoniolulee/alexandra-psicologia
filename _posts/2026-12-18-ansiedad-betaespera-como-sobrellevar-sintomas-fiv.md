@@ -55,7 +55,7 @@ Durante la estimulación ovárica o la preparación endometrial, las ecografías
 
 En terapia suelo explicarlo con la **metáfora de la sala de embarque sin pantallas**. Imagina esperar un vuelo decisivo en una terminal donde nadie anuncia si sale a tiempo ni por qué puerta; cada ruido de megafonía te hace mirar con sobresalto. Durante la betaespera, tu cuerpo se convierte en esa megafonía ambigua. Comprender este mecanismo normaliza lo que sientes y te libera de un miedo muy extendido: la investigación prospectiva internacional —incluido el metaanálisis de Boivin et al. (2011) en el *BMJ*— demuestra que **estar nerviosa durante la betaespera no impide que el embrión implante**.
 
-Si además atraviesas este proceso tras ciclos fallidos previos o viviendo lejos de tu familia, el desgaste se multiplica; puedes ampliar el contexto global en nuestra guía sobre el [impacto psicológico de la reproducción asistida y la FIV](/blog/impacto-psicologico-reproduccion-asistida-fiv/) o en el artículo sobre [FIV y betaespera viviendo en el extranjero](/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/).
+Si además atraviesas este proceso tras ciclos fallidos previos o viviendo lejos de tu familia, el desgaste se multiplica; puedes ampliar el contexto global en nuestra guía sobre el [impacto psicológico de la reproducción asistida y la FIV](/blog/impacto-psicologico-reproduccion-asistida-fiv/), sobre la [ansiedad antes de la transferencia embrionaria y el miedo a la punción](/blog/ansiedad-antes-transferencia-embrionaria-miedo-puncion-fiv/) o en el artículo sobre [FIV y betaespera viviendo en el extranjero](/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/).
 
 ---
 

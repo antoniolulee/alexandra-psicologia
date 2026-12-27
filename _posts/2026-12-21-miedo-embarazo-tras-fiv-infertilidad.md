@@ -54,7 +54,7 @@ Quien llega a una gestación después de pruebas diagnósticas, estimulaciones h
 
 En consulta suelo explicar esta reacción con la **metáfora del sistema de alarma tras una tormenta larga**. Si una casa ha sufrido varias entradas de agua, no basta con que deje de llover cinco minutos para que dejes de mirar el techo cada vez que escuchas un ruido. Tu mente hace exactamente lo mismo: no está saboteando tu felicidad, está intentando protegerte de una decepción súbita. Las revisiones sistemáticas sobre reproducción asistida, como la de Hammarberg, Fisher y Wynter (2008) en *Human Reproduction Update*, confirman que las mujeres que conciben tras FIV presentan mayores niveles de ansiedad específica relacionada con la supervivencia del embarazo que quienes conciben de forma espontánea.
 
-Este desgaste previo tiene raíces acumulativas que van mucho más allá de una sola transferencia; si te cuesta poner en palabras todo lo que arrastras desde los tratamientos, puede ayudarte revisar el [impacto psicológico de la reproducción asistida y la FIV](/blog/impacto-psicologico-reproduccion-asistida-fiv/).
+Este desgaste previo tiene raíces acumulativas que van mucho más allá de una sola transferencia; si te cuesta poner en palabras todo lo que arrastras desde los tratamientos, puede ayudarte revisar el [impacto psicológico de la reproducción asistida y la FIV](/blog/impacto-psicologico-reproduccion-asistida-fiv/), las pautas para la [ansiedad antes de la transferencia embrionaria y la punción](/blog/ansiedad-antes-transferencia-embrionaria-miedo-puncion-fiv/) o cuándo valorar ayuda preventiva en nuestra guía sobre [cuándo ir al psicólogo en el embarazo](/blog/cuando-ir-al-psicologo-en-el-embarazo-psicologa-perinatal/).
 
 ---
 

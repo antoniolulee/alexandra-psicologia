@@ -6,12 +6,11 @@ seo_keywords:
   - "duelo genetico"
   - "duelo genetico ovodonacion"
   - "epigenetica ovodonacion"
-  - "como contar ovodonacion"
   - "psicologa ovodonacion online"
   - "miedo ovodonacion no se parezca a mi"
   - "adopcion embriones duelo genetico"
 date: 2026-12-18
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 permalink: /blog/duelo-genetico-ovodonacion-epigenetica-vinculo/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, duelo-genetico, ovodonacion, psicologia-perinatal]
@@ -75,6 +74,8 @@ Sin embargo, en psicoterapia clínica conviene mantener un equilibrio riguroso y
 | *"No compartimos nada a nivel biológico."* | Desconocer el papel activo de la gestación y el entorno uterino. | Existe comunicación materno-embrionaria real (epigenética endometrial, intercambio metabólico e inmunitario durante 9 meses). |
 | *"Si se entera de que nació por ovodonación me rechazará."* | Asociar la donación de gametos con estigma, engaño o "madre de segunda". | Cuando se cuenta de forma temprana y natural como una historia de amor y ayuda médica, los niños integran su origen con normalidad y confianza. |
 | *"En pareja uno está listo y el otro no: eso significa que no queremos lo mismo."* | Ritmos distintos de duelo genético (especialmente cuando solo un miembro aporta genética). | Es esperable que quien renuncia a su carga genética necesite más tiempo y espacio terapéutico antes de firmar el consentimiento. |
+
+Para ejemplos concretos de lenguaje según la edad del menor, puedes consultar nuestra guía específica sobre [cómo contarle a tu hijo que nació por ovodonación paso a paso](/blog/como-contarle-a-mi-hijo-que-es-de-ovodonacion-guia-por-edades/).
 
 ---
 

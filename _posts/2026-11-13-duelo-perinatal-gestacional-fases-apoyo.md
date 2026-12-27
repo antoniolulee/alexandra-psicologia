@@ -54,7 +54,7 @@ El sociólogo e investigador del duelo Kenneth Doka acuñó el término **duelo 
 
 - **La ausencia de recuerdos sociales compartidos:** Para la familia extensa o el entorno laboral, el bebé era todavía una idea abstracta; para ti y tu pareja, era una presencia cotidiana, física y emocional.
 - **El tabú médico y social ante la muerte temprana:** La sociedad actual romantiza el embarazo como un estado de plenitud garantizada y carece de lenguaje para acompañar la muerte al inicio de la vida.
-- **La presión por "pasar página" rápidamente:** Se confunde la recuperación médica del alta hospitalaria o del legrado con la recuperación psicológica, exigiendo a la mujer que retome su rutina como si nada hubiera sucedido.
+- **La presión por "pasar página" rápidamente:** Se confunde la recuperación médica del alta hospitalaria o del legrado con la recuperación psicológica, exigiendo a la mujer que retome su rutina como si nada hubiera sucedido. Puedes profundizar en este impacto en nuestra guía sobre [cómo superar un aborto diferido y el duelo tras un legrado](/blog/como-superar-un-aborto-diferido-duelo-tras-legrado/).
 
 ### Diferencias entre duelo gestacional, duelo perinatal y duelo desautorizado
 

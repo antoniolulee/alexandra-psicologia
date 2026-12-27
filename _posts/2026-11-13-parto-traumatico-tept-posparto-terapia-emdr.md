@@ -8,11 +8,10 @@ seo_keywords:
   - "estres postraumatico posparto"
   - "emdr parto traumatico"
   - "violencia obstetrica secuelas psicologicas"
-  - "superar cesarea de urgencia"
   - "terapia emdr online"
   - "psicologa perinatal online"
 date: 2026-11-13
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 cta_cluster: parto_emdr
 about: ["Parto traumático", "TEPT posparto", "Terapia EMDR"]
 permalink: /blog/parto-traumatico-tept-posparto-terapia-emdr/
@@ -53,7 +52,7 @@ La investigadora clínica **Cheryl Tatano Beck** formuló en 2004 una premisa qu
 
 Las revisiones sistemáticas y metaanálisis internacionales —como los publicados por **Yildiz, Ayers y Phillips** (2017) y **Dekel, Stuebe y Dishy** (2017)— confirman que entre un 20 % y un 33 % de las mujeres perciben algún aspecto de su parto como traumático, mientras que alrededor de un **4 % a un 6 % desarrollan un trastorno de estrés postraumático (TEPT) posparto completo**, cifra que supera el **18 % en embarazos o partos de alto riesgo médico**. El predictor más determinante no es únicamente la intervención quirúrgica, sino la falta de apoyo percibido, el miedo extremo y el trato recibido.
 
-A esta herida inicial se suma una segunda violencia silenciosa: la invalidación del entorno. Frases bienintencionadas como *"tienes que estar agradecida"*, *"ya se te olvidará cuando crezca"* o *"lo único que importa es que el niño está sano"* empujan a la madre a esconder su llanto bajo una culpa feroz. En psicoterapia clínica partimos de la premisa opuesta: puedes amar profundamente a tu bebé y, al mismo tiempo, necesitar reparar el daño que sufrió tu cuerpo y tu psique al traerlo al mundo.
+A esta herida inicial se suma una segunda violencia silenciosa: la invalidación del entorno. Frases bienintencionadas como *"tienes que estar agradecida"*, *"ya se te olvidará cuando crezca"* o *"lo único que importa es que el niño está sano"* empujan a la madre a esconder su llanto bajo una culpa feroz. En psicoterapia clínica partimos de la premisa opuesta: puedes amar profundamente a tu bebé y, al mismo tiempo, necesitar reparar el daño que sufrió tu cuerpo y tu psique al traerlo al mundo. Si tu experiencia estuvo marcada específicamente por una intervención quirúrgica no planeada, puedes consultar nuestra guía sobre [cesárea de urgencia y duelo por el parto no vivido](/blog/cesarea-de-urgencia-duelo-parto-no-vivido-trauma-emdr/).
 
 ---
 
