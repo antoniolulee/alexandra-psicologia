@@ -1,132 +1,177 @@
 ---
 # ============================================
-# PSICÓLOGA ESPAÑOLA EN LONDRES (UK) - Landing Geo-SEO & CRO
+# PSICÓLOGA ESPAÑOLA EN LONDRES (REINO UNIDO) - Landing Geo-SEO & CRO
 # ============================================
 
 seo:
-  title: "Psicóloga Española en Londres Online (Reino Unido) | PIR"
-  description: "Psicóloga Clínica PIR (CV-13539) online en español en Londres y UK. Horario GMT (-1h), sin esperas del NHS. Fertilidad, perinatal, EMDR y duelo."
-  breadcrumb: "Psicóloga Española en Londres"
+  title: "Psicóloga en Español en Londres Online | Reino Unido"
+  description: "Psicóloga clínica PIR online en español en Londres y Reino Unido. Horario GMT/BST (-1h). Perinatal, fertilidad, EMDR y duelo. Consulta disponibilidad."
+  breadcrumb: "Psicóloga Española en Londres (Reino Unido)"
   keywords:
     - "psicóloga española en londres online"
-    - "psicólogo español londres"
+    - "psicólogo en londres en español"
+    - "psicóloga en español en londres"
+    - "terapia en español londres"
+    - "psicoterapia en español reino unido"
+    - "psicólogo español reino unido"
+    - "psicóloga hispanohablante londres"
     - "terapia online en español reino unido"
-    - "psicóloga en español londres"
-    - "psicóloga perinatal española londres"
-    - "terapia emdr en español reino unido"
+    - "psicóloga perinatal londres español"
+    - "terapia emdr en español londres"
+    - "duelo migratorio londres"
+    - "psicóloga mánchester en español"
+    - "psicóloga edimburgo en español"
+    - "psicóloga bristol en español"
+    - "psicóloga oxford en español"
+    - "psicóloga cambridge en español"
   area_served:
     - "@type": "City"
       name: "Londres"
+    - "@type": "City"
+      name: "Mánchester"
+    - "@type": "City"
+      name: "Edimburgo"
+    - "@type": "City"
+      name: "Bristol"
+    - "@type": "City"
+      name: "Oxford"
+    - "@type": "City"
+      name: "Cambridge"
     - "@type": "Country"
       name: "Reino Unido"
 
 hero:
-  badge: "Españolas en Londres y Reino Unido · Horario GMT (-1h)"
-  headline: "Psicoterapia clínica en español desde Londres, sin barreras ni listas de espera"
+  badge: "Españolas en Londres y Reino Unido · Mánchester, Edimburgo, Bristol, Oxford, Cambridge · GMT/BST"
+  headline: "Psicoterapia en español si vives en Londres o Reino Unido"
   headline_seo: "Psicóloga Clínica Española Online para Mujeres en Londres y Reino Unido"
-  subtitle: "Atención 1 a 1 con Psicóloga Especialista Clínica (vía PIR) y terapeuta EMDR para acompañarte en duelo migratorio, ansiedad, maternidad con el NHS, fertilidad y apego desde tu casa en UK."
+  subtitle: "Consulta privada en español desde España con una Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR. Si resides en Reino Unido, consulta la disponibilidad según tu ubicación."
   image: "/assets/images/alexandra-hero.webp"
   cta_text: "Pedir valoración gratuita"
-  microcopy: "Solo -1h de diferencia con Londres (GMT/BST) · Valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  microcopy: "GMT/BST (-1h respecto a España peninsular todo el año) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
   whatsapp_msg: "Hola Alexandra, soy española viviendo en Londres / Reino Unido y me gustaría solicitar una primera valoración gratuita online."
 
 que_es:
-  title: "¿Por qué muchas mujeres españolas en Londres buscan psicoterapia clínica en español?"
-  bluf: "La terapia online con una psicóloga clínica española (vía PIR) permite a las mujeres residentes en Londres y Reino Unido recibir psicoterapia especializada en su lengua materna, sin las listas de espera ni los protocolos breves del NHS Talking Therapies y con total compatibilidad horaria (solo una hora de diferencia GMT/BST)."
+  title: "¿Por qué tantas mujeres españolas en Londres buscan psicoterapia clínica en español?"
+  bluf: "La consulta de Alexandra Barroso se realiza desde España, en español y en horario GMT/BST (UTC+0/+1, -1h respecto a España peninsular todo el año). Es de pago privado y no factura al NHS ni a NHS Talking Therapies. Si vives en Londres o Reino Unido, consulta la disponibilidad según tu lugar de residencia. Para la vía pública, tu GP o el autorregistro online en NHS Talking Therapies te orientarán."
   content: |
-    Vivir en Londres ofrece oportunidades profesionales extraordinarias, pero también un desgaste emocional silencioso: ritmos laborales hiperexigentes, desplazamientos largos, clima invernal, alquileres inestables y la distancia post-Brexit con tu familia en España. Cuando aparece ansiedad, un bache relacional o un proceso de fertilidad o maternidad, buscar ayuda en Reino Unido suele chocar con dos muros: la saturación del **NHS** y el coste o la distancia emocional de hacer terapia en inglés.
+    Vivir en Londres —o en ciudades como Mánchester, Edimburgo, Bristol, Oxford o Cambridge— abre oportunidades profesionales y vitales valiosas, pero también trae un desgaste silencioso que cuesta poner en palabras. La sensación de ciudad de paso, la rotación constante de amistades, el precio de la vivienda, la falta de luz en invierno, el cansancio de trabajar y socializar en inglés y la distancia con España en la etapa post-Brexit pasan factura con el tiempo. Cuando buscas un psicólogo o una psicóloga para recibir terapia en español, conviene conocer bien las opciones reales en Reino Unido.
 
-    ### Comparativa real para pacientes españolas en Reino Unido
+    El sistema público británico, el **NHS** (*National Health Service*), ofrece en Inglaterra el programa **NHS Talking Therapies** (antes conocido como *IAPT*), al que se accede a través del médico de cabecera (*GP*) o mediante autorregistro (*self-referral*). Es gratuito en el momento del uso y adecuado si necesitas cobertura pública, medicación o coordinación con psiquiatría local; sin embargo, suele funcionar en inglés, con listas de espera variables y bloques breves protocolizados (por ejemplo, terapia cognitivo-conductual guiada o *counselling*). En Escocia, Gales e Irlanda del Norte la atención pública se articula a través de sus propios servicios del NHS. Mi consulta es de pago privado desde España y **no factura al NHS ni a NHS Talking Therapies**. Si tienes una póliza privada o internacional (por ejemplo, Bupa UK, AXA Health, Cigna Global o Allianz Care), confirma directamente con tu aseguradora si contempla algún reembolso.
 
-    | Aspecto | NHS Talking Therapies | Psicólogo privado en Londres | Alexandra Barroso (Online PIR) |
+    ### Comparativa real para pacientes españolas en Londres y Reino Unido
+
+    Elegir entre el circuito público de *NHS Talking Therapies*, un psicólogo privado en Londres o una psicóloga clínica española online depende de la rapidez de acceso, el idioma terapéutico, la especialización clínica y el presupuesto. Esta comparativa resume las diferencias prácticas en continuidad asistencial, trámites previos y cobertura real por sesión.
+
+    | Aspecto | *NHS Talking Therapies* (Inglaterra) | Psicólogo privado en Londres/UK | Alexandra Barroso (Online PIR) |
     |---|---|---|---|
-    | **Idioma y cultura** | Inglés; enfoque protocolizado | Mayoritariamente inglés | **Español nativo y código cultural compartido** |
-    | **Disponibilidad** | Listas de espera de semanas o meses | Variable según clínica | **Inicio ágil y horario adaptado a UK (`-1h`)** |
-    | **Cualificación** | Frecuentemente intervenciones breves escalonadas | *Clinical Psychologist* privado (`£120–£180`) | **Especialista en Psicología Clínica (vía PIR · 4 años hospital)** |
-    | **Especialización mujer** | Generalista salvo derivación compleja | Muy fragmentada por áreas | **Fertilidad/FIV, Salud Perinatal, Trauma EMDR y Duelo Migratorio** |
+    | **Acceso y requisitos** | Gratuito vía *GP* o *self-referral* en Inglaterra; sujeto a listas de espera locales | Acceso directo sin derivación, pago privado o seguro UK | **Consulta privada fuera del NHS: sin derivación; inicio tras valoración gratuita** |
+    | **Idioma y código cultural** | Mayoritariamente inglés (intérpretes limitados según zona) | Depende de cada profesional | **Español nativo y código sociocultural compartido** |
+    | **Duración y continuidad** | Intervenciones escalonadas y bloques breves protocolizados | Depende de cada consulta o autorización de la póliza | **50 minutos completos con continuidad clínica directa 1 a 1** |
+    | **Coste y reembolso** | Sin coste directo en el punto de atención | Tarifa privada (habitualmente elevada en Londres) o póliza Bupa UK / AXA Health según red | **Pago privado en GBP (£) o EUR (€), sin facturación al NHS. Factura oficial PIR (CV-13539) presentable a pólizas privadas o internacionales según las condiciones particulares de cada póliza, sin garantía** |
+    | **Especialización mujer** | Generalista salvo derivación a equipos especializados (p. ej. perinatal) | Muy variable según clínica | **Clínica PIR + EMDR + Perinatal, Fertilidad y Duelo Migratorio** |
 
-    ### Maternidad, fertilidad y salud emocional viviendo en Reino Unido
+    ### Londres, Inglaterra, Escocia y resto de Reino Unido
 
-    Acompaño habitualmente a pacientes españolas en Londres y otras ciudades británicas (Mánchester, Edimburgo, Bristol, Oxford, Cambridge) tanto en **duelo migratorio, ansiedad y relaciones** como en momentos de máxima vulnerabilidad reproductiva:
+    Si buscas psicólogo o psicóloga para realizar terapia en español desde Londres, Mánchester, Edimburgo, Bristol, Oxford, Cambridge u otra ciudad británica, puedes consultar la disponibilidad según tu ubicación. Indica desde qué país y región te conectarías para confirmar cómo podemos encajar el acompañamiento. Para dudas sobre cobertura aseguradora, consulta directamente con tu póliza.
 
-    - **Embarazo y posparto en el sistema NHS:** Gestionar la ansiedad ante el seguimiento con *midwives*, la sensación de soledad en el puerperio sin abuelos ni tribu cerca, o reprocesar con [terapia EMDR online](/terapia-emdr/) un parto difícil vivido en un hospital británico.
-    - **Reproducción asistida y FIV desde UK:** Muchas españolas en Londres realizan ciclos en clínicas privadas de Reino Unido o viajan a España para tratamientos de fertilidad. El apoyo en [infertilidad y betaespera](/infertilidad/) o [duelo gestacional](/duelo-gestacional/) te da continuidad clínica estés en la ciudad en la que estés.
+    ### Maternidad, fertilidad y vida emocional en Reino Unido
 
-    También puedes consultar el [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/) o las páginas específicas para [Berlín y Alemania](/psicologa-espanola-berlin/), [Francia y París](/psicologa-espanola-francia/), [Países Bajos y Ámsterdam](/psicologa-espanola-paises-bajos/) y [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/).
+    Atravesar un embarazo, un tratamiento de fertilidad o una etapa de agotamiento profesional en Reino Unido multiplica el contraste entre lo que esperabas sentir y lo que te sostiene el día a día. Contar con psicoterapia especializada en tu lengua materna te permite trabajar con rigor clínico sin tener que traducir tu historia ni tus emociones:
+
+    - **Embarazo, *midwives*, baja maternal y coste de *nurseries*:** En el NHS, las matronas (*midwives*) y posteriormente las *health visitors* acompañan el embarazo y los primeros meses, junto con el chequeo posnatal de las 6 semanas. Aunque la baja maternal estatutaria (*Statutory Maternity Leave*) puede extenderse hasta 52 semanas (con *Statutory Maternity Pay* hasta 39 semanas para quienes cumplen requisitos), el coste de las guarderías (*nurseries*), la vuelta al trabajo y la ausencia de red familiar suelen disparar ansiedad, ambivalencia y culpa. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) ofrece un espacio clínico seguro para sostener esta etapa.
+    - **Reproducción asistida, criterios ICB y viajes a España:** Te acompaño de forma **100 % independiente de tu clínica**, tanto si realizas un tratamiento en Reino Unido (bajo regulación de la *HFEA* y los criterios desiguales de financiación NHS por *ICB*) como si decides viajar a España para ciclos de FIV u ovodonación. Trabajamos las esperas, el desgaste emocional y las pérdidas en [apoyo psicológico en infertilidad](/infertilidad/) y [duelo gestacional y perinatal](/duelo-gestacional/).
+    - **Parto traumático, autoexigencia y heridas de apego:** Reprocesar un parto difícil en otro idioma, un desgaste crónico en entornos laborales británicos o dinámicas vinculares dolorosas mediante [terapia EMDR online](/terapia-emdr/) y trabajo especializado en [trauma y apego](/trauma-apego/) evita el filtro cognitivo de explicar tus heridas en inglés.
+
+    También puedes explorar nuestro [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/), volver a esta misma guía de [españolas en Londres y Reino Unido](/psicologa-espanola-londres/) o visitar las páginas específicas para [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [españolas en Berlín y Alemania](/psicologa-espanola-berlin/), [españolas en París y Francia](/psicologa-espanola-francia/) y [españolas en Ámsterdam y Países Bajos](/psicologa-espanola-paises-bajos/). Si vives o te trasladas al bloque de Asia-Pacífico, también están disponibles las referencias para [españolas en Tokio](/psicologa-espanola-tokio/), [españolas en Singapur](/psicologa-espanola-singapur/) y [españolas en Hong Kong](/psicologa-espanola-hong-kong/).
 
 cuando_acudir:
   title: "Motivos frecuentes de consulta desde Londres y Reino Unido"
-  subtitle: "Realidades cotidianas que abordamos en sesión online:"
-  cta_title: "Tu espacio clínico en español a un clic desde Londres"
-  cta_subtitle: "Escríbeme desde tu número británico (+44) por WhatsApp y agendamos tu valoración gratuita por videollamada o WhatsApp."
+  subtitle: "Situaciones reales que acompañamos juntas en sesión online:"
+  cta_title: "Tu espacio clínico en español desde Reino Unido"
+  cta_subtitle: "Escríbeme por WhatsApp desde tu número británico (+44) y consulta la disponibilidad según tu ubicación."
   items:
-    - title: "Agotamiento y ritmo de Londres"
-      description: "Sensación de ir siempre acelerada, autoexigencia laboral en inglés, insomnio y dificultad para desconectar."
-      icon: "lightning"
-    - title: "Duelo migratorio y post-Brexit"
-      description: "Ambivalencia entre tu vida construida en UK y la nostalgia o culpa por la distancia con tu familia en España."
+    - title: "Desgaste laboral y ritmo de Londres"
+      description: "Autoexigencia sostenida, síndrome de la impostora, insomnio y dificultad para frenar en entornos corporativos o creativos muy demandantes."
+      icon: "briefcase"
+    - title: "Duelo migratorio y etapa post-Brexit"
+      description: "Ambivalencia entre la vida construida en UK y la nostalgia, culpa familiar o sensación de inestabilidad tras los cambios post-Brexit."
       icon: "globe"
-    - title: "Embarazo y posparto en el NHS"
-      description: "Miedos en la gestación, tristeza o ansiedad posparto y crianza temprana sin red familiar cercana."
+    - title: "Embarazo con midwives y posparto sin tribu"
+      description: "Ansiedad en la gestación, tristeza o culpa posparto, vuelta al trabajo y organización con nurseries sin abuelos cerca."
       icon: "baby"
-    - title: "Fertilidad, FIV y betaespera en UK"
-      description: "Desgaste emocional por tratamientos en clínicas británicas o compaginando viajes médicos a España."
+    - title: "Fertilidad, FIV y viajes médicos a España"
+      description: "Acompañamiento independiente de tu clínica durante la betaespera, listas de espera por ICB o ciclos de FIV u ovodonación en España."
       icon: "refresh"
-    - title: "Parto traumático y EMDR"
-      description: "Reprocesamiento seguro de secuelas emocionales tras cesáreas de urgencia o experiencias obstétricas difíciles."
-      icon: "star"
-    - title: "Soledad en la gran ciudad"
-      description: "Dificultad para mantener vínculos estables entre mudanzas, jornadas largas y amistades que vuelven a España."
+    - title: "Parto difícil, duelo gestacional y EMDR"
+      description: "Reprocesamiento clínico seguro de un parto traumático vivido en un hospital británico o de una pérdida gestacional lejos de casa."
+      icon: "heart"
+    - title: "Soledad en una ciudad de paso"
+      description: "Alta rotación de amistades, presión económica de la vivienda, invierno británico y fatiga por sostener tu vida social en inglés."
       icon: "moon"
-    - title: "Pareja intercultural y apego"
-      description: "Malentendidos culturales, heridas de apego o crisis de pareja cuando tu apoyo principal está en otro país."
+    - title: "Pareja intercultural y heridas de apego"
+      description: "Choque de códigos afectivos o de crianza, sobrecarga emocional sobre la pareja y patrones relacionales que se reactivan lejos de tu red."
       icon: "link"
-    - title: "Pérdidas a distancia"
-      description: "Duelo por la pérdida de un ser querido en España o duelo gestacional vivido lejos de tus referentes."
-      icon: "cloud"
+    - title: "Dudas entre NHS Talking Therapies y terapia privada"
+      description: "No sabes si esperar al NHS, usar un seguro privado (Bupa UK o AXA Health) o iniciar terapia privada en español: lo revisamos juntas con honestidad."
+      icon: "alert"
 
 enfoque:
-  title: "Cómo trabajamos juntas desde Londres o cualquier ciudad de UK"
+  title: "Cómo funciona la consulta privada online desde España"
   content: |
-    Como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, ofrezco un estándar de rigor equivalente al de una *Clinical Psychologist* formada en ámbito hospitalario, unido a la calidez de una consulta boutique 1 a 1 en tu idioma materno.
+    Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una acreditación sanitaria pública de cuatro años de residencia hospitalaria en España con sólida formación clínica. Trabajo en consulta confidencial 1 a 1, sin plataformas intermediarias ni rotación de profesionales, integrando psicoterapia basada en evidencia, teoría del apego y **terapia EMDR**.
 
-    ### Qué hace diferente este acompañamiento desde Reino Unido
+    ### Claves de la consulta online
 
-    - **Continuidad real sin rotación:** Siempre trabajas directamente conmigo, combinando terapia integradora, trabajo de apego y **EMDR** según lo que necesite tu caso.
-    - **Compatible con tu jornada británica:** Al existir solo una hora de diferencia (`GMT/BST`), podemos agendar a primera hora antes de trabajar, en tu pausa del mediodía o al final de la tarde sin descuadres.
-    - **Integración con salud mental de la mujer:** Si además atraviesas procesos de [psicología perinatal](/psicologia-perinatal/), [infertilidad](/infertilidad/), [duelo gestacional](/duelo-gestacional/) o [trauma y apego](/trauma-apego/), no necesitas cambiar de terapeuta en cada etapa.
+    Cuando la atención online está disponible para tu ubicación, el proceso terapéutico se estructura en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real. Contar con solo una hora de diferencia respecto a España peninsular facilita encajar las sesiones en tu jornada británica:
+
+    - **Confidencialidad clínica 1 a 1 sin plataformas:** Siempre trabajas directamente conmigo, en sesiones completas de 50 minutos. Al ser una consulta privada fuera del NHS, no requiere derivación de *GP* ni *self-referral* en *NHS Talking Therapies*.
+    - **Horario GMT/BST (-1h todo el año):** UTC+0 en invierno y UTC+1 en verano, siempre una hora menos que España peninsular. Permite agendar en franjas cómodas desde Londres, Mánchester, Edimburgo, Bristol, Oxford o Cambridge.
+    - **Pagos sencillos en GBP (£) o EUR (€):** Abono seguro con tarjeta bancaria británica o internacional en libras esterlinas (£) o transferencia SEPA en euros (€), con emisión de factura sanitaria oficial PIR (CV-13539).
+    - **Continuidad clínica en salud mental de la mujer:** Integración en un único espacio terapéutico de [psicología perinatal](/psicologia-perinatal/), [infertilidad y reproducción asistida](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
+
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si hay una urgencia médica o riesgo inmediato en Reino Unido, llama al **999** (emergencias) o al **111 NHS** (opción salud mental). Para apoyo emocional confidencial gratuito las 24 horas en Reino Unido, llama a *Samaritans* en el **116 123**. En la UE y España, llama al **112**; para apoyo en España también están disponibles el **024** (Línea de atención a la conducta suicida) y el **717 003 717** (Teléfono de la Esperanza).
 
 prueba_social:
-  quote: "Poder hablar de tu posparto, tu ansiedad o tu historia familiar en español, sin tener que traducir ni esperar meses, transforma por completo el proceso terapéutico desde Londres."
+  quote: "Desde mi consulta en España, trabajo en español con personas que buscan apoyo en maternidad, fertilidad, trauma o duelo migratorio viviendo en el extranjero."
   highlights:
-    - "Experiencia clínica directa acompañando a pacientes españolas residentes en Londres y Reino Unido."
-    - "Especialista en Psicología Clínica vía PIR (Hospital Arnau de Vilanova y Vithas) y terapeuta EMDR."
-    - "Valoración gratuita de 15 min por WhatsApp o videollamada sin costes telefónicos internacionales."
+    - "Acompañamiento clínico en español en maternidad, fertilidad, EMDR y duelo migratorio."
+    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
+    - "Horario GMT/BST (-1h), pagos en GBP (£) o SEPA (€) y factura sanitaria oficial PIR."
 
 articulos_relacionados:
-  - title: "Ser madre en el extranjero sin tribu ni familia cerca: posparto y choque sanitario"
-    description: "Cómo cuidar tu salud mental materna afrontando embarazo y puerperio en el sistema NHS lejos de tu familia."
-    url: "/blog/maternidad-en-el-extranjero-sin-tribu-posparto/"
-  - title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España)"
-    description: "Claves clínicas para sobrellevar la betaespera y la logística emocional desde Reino Unido."
-    url: "/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/"
-  - title: "Por qué hacer terapia en tu lengua materna aunque domines el inglés o el alemán"
-    description: "Memoria emocional en lengua materna y eficacia del EMDR y la psicoterapia en español."
-    url: "/blog/terapia-lengua-materna-extranjero-emdr/"
+  - title: "Psicólogo en Londres: NHS Talking Therapies y terapia en español"
+    description: "Cómo funciona NHS Talking Therapies (antes IAPT), derivación con GP o self-referral, seguros privados y vías reales para terapia en español en UK."
+    url: "/blog/psicologo-en-londres-nhs-talking-therapies-terapia-en-espanol/"
+  - title: "Embarazo y posparto en Londres: NHS, midwives y culpa sin tribu"
+    description: "Midwives, health visitors, chequeo de las 6 semanas, baja maternal (SMP), nurseries y cuidado de la salud mental perinatal lejos de la familia."
+    url: "/blog/embarazo-posparto-londres-nhs-midwives-culpa-sin-tribu/"
+  - title: "FIV y fertilidad en España viviendo en Londres: NHS y HFEA"
+    description: "Criterios por ICB, no anonimato de donantes HFEA desde 2005, viajes a España para ovodonación o FIV y acompañamiento psicológico independiente."
+    url: "/blog/fiv-fertilidad-espana-viviendo-en-londres-nhs/"
+  - title: "Soledad y duelo migratorio en Londres siendo española post-Brexit"
+    description: "Rotación de amistades, presión de la vivienda, invierno británico, fatiga del inglés y claves clínicas para diferenciar tristeza migratoria y depresión."
+    url: "/blog/soledad-duelo-migratorio-londres-espanola-post-brexit/"
+  - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
+    description: "Claves clínicas para comprender el duelo migratorio y aliviar la culpa por la distancia viviendo fuera de España."
+    url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
 
 faq:
   title: "Preguntas Frecuentes desde Londres y Reino Unido"
-  subtitle: "Todo lo práctico sobre horarios UK, WhatsApp y modalidad online"
+  subtitle: "Horarios GMT/BST, WhatsApp +44, pagos en GBP (£)/EUR (€) y honestidad sobre NHS y seguros"
   items:
-    - question: "¿Qué diferencia horaria hay entre Londres y tu consulta?"
-      answer: "Solo una hora menos en Londres y todo Reino Unido (GMT en invierno / BST en verano). Cuando en España son las 19:00, en Londres son las 18:00, por lo que encajar sesiones antes o después del trabajo resulta muy cómodo."
-    - question: "¿Tiene algún coste internacional hacer la valoración gratuita desde un móvil +44?"
-      answer: "Ninguno. Me escribes directamente por WhatsApp desde tu número británico y realizamos la valoración inicial de 15 minutos por llamada de WhatsApp o videollamada (Google Meet / Zoom), completamente gratis."
-    - question: "¿Puedo pagar con mi tarjeta o cuenta bancaria de Reino Unido (£)?"
-      answer: "Sí. Puedes abonar las sesiones cómodamente mediante enlace seguro con tarjeta bancaria británica o internacional (Revolut, Monzo, Wise, bancos UK) o transferencia SEPA, recibiendo siempre tu factura sanitaria oficial con NIF y número de colegiada (CV-13539)."
-    - question: "¿Atiendes tanto ansiedad o duelo migratorio como maternidad y fertilidad en UK?"
-      answer: "Sí. Acompaño tanto a mujeres españolas en Reino Unido que buscan apoyo en duelo migratorio, ansiedad, apego o trauma EMDR, como a quienes atraviesan procesos de fertilidad/FIV, embarazo en el NHS, posparto sin familia cerca o duelo gestacional."
+    - question: "¿Qué diferencia horaria hay entre Londres y tu consulta online?"
+      answer: "Reino Unido funciona en GMT (UTC+0) en invierno y BST (UTC+1) en verano, lo que equivale exactamente a una hora menos (-1h) que España peninsular durante todo el año. Cuando en España son las 19:00, en Londres, Mánchester, Edimburgo, Bristol, Oxford o Cambridge son las 18:00."
+    - question: "¿Factura tu consulta al NHS o a NHS Talking Therapies?"
+      answer: "No. Mi consulta se realiza desde España, es de pago privado y no factura al NHS (National Health Service) ni a NHS Talking Therapies. Si necesitas atención gratuita, seguimiento psiquiátrico, medicación o sesiones presenciales en Reino Unido, la vía pública del NHS (a través de tu GP o mediante self-referral en Inglaterra) es la adecuada."
+    - question: "¿Cómo puedo pagar desde Reino Unido y sirve la factura para seguros privados o internacionales?"
+      answer: "Puedes abonar las sesiones en GBP (£) con tarjeta bancaria o mediante transferencia SEPA en euros (€). Emito siempre factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), que puedes presentar si tienes una póliza privada o internacional (por ejemplo, Bupa UK, AXA Health, Cigna Global o Allianz Care). Cualquier posible reembolso depende de las condiciones particulares de cada póliza, sin garantía, por lo que conviene confirmarlo antes con tu aseguradora."
+    - question: "¿Tiene coste escribirte desde un móvil británico (+44) o necesito derivación de un GP?"
+      answer: "Escribirme por WhatsApp no tiene coste internacional. Tampoco necesitas derivación de tu GP ni pasar por NHS Talking Therapies, ya que se trata de una consulta privada independiente. Puedes escribirme desde tu número británico (+44) o español para consultar la disponibilidad según tu ubicación e indicar desde qué ciudad y país te conectarías."
+    - question: "¿Atiendes si busco psicólogo o psicóloga para terapia en español fuera de Londres?"
+      answer: "Puedes consultar la disponibilidad según tu ubicación indicando si resides en Londres, Mánchester, Edimburgo, Bristol, Oxford, Cambridge u otra ciudad de Reino Unido. La disponibilidad de la consulta online en español depende de los requisitos aplicables en tu lugar de residencia."
+    - question: "¿Qué especialidades atiendes y qué debo hacer ante una urgencia sanitaria en Reino Unido?"
+      answer: "Mis áreas clínicas incluyen duelo migratorio, ansiedad, trauma y apego con terapia EMDR, infertilidad y FIV, psicología perinatal (embarazo, posparto y conciliación) y duelo gestacional. La psicoterapia online es ambulatoria y no atiende emergencias agudas: ante una urgencia o riesgo inmediato en Reino Unido llama al 999 (emergencias) o al 111 NHS (opción salud mental). Para apoyo emocional 24h gratuito está Samaritans en el 116 123. En la UE/España: 112, 024 y 717 003 717."
 
 cta_final:
-  title: "Empieza tu terapia en español desde Londres hoy"
-  subtitle: "Escríbeme un mensaje breve por WhatsApp y agendamos tu valoración gratuita en horario británico."
+  title: "Consulta la disponibilidad de terapia en español"
+  subtitle: "Escríbeme por WhatsApp e indica desde qué ciudad de Reino Unido te conectarías para consultar la disponibilidad."

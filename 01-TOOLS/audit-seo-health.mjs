@@ -47,8 +47,13 @@ OPCIONES:
 
 const PRIORITY_PATHS = [
   '/psicologa-espanola-suiza/',
+  '/psicologa-espanola-londres/',
+  '/psicologa-espanola-berlin/',
   '/psicologa-espanola-francia/',
   '/psicologa-espanola-paises-bajos/',
+  '/psicologa-espanola-tokio/',
+  '/psicologa-espanola-singapur/',
+  '/psicologa-espanola-hong-kong/',
   '/blog/parto-traumatico-tept-posparto-terapia-emdr/',
   '/duelo-gestacional/',
   '/blog/duelo-perinatal-gestacional-fases-apoyo/',

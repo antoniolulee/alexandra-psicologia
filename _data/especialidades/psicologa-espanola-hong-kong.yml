@@ -1,0 +1,165 @@
+---
+# ============================================
+# PSICÓLOGA ESPAÑOLA EN HONG KONG - Landing Geo-SEO & CRO
+# ============================================
+
+seo:
+  title: "Psicóloga en Español en Hong Kong Online | Clínica PIR"
+  description: "Psicóloga clínica PIR online en español en Hong Kong. Tarde HKT = mañana España. Perinatal, fertilidad, burnout y EMDR. Consulta disponibilidad."
+  breadcrumb: "Psicóloga Española en Hong Kong"
+  keywords:
+    - "psicóloga española en hong kong online"
+    - "psicólogo en hong kong en español"
+    - "psicóloga en español en hong kong"
+    - "terapia en español hong kong"
+    - "psicoterapia en español hong kong"
+    - "psicóloga hispanohablante hong kong"
+    - "psicólogo hong kong seguro médico"
+    - "terapia online hong kong español"
+    - "psicóloga perinatal hong kong español"
+    - "terapia emdr en español hong kong"
+    - "duelo migratorio hong kong"
+    - "psicóloga infertilidad hong kong"
+    - "burnout hong kong expat español"
+    - "psicóloga kowloon isla de hong kong"
+  area_served:
+    - "@type": "City"
+      name: "Hong Kong"
+    - "@type": "Place"
+      name: "Kowloon"
+    - "@type": "Place"
+      name: "Isla de Hong Kong"
+
+hero:
+  badge: "Españolas en Hong Kong · Isla de Hong Kong y Kowloon · HKT (UTC+8)"
+  headline: "Psicoterapia en español si vives en Hong Kong"
+  headline_seo: "Psicóloga Clínica Española Online para Mujeres en Hong Kong, Kowloon e Isla de Hong Kong"
+  subtitle: "Consulta privada en español desde España con una Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR. Si resides en Hong Kong, consulta la disponibilidad según tu ubicación."
+  image: "/assets/images/alexandra-hero.webp"
+  cta_text: "Pedir valoración gratuita"
+  microcopy: "Tarde en Hong Kong = mañana en España (17:00–21:00 HKT) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  whatsapp_msg: "Hola Alexandra, soy española viviendo en Hong Kong y me gustaría consultar la disponibilidad para una primera valoración gratuita online."
+
+que_es:
+  title: "¿Por qué tantas mujeres españolas en Hong Kong buscan psicoterapia clínica en español?"
+  bluf: "La consulta de Alexandra Barroso se realiza desde España en español, aprovechando una ventaja horaria clave: tu tarde-noche en Hong Kong (17:00–21:00 HKT) coincide con la mañana en España (10:00–15:00 CET/CEST). Es una consulta privada que no factura al sistema público (Hospital Authority). Consulta la disponibilidad según tu ubicación antes de empezar."
+  content: |
+    Vivir en Hong Kong —ya sea en la Isla de Hong Kong, en Kowloon o en los Nuevos Territorios— ofrece una energía profesional única, pero también implica un desgaste silencioso que cuesta sostener a largo plazo. El ritmo frenético de los sectores financiero, corporativo o tecnológico, la sensación de densidad urbana en viviendas pequeñas, la rotación constante de la comunidad internacional y la distancia de seis o siete horas con tu familia en España pasan factura con el tiempo. Cuando buscas un psicólogo o una psicóloga en Hong Kong para hacer terapia en español, te encuentras con un escenario asistencial muy polarizado. Por un lado, el sistema público gestionado por la **Hospital Authority (HA)** ofrece atención en hospitales públicos, pero las listas de espera para salud mental ambulatoria no urgente pueden ser muy largas y la atención se presta habitualmente en cantonés o inglés. Por otro lado, las clínicas privadas de zonas como Central o Admiralty aplican tarifas muy elevadas y apenas cuentan con especialistas clínicos en español. Mi consulta es privada online desde España y **no factura al sistema público de Hong Kong (Hospital Authority)**. Tras cada sesión emito factura sanitaria oficial PIR (CV-13539) que puedes presentar a tu póliza privada o internacional de expatriados (por ejemplo, Cigna Global, Bupa Global, Allianz Care, AXA o Now Health) según las condiciones particulares de cada póliza, sin garantía.
+
+    ### Comparativa real para pacientes españolas en Hong Kong
+
+    Elegir entre el circuito público de la *Hospital Authority*, un psicólogo privado en Central o Admiralty o una psicóloga clínica española online depende del tiempo de acceso, el idioma emocional, la especialización clínica y el coste real por sesión. Esta tabla resume las diferencias prácticas.
+
+    | Aspecto | Sistema público (*Hospital Authority*) | Psicólogo privado en Hong Kong (Central/Admiralty) | Alexandra Barroso (Online PIR) |
+    |---|---|---|---|
+    | **Acceso y tiempos de espera** | Derivación médica y listas de espera prolongadas para casos no urgentes | Acceso directo según agenda local, habitualmente con tarifas muy altas | **Consulta privada fuera del sistema público: consulta la disponibilidad según tu ubicación** |
+    | **Idioma y código cultural** | Cantonés o inglés mayoritariamente | Inglés mayoritariamente; escasa oferta clínica en español | **Español nativo y código sociocultural compartido** |
+    | **Horario compatible** | Horario hospitalario de oficina en HK | Depende de la agenda de cada clínica | **Tarde-noche en HK (17:00–21:00 HKT) = mañana en España (10:00–15:00 CET/CEST)** |
+    | **Coste y reembolso** | Subvencionado para residentes elegibles | Tarifa privada elevada; reembolso sujeto a tu póliza | **Pago privado en HKD o €. Factura oficial PIR (CV-13539) presentable a pólizas internacionales según las condiciones particulares de cada póliza, sin garantía** |
+    | **Especialización mujer** | Enfoque hospitalario general | Depende de cada profesional | **Clínica PIR + EMDR + Perinatal, Fertilidad, Burnout y Duelo Migratorio** |
+
+    ### Isla de Hong Kong, Kowloon y la ventaja horaria HKT
+
+    Hong Kong mantiene el huso horario **HKT (UTC+8)** todo el año, sin cambio de hora. Esto genera **+7 horas respecto a España en invierno (CET)** y **+6 horas en verano (CEST)**. En la práctica, es una ventaja estratégica enorme: **tu tarde-noche en Hong Kong (17:00–21:00 HKT) coincide con la mañana en España (10:00–15:00 CET/CEST)**. Puedes conectar desde tu casa en Mid-Levels, Wan Chai, Causeway Bay, Kowloon o Discovery Bay al cerrar tu jornada laboral o cuando tu bebé duerme, sin madrugar ni interrumpir reuniones.
+
+    ### Maternidad, fertilidad, burnout y duelo migratorio en Hong Kong
+
+    Atravesar la maternidad, un proceso de reproducción asistida o un agotamiento laboral severo en Asia-Pacífico intensifica la necesidad de contar con terapia en español rigurosa y sin tener que traducir lo que sientes:
+
+    - **Embarazo, posparto y baja maternal de 14 semanas:** La diferencia entre dar a luz en hospitales públicos (*Queen Mary*, *Prince of Wales*) o en clínicas privadas, la baja maternal estatutaria de 14 semanas bajo la *Employment Ordinance*, la convivencia en pisos pequeños con ayuda doméstica (*domestic helper*) y el choque cultural con prácticas como el *pui yuet* suelen generar sobrecarga, dudas y culpa. En [psicología perinatal online](/psicologia-perinatal/) trabajamos tu maternidad sin idealizaciones y sin juicios.
+    - **Fertilidad, FIV y marco del CHRT:** En Hong Kong, la regulación del *Council on Human Reproductive Technology* (CHRT) restringe habitualmente los tratamientos a parejas legalmente casadas y fija normas estrictas sobre donación (mientras que la reforma en vigor desde el 1 de diciembre de 2025 eliminó el antiguo límite legal de 10 años para almacenar gametos y embriones de uso propio, exigiendo asesoramiento a partir de los 5 años). Si decides realizar un ciclo en Hong Kong o viajar a España para FIV u ovodonación, te acompaño de forma independiente de tu clínica en [apoyo psicológico en infertilidad](/infertilidad/) y [duelo gestacional y perinatal](/duelo-gestacional/).
+    - **Estrés corporativo, claustrofobia urbana y duelo migratorio:** Sostener largas jornadas laborales, amistades que rotan cada dos años y un duelo silencioso por la distancia familiar agota tu sistema nervioso. La [terapia EMDR online](/terapia-emdr/) y el abordaje de [trauma y apego](/trauma-apego/) permiten regular la ansiedad y reprocesar experiencias difíciles en tu propia lengua materna.
+
+    También puedes consultar nuestro [hub para españolas en el extranjero](/psicologa-espanola-extranjero/) y las páginas de Europa —[Suiza](/psicologa-espanola-suiza/), [Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [París y Francia](/psicologa-espanola-francia/) y [Ámsterdam y Países Bajos](/psicologa-espanola-paises-bajos/)—, además de nuestro bloque de **Asia-Pacífico**: [Tokio](/psicologa-espanola-tokio/), [Singapur](/psicologa-espanola-singapur/) y esta misma página de [Hong Kong](/psicologa-espanola-hong-kong/).
+
+cuando_acudir:
+  title: "Motivos frecuentes de consulta desde Hong Kong, Kowloon e Isla de Hong Kong"
+  subtitle: "Situaciones reales que acompañamos juntas en sesión online en español:"
+  cta_title: "Tu espacio clínico en español al terminar tu día en Hong Kong"
+  cta_subtitle: "Escríbeme por WhatsApp desde tu número de Hong Kong (+852) o de España y consulta la disponibilidad según tu ubicación."
+  items:
+    - title: "Burnout corporativo y ritmo frenético"
+      description: "Desgaste emocional, insomnio y autoexigencia extrema en banca, finanzas, consultoría, derecho o entornos internacionales."
+      icon: "briefcase"
+    - title: "Soledad y rotación constante de expatriados"
+      description: "Dificultad para consolidar amistades estables cuando tu círculo cambia cada curso y nostalgia acumulada por tu red en España."
+      icon: "globe"
+    - title: "Posparto sin tribu y baja de 14 semanas"
+      description: "Ansiedad, agotamiento o culpa ante la reincorporación temprana, la presión escolar y la convivencia en pisos reducidos."
+      icon: "baby"
+    - title: "Fertilidad, FIV y viajes médicos a España"
+      description: "Acompañamiento psicológico independiente durante esperas, dudas legales bajo el marco del CHRT y tratamientos en Hong Kong o España."
+      icon: "refresh"
+    - title: "Parto difícil, duelo gestacional y EMDR"
+      description: "Reprocesamiento seguro en tu lengua materna de un parto traumático o una pérdida gestacional vivida lejos de tu familia."
+      icon: "heart"
+    - title: "Claustrofobia urbana y fatiga sensorial"
+      description: "Sensación de saturación por la densidad, la humedad, el espacio limitado en casa y la dificultad para desconectar mentalmente."
+      icon: "moon"
+    - title: "Pareja intercultural y heridas de apego"
+      description: "Diferencias culturales en crianza o comunicación, sobrecarga emocional sobre la pareja y patrones vinculares que se reactivan lejos de casa."
+      icon: "link"
+    - title: "Dudas sobre Hospital Authority y seguros"
+      description: "No tienes claro si te conviene la vía pública, una clínica privada local o terapia online en español con factura oficial PIR: lo valoramos con honestidad."
+      icon: "alert"
+
+enfoque:
+  title: "Cómo funciona la consulta privada online desde España"
+  content: |
+    Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una acreditación sanitaria pública de cuatro años de residencia hospitalaria en España. Trabajo en consulta confidencial 1 a 1, sin plataformas intermediarias ni rotación de profesionales, integrando psicoterapia basada en evidencia, teoría del apego y **terapia EMDR**.
+
+    ### Claves de la consulta online para residentes en Hong Kong
+
+    Cuando la atención online está disponible para tu ubicación, el proceso terapéutico se organiza en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real.
+
+    - **Ventaja horaria HKT / CET-CEST:** Tu tarde-noche en Hong Kong (**17:00–21:00 HKT**) coincide con la mañana en España (**10:00–15:00 CET/CEST**, +7h en invierno y +6h en verano), lo que permite sostener tu terapia al salir de trabajar sin alterar tu descanso.
+    - **Confidencialidad clínica 1 a 1 y pagos flexibles:** Siempre trabajas directamente conmigo, sin intermediarios. Puedes pagar en **dólares de Hong Kong (HKD)** con tarjeta bancaria (conversión automática) o mediante **transferencia SEPA en euros (€)**.
+    - **Honestidad en seguros y factura oficial:** Esta consulta no factura al sistema público de Hong Kong (*Hospital Authority*). Emito factura sanitaria oficial PIR (CV-13539) presentable a pólizas privadas o internacionales de expatriados (Cigna Global, Bupa Global, Allianz Care, AXA, Now Health) **según las condiciones particulares de cada póliza, sin garantía**.
+    - **Especialización en salud mental de la mujer:** Integración en un mismo espacio de [psicología perinatal](/psicologia-perinatal/), [infertilidad](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
+
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Ante una emergencia médica o riesgo inmediato en Hong Kong, llama al **999** (emergencias médicas y policía). Para apoyo emocional confidencial 24 horas dispones de *The Samaritans Hong Kong* en el **2896 0000** (24h multilingüe/inglés) y *Hospital Authority Mental Health Direct* en el **2466 7350** y la línea gubernamental **18111** (24h en Hong Kong). En España: **112** (emergencias), **024** (línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza).
+
+prueba_social:
+  quote: "Desde mi consulta en España acompaño en su idioma a mujeres que viven en el extranjero y atraviesan maternidad, fertilidad, desgaste laboral o duelo migratorio."
+  highlights:
+    - "Acompañamiento clínico en español desde España para residentes en Hong Kong."
+    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
+    - "Tarde-noche HKT = mañana España · Pagos en HKD o transferencia SEPA en €."
+
+articulos_relacionados:
+  - title: "Psicólogo en Hong Kong en español: seguro médico y terapia online"
+    description: "Diferencias entre listas de espera de la Hospital Authority, tarifas privadas en Central y pólizas internacionales de expatriados."
+    url: "/blog/psicologo-en-hong-kong-en-espanol-seguro-medico-terapia-online/"
+  - title: "Embarazo y posparto en Hong Kong siendo española: maternidad lejos de casa"
+    description: "Hospitales públicos frente a privados, baja maternal de 14 semanas, domestic helpers, choque cultural (pui yuet) y salud mental posparto."
+    url: "/blog/embarazo-posparto-hong-kong-espanola-maternidad-lejos-de-casa/"
+  - title: "Fertilidad y FIV viviendo en Hong Kong: regulación y apoyo psicológico"
+    description: "Marco del CHRT, vía pública y privada, viajes a España para FIV u ovodonación y acompañamiento independiente en español."
+    url: "/blog/fertilidad-fiv-viviendo-en-hong-kong-apoyo-psicologico/"
+  - title: "Estrés, burnout y soledad en Hong Kong: duelo migratorio en españolas"
+    description: "Claves clínicas para regular ansiedad, claustrofobia urbana y agotamiento en una ciudad de alta exigencia lejos de España."
+    url: "/blog/estres-burnout-soledad-hong-kong-espanola-duelo-migratorio/"
+  - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
+    description: "Cómo comprender el duelo migratorio y aliviar la culpa por la distancia cuando construyes tu vida en otro continente."
+    url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
+
+faq:
+  title: "Preguntas Frecuentes desde Hong Kong, Kowloon e Isla de Hong Kong"
+  subtitle: "Horario HKT, pagos en HKD/€, seguros internacionales y factura sanitaria PIR"
+  items:
+    - question: "¿Cuál es la diferencia horaria entre Hong Kong y tu consulta online en España?"
+      answer: "Hong Kong mantiene el horario HKT (UTC+8) todo el año, lo que supone +7 horas respecto a España en invierno (CET) y +6 horas en verano (CEST). Esta diferencia es una ventaja muy práctica: tu tarde-noche en Hong Kong (17:00–21:00 HKT) coincide con la mañana en España (10:00–15:00 CET/CEST), facilitando sesiones estables tras tu jornada laboral o cuando tus hijos descansan."
+    - question: "¿Cómo puedo pagar desde Hong Kong y sirve tu factura para mi seguro internacional?"
+      answer: "Puedes abonar las sesiones en dólares de Hong Kong (HKD) con tarjeta bancaria —con conversión automática— o mediante transferencia SEPA en euros (€). Emito siempre factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), presentable a pólizas privadas o internacionales de expatriados (Cigna Global, Bupa Global, Allianz Care, AXA, Now Health) según las condiciones particulares de cada póliza, sin garantía. Conviene confirmar siempre la cobertura con tu aseguradora antes de iniciar."
+    - question: "¿Facturas al sistema público de Hong Kong (Hospital Authority)?"
+      answer: "No. Mi consulta es privada online desde España y no factura al sistema público de Hong Kong (Hospital Authority). Si necesitas atención presencial, coordinación psiquiátrica local o cobertura directa en red pública, el circuito local de Hong Kong es la vía adecuada. Si buscas un psicólogo o psicóloga en español con continuidad clínica 1 a 1, podemos valorar juntas si mi consulta encaja contigo."
+    - question: "¿Atiendes si vivo en Isla de Hong Kong, Kowloon o Nuevos Territorios?"
+      answer: "Puedes consultar la disponibilidad según tu ubicación indicándome desde qué zona de Hong Kong te conectarías. La disponibilidad de la consulta online en español depende de los requisitos aplicables en tu lugar de residencia y de la agenda vigente."
+    - question: "¿Qué motivos de consulta atiendes con más frecuencia desde Hong Kong?"
+      answer: "Acompaño con frecuencia a mujeres en duelo migratorio, estrés corporativo y burnout, soledad en entornos expatriados, embarazo y posparto (incluyendo la adaptación a la baja de 14 semanas y la crianza sin red familiar), fertilidad y FIV, duelo gestacional y terapia EMDR para trauma y apego."
+    - question: "¿Qué teléfonos debo utilizar ante una urgencia de salud mental en Hong Kong?"
+      answer: "La terapia online es un servicio ambulatorio programado y no cubre crisis agudas ni riesgo inmediato. En Hong Kong, llama al 999 (emergencias médicas y policía). Para apoyo emocional 24 horas tienes The Samaritans Hong Kong en el 2896 0000 (24h multilingüe/inglés) y Hospital Authority Mental Health Direct en el 2466 7350 y la línea gubernamental 18111 (24h en Hong Kong). En España están disponibles el 112, el 024 y el 717 003 717."
+
+cta_final:
+  title: "Consulta la disponibilidad de terapia en español"
+  subtitle: "Escríbeme por WhatsApp e indica desde qué zona de Hong Kong te conectarías para consultar la disponibilidad según tu ubicación."

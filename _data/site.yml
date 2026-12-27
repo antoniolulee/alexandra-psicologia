@@ -127,9 +127,9 @@ for_whom:
       url: "/terapia-emdr/"
       cta_label: "Terapia EMDR online"
   expat_highlight:
-    badge: "Españolas en Europa · Husos CET y GMT"
+    badge: "Europa y Asia-Pacífico · Husos CET, GMT y tardes Asia"
     title: "¿Vives fuera de España y buscas terapia en tu lengua materna?"
-    description: "Acompaño a mujeres españolas residentes en Londres, Berlín, París, Ámsterdam y otras capitales europeas que atraviesan duelo migratorio, soledad, crisis vitales, maternidad sin red familiar o tratamientos de fertilidad lejos de casa."
+    description: "Acompaño a mujeres españolas residentes en Europa (Londres, Berlín, París, Ámsterdam, Suiza) y Asia-Pacífico (Tokio, Singapur y Hong Kong, cuya tarde coincide con la mañana en España) en duelo migratorio, soledad, maternidad lejos de casa o fertilidad."
     links:
       - label: "Terapia para españolas en el extranjero"
         url: "/psicologa-espanola-extranjero/"
@@ -143,6 +143,12 @@ for_whom:
         url: "/psicologa-espanola-paises-bajos/"
       - label: "Suiza (Zúrich y Ginebra)"
         url: "/psicologa-espanola-suiza/"
+      - label: "Tokio y Japón"
+        url: "/psicologa-espanola-tokio/"
+      - label: "Singapur"
+        url: "/psicologa-espanola-singapur/"
+      - label: "Hong Kong"
+        url: "/psicologa-espanola-hong-kong/"
 
 
 # ============================================
@@ -173,10 +179,10 @@ faq:
       answer: "Absolutamente. Numerosos estudios científicos demuestran que la terapia online tiene la misma efectividad que la presencial. Además, ofrece ventajas como mayor flexibilidad horaria, eliminación de desplazamientos y la comodidad de realizarla desde tu espacio seguro."
     - question: "¿Cuánto dura una sesión?"
       answer: "Las sesiones tienen una duración de 50 minutos."
-    - question: "¿Atiendes a españolas que vivimos en Reino Unido, Alemania u otros países de Europa?"
-      answer: "Sí. Acompaño habitualmente a mujeres españolas que viven en Londres, Berlín y otras capitales europeas (Dublín, Ámsterdam, Zúrich, Bruselas o París). Al operar en horario europeo (misma hora en Alemania/Europa Central y solo una hora de diferencia con Reino Unido), resulta muy sencillo cuadrar las sesiones en español, compartiendo lengua materna y código sociocultural."
+    - question: "¿Atiendes a españolas que vivimos en Europa o Asia-Pacífico (Tokio, Singapur, Hong Kong)?"
+      answer: "Sí. Acompaño a mujeres españolas residentes en Europa (Londres, Berlín, París, Ámsterdam, Suiza, Dublín, Bruselas) y en Asia-Pacífico (Tokio, Singapur y Hong Kong), con disponibilidad a consultar según la ubicación. En Europa operamos en el mismo huso horario (`CET/CEST`) o `-1h` (`GMT/BST`); en Asia-Pacífico, tu tarde-noche (`17:00–21:00 JST/SGT/HKT`) coincide con la mañana en España (`09:00–15:00 CET/CEST`), lo que facilita sesiones estables en tu idioma."
     - question: "¿Cómo funciona el pago y sirve la factura para seguros de reembolso?"
-      answer: "El pago se realiza por transferencia bancaria (SEPA) o mediante enlace seguro con tarjeta compatible con divisas europeas (€, £, CHF). Tras cada sesión recibes factura sanitaria oficial de Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) con NIF, apta para presentar ante seguros privados de reembolso en España y pólizas internacionales (como Cigna Global, Bupa, Allianz Care o AXA) según las condiciones particulares de tu póliza."
+      answer: "El pago se realiza por transferencia bancaria (SEPA) o mediante enlace seguro con tarjeta compatible con divisas internacionales (€, £, CHF, JPY, SGD, HKD). Tras cada sesión recibes factura sanitaria oficial de Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) con NIF, apta para presentar ante seguros privados de reembolso en España y pólizas internacionales (como Cigna Global, Bupa, Allianz Care o AXA) según las condiciones particulares de cada póliza, sin garantía."
     - question: "¿Qué diferencia hay con otras plataformas de psicología online?"
       answer: "A diferencia de las plataformas masivas donde te asignan un profesional según disponibilidad, aquí trabajarás directamente conmigo. No hay intermediarios, algoritmos ni rotación de psicólogos. Es un servicio boutique donde priorizo la calidad sobre la cantidad."
     - question: "¿Cómo es la primera sesión?"
@@ -221,11 +227,11 @@ specialties:
         - name: "Duelo Complejo y Crisis Vitales"
           url: "/duelo/"
           desc: "Acompañamiento psicológico online para elaborar pérdidas significativas, duelos traumáticos o bloqueos vitales."
-    - title: "Españolas en el Extranjero (Europa)"
+    - title: "Españolas en el Extranjero (Europa y Asia-Pacífico)"
       items:
         - name: "Psicóloga Española en el Extranjero"
           url: "/psicologa-espanola-extranjero/"
-          desc: "Psicoterapia clínica en tu lengua materna para duelo migratorio, soledad, fertilidad y maternidad lejos de casa en Europa."
+          desc: "Psicoterapia clínica en tu lengua materna para duelo migratorio, soledad, fertilidad y maternidad lejos de casa en Europa y Asia."
         - name: "Psicóloga Española Online en Londres"
           url: "/psicologa-espanola-londres/"
           desc: "Atención en español para mujeres residentes en Londres y Reino Unido (horario GMT -1h), sin listas de espera del NHS."
@@ -241,6 +247,15 @@ specialties:
         - name: "Psicóloga Española Online en Suiza"
           url: "/psicologa-espanola-suiza/"
           desc: "Terapia clínica PIR confidencial en español desde Zúrich y Ginebra (CET), sin esperas ni trámites de Anordnung."
+        - name: "Psicóloga Española Online en Tokio"
+          url: "/psicologa-espanola-tokio/"
+          desc: "Terapia clínica PIR en español en Japón (tarde Tokio JST = mañana España CET/CEST), perinatal, fertilidad y EMDR."
+        - name: "Psicóloga Española Online en Singapur"
+          url: "/psicologa-espanola-singapur/"
+          desc: "Terapia clínica PIR en español en Singapur (tarde SGT = mañana España CET/CEST), salud de la mujer y duelo migratorio."
+        - name: "Psicóloga Española Online en Hong Kong"
+          url: "/psicologa-espanola-hong-kong/"
+          desc: "Terapia clínica PIR en español en Hong Kong (tarde HKT = mañana España CET/CEST), estrés, maternidad y fertilidad."
 
 # ============================================
 # LEGAL (Datos del responsable)

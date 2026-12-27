@@ -1,135 +1,171 @@
 ---
 # ============================================
-# PSICÓLOGA ESPAÑOLA EN PAÍSES BAJOS Y ÁMSTERDAM - Landing Geo-SEO & CRO
+# PSICÓLOGA ESPAÑOLA EN PAÍSES BAJOS (ÁMSTERDAM) - Landing Geo-SEO & CRO
 # ============================================
 
 seo:
-  title: "Psicóloga Española en Países Bajos y Ámsterdam | PIR"
-  description: "Psicóloga Clínica PIR (CV-13539) online en Países Bajos y Ámsterdam. Mismo huso horario (CET), sin esperas de GGZ/huisarts. Fertilidad, perinatal y EMDR."
-  breadcrumb: "Psicóloga Española en Países Bajos y Ámsterdam"
+  title: "Psicóloga en Español en Países Bajos Online: Ámsterdam"
+  description: "Psicóloga clínica PIR online en español en Países Bajos (Ámsterdam, Róterdam, La Haya, Utrecht). Mismo horario CET. Perinatal, FIV y EMDR. Consulta."
+  breadcrumb: "Psicóloga Española en Países Bajos (Ámsterdam)"
   keywords:
-    - "psicóloga española en ámsterdam online"
-    - "psicóloga española países bajos"
-    - "terapia online en español holanda"
+    - "psicóloga española en países bajos online"
+    - "psicóloga en español en ámsterdam"
+    - "psicólogo en español países bajos"
+    - "psicólogo en países bajos español"
+    - "terapia en español holanda"
+    - "psicóloga hispanohablante ámsterdam"
+    - "terapia online en español países bajos"
     - "psicóloga perinatal español ámsterdam"
     - "terapia emdr en español países bajos"
-    - "psicólogo en español ámsterdam"
-    - "psicóloga online países bajos español"
+    - "duelo migratorio países bajos"
+    - "psicóloga en róterdam en español"
+    - "psicóloga en la haya en español"
+    - "psicóloga en utrecht en español"
+    - "psicóloga en eindhoven en español"
+    - "psicólogo online holanda español"
   area_served:
     - "@type": "City"
       name: "Ámsterdam"
+    - "@type": "City"
+      name: "Róterdam"
+    - "@type": "City"
+      name: "La Haya"
+    - "@type": "City"
+      name: "Utrecht"
+    - "@type": "City"
+      name: "Eindhoven"
     - "@type": "Country"
       name: "Países Bajos"
 
 hero:
-  badge: "Españolas en Países Bajos y Ámsterdam · Mismo Huso Horario (CET)"
-  headline: "Psicoterapia clínica en español desde Países Bajos, sin esperas de GGZ"
+  badge: "Españolas en Países Bajos · Ámsterdam, Róterdam, La Haya, Utrecht, Eindhoven · CET"
+  headline: "Psicoterapia en español si vives en Países Bajos"
   headline_seo: "Psicóloga Clínica Española Online para Mujeres en Ámsterdam y Países Bajos"
-  subtitle: "Atención 1 a 1 con Psicóloga Especialista Clínica (vía PIR) y terapeuta EMDR para acompañarte en duelo migratorio, ansiedad, maternidad con verloskundige y kraamzorg, fertilidad y apego desde tu casa en Países Bajos."
+  subtitle: "Consulta privada en español desde España con una Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR. Si resides en Países Bajos, consulta la disponibilidad según tu ubicación."
   image: "/assets/images/alexandra-hero.webp"
   cta_text: "Pedir valoración gratuita"
-  microcopy: "Mismo horario que Ámsterdam y Países Bajos (CET/CEST) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
-  whatsapp_msg: "Hola Alexandra, soy española viviendo en Ámsterdam / Países Bajos y me gustaría solicitar una primera valoración gratuita online."
+  microcopy: "Misma hora que Ámsterdam y Países Bajos (CET/CEST) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  whatsapp_msg: "Hola Alexandra, soy española viviendo en Países Bajos (Ámsterdam / Róterdam / La Haya / Utrecht) y me gustaría solicitar una primera valoración gratuita online."
 
 que_es:
   title: "¿Por qué tantas mujeres españolas en Países Bajos buscan psicoterapia clínica en español?"
-  bluf: "La terapia online con una psicóloga clínica española (vía PIR) permite a las mujeres residentes en Ámsterdam y Países Bajos recibir psicoterapia especializada en su lengua materna y en el mismo huso horario (CET/CEST), evitando el filtro del huisarts, las listas de espera de la GGZ y la escasez de especialistas clínicos hispanohablantes."
+  bluf: "La consulta de Alexandra Barroso se realiza desde España, en español y en el mismo huso horario que Países Bajos (CET/CEST). Es de pago privado y no factura al seguro básico neerlandés (basisverzekering / zorgverzekering) ni a la red GGZ. Si vives en Países Bajos, consulta la disponibilidad según tu ubicación."
   content: |
-    Construir tu vida en Ámsterdam, Róterdam, La Haya, Utrecht, Eindhoven o Groninga trae oportunidades laborales y calidad de vida, pero también un desgaste emocional silencioso: la distancia con tu red en España, meses de cielos grises y lluvia, la presión del mercado de vivienda y una cultura comunicativa mucho más directa y pragmática. Cuando necesitas apoyo psicológico en Países Bajos, el circuito sanitario suele frenarte justo cuando menos energía tienes: primero debes pasar el filtro obligatorio del médico de cabecera (*huisarts*) para conseguir un volante (*verwijsbrief*), después afrontar listas de espera (*wachtlijsten*) de varios meses en la salud mental pública o concertada (*GGZ*, *Geestelijke Gezondheidszorg*) y asumir la franquicia anual (*eigen risico*), casi siempre en neerlandés o inglés.
+    Vivir en Países Bajos —ya sea en Ámsterdam, Róterdam, La Haya, Utrecht o Eindhoven— aporta oportunidades laborales y calidad de vida cotidiana, pero también puede generar un desgaste silencioso que cuesta nombrar desde fuera. La distancia con tu familia y tus amistades de siempre, meses de cielo gris y lluvia, la presión del mercado de vivienda y una cultura comunicativa directa y de agenda social muy cerrada pasan factura con el tiempo. Cuando decides pedir ayuda psicológica, conviene conocer bien cómo funciona el sistema neerlandés. Para acceder a la salud mental cubierta por el seguro básico obligatorio (**basisverzekering / zorgverzekering**), el circuito habitual exige pasar primero por el médico de cabecera (*huisarts*) —a menudo con apoyo breve del *POH-GGZ*—, obtener un volante de derivación (*verwijsbrief*) y entrar en la red **GGZ** (*Geestelijke Gezondheidszorg*, dividida en *Basis-GGZ* y *Specialistische GGZ*), donde suele haber listas de espera (*wachtlijsten*) y se aplica la franquicia anual obligatoria (*eigen risico*). Es la vía adecuada si necesitas cobertura del seguro básico, coordinación psiquiátrica o atención presencial. Mi consulta es de pago privado desde España, no factura al seguro básico neerlandés ni a la red GGZ y no sustituye la atención local. Si dispones de una póliza privada o internacional, puedes presentar la factura sanitaria oficial PIR para valorar un reembolso según las condiciones particulares de cada póliza, sin garantía.
 
     ### Comparativa real para pacientes españolas en Países Bajos
 
-    | Aspecto | Derivación *huisarts* / *GGZ* | Psicólogo privado en Ámsterdam | Alexandra Barroso (Online PIR) |
+    Elegir entre el circuito neerlandés (*huisarts* y *GGZ*), un psicólogo privado en Ámsterdam u otra ciudad neerlandesa o una psicóloga clínica española online depende del tiempo de espera asumible, el idioma terapéutico y la especialización clínica. Esta comparativa resume las diferencias prácticas en acceso, trámites y continuidad asistencial.
+
+    | Aspecto | Circuito *huisarts* / *GGZ* (*zorgverzekering*) | Psicólogo privado en Ámsterdam / NL | Alexandra Barroso (Online PIR) |
     |---|---|---|---|
-    | **Acceso y tiempos** | Volante del *huisarts* + *wachtlijsten* de meses | Sin derivación, pero agenda limitada en español | **Inicio ágil tras valoración gratuita, sin volante de *huisarts*** |
-    | **Idioma y matices** | Neerlandés (o inglés en centros internacionales) | Inglés mayoritariamente; oferta escasa en español | **Español nativo y código sociocultural compartido** |
-    | **Coste y trámites** | Sujeto a *eigen risico* y cobertura de *zorgverzekering* | Tarifa privada elevada (100 €–140 €/sesión) | **Pago transparente en euros con factura sanitaria (CV-13539)** |
-    | **Especialización mujer** | Protocolos generalistas según derivación | Fragmentada por áreas | **Clínica PIR + EMDR + Perinatal, Fertilidad y Duelo Migratorio** |
+    | **Acceso y requisitos** | Filtro obligatorio del *huisarts* (*POH-GGZ*) + volante (*verwijsbrief*); listas de espera (*wachtlijsten*) frecuentes en *Basis-GGZ* y *Specialistische GGZ* | Sin derivación del *huisarts*, pago privado directo según agenda | **Consulta privada fuera de la GGZ y del seguro básico: no requiere *verwijsbrief*; inicio tras valorar tu ubicación** |
+    | **Idioma y código cultural** | Neerlandés (o inglés en algunos centros internacionales) | Depende de cada consulta; oferta limitada en español | **Español nativo y código sociocultural compartido** |
+    | **Duración y continuidad** | Protocolos acotados según nivel de derivación y cartera del centro | Depende de cada profesional | **50 minutos completos con continuidad clínica directa 1 a 1** |
+    | **Coste y reembolso** | Cubierto por *basisverzekering* según condiciones, sujeto a franquicia anual (*eigen risico*) | Tarifa privada de cada consulta; reembolso sujeto a cada póliza complementaria | **Pago privado en euros (€), sin cobertura de *basisverzekering* ni GGZ. Factura oficial PIR (CV-13539) presentable a pólizas privadas o internacionales según las condiciones particulares de cada póliza, sin garantía** |
+    | **Especialización mujer** | Enfoque generalista según disponibilidad de centro | Depende de cada profesional | **Clínica PIR + EMDR + Perinatal, Fertilidad y Duelo Migratorio** |
 
-    ### Maternidad, fertilidad y choque sanitario en Países Bajos
+    ### Ámsterdam, Randstad y el resto de Países Bajos
 
-    Atravesar la búsqueda de embarazo, un tratamiento de fertilidad o el posparto en Ámsterdam y Países Bajos suele generar un fuerte choque sanitario y emocional para las mujeres españolas, al pasar de un modelo médico conocido a protocolos más conservadores sin red familiar cercana. En consulta abordamos dos escenarios principales:
+    Si buscas un psicólogo o psicóloga para hacer terapia en español desde Ámsterdam, Róterdam, La Haya, Utrecht, Eindhoven u otra ciudad neerlandesa, puedes consultar la disponibilidad según tu ubicación. Indica desde qué localidad te conectarías para confirmar si la atención online está disponible en tu caso. Para dudas sobre cobertura de tu *zorgverzekering* o derivaciones locales, consulta directamente con tu aseguradora o tu *huisarts*.
 
-    - **Embarazo con *verloskundige*, parto y posparto tras el *kraamzorg*:** En Países Bajos el seguimiento habitual recae en la matrona (*verloskundige*), existe una fuerte cultura del parto en casa (*thuisbevalling*) o del alta hospitalaria muy rápida tras dar a luz, y la primera semana cuentas con el apoyo diario de la *kraamverzorgster* (*kraamzorg*). Sin embargo, cuando esa semana termina y la casa se queda en silencio sin familia ni tribu cerca, pueden aflorar tristeza, ansiedad posparto o secuelas de un parto difícil. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) y [terapia EMDR online](/terapia-emdr/) te ofrece sostén clínico especializado en tu idioma.
-    - **Fertilidad, reproducción asistida y duelo a distancia:** Tanto si realizas un tratamiento de FIV en clínicas neerlandesas —con protocolos habitualmente más conservadores— como si viajas a España para ciclos de reproducción asistida, trabajamos el desgaste de la betaespera en [apoyo psicológico en infertilidad](/infertilidad/), el [duelo gestacional y perinatal](/duelo-gestacional/) y las heridas de [trauma y apego](/trauma-apego/) que se reactivan lejos de casa.
+    ### Maternidad, fertilidad y carrera profesional en Países Bajos
 
-    También puedes consultar el [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/) o nuestras páginas específicas para [españolas en Londres y Reino Unido](/psicologa-espanola-londres/), [españolas en Berlín y Alemania](/psicologa-espanola-berlin/), [españolas en París y Francia](/psicologa-espanola-francia/) y [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/).
+    Afrontar la maternidad, un tratamiento de reproducción asistida o una etapa de alta exigencia laboral en Países Bajos intensifica el contraste entre tus expectativas emocionales y el ritmo del país. Contar con psicoterapia especializada en tu lengua materna te permite trabajar lo que sientes sin traducir tu experiencia:
+
+    - **Embarazo con *verloskundige*, parto en casa, semana de *kraamzorg* y baja maternal (*zwangerschapsverlof*):** En Países Bajos el seguimiento habitual recae en la matrona (*verloskundige*), existe una arraigada cultura del parto en casa (*thuisbevalling*) o alta hospitalaria rápida y, tras el nacimiento, cuentas con la ayuda diaria de la *kraamverzorgster* (*kraamzorg*). Cuando esa primera semana termina y la casa queda en silencio sin red familiar, o al afrontar la vuelta al trabajo tras las 16 semanas de *zwangerschapsverlof*, pueden aparecer ansiedad, tristeza posparto o culpa. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) ofrece un espacio clínico riguroso y desculpabilizador.
+    - **Reproducción asistida, FIV y donación no anónima:** Te acompaño de forma **100 % independiente de tu clínica**, tanto si realizas un tratamiento de fertilidad en Países Bajos —con derivación del *huisarts* y criterios conservadores de acceso— como si viajas a España para ciclos de FIV u ovodonación ante la normativa neerlandesa de donación de gametos no anónima (*Wet donorgegevens kunstmatige bevruchting*). Trabajamos esperas, decisiones y pérdidas en [apoyo psicológico en infertilidad](/infertilidad/) y [duelo gestacional y perinatal](/duelo-gestacional/).
+    - **Parto difícil, duelo migratorio y heridas de apego:** Reprocesar un parto traumático, el desgaste por autoexigencia en entornos internacionales o patrones vinculares dolorosos en tu idioma mediante [terapia EMDR online](/terapia-emdr/) y trabajo clínico en [trauma y apego](/trauma-apego/) evita el filtro cognitivo de hablar en inglés o neerlandés cuando abordas vivencias profundas.
+
+    También puedes explorar nuestro [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/) o las páginas específicas para [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [españolas en Londres y Reino Unido](/psicologa-espanola-londres/), [españolas en Berlín y Alemania](/psicologa-espanola-berlin/), [españolas en París y Francia](/psicologa-espanola-francia/) y esta misma página de [españolas en Ámsterdam y Países Bajos](/psicologa-espanola-paises-bajos/). Si tu trayectoria también pasa por Asia-Pacífico, dispones de las guías para [españolas en Tokio y Japón](/psicologa-espanola-tokio/), [españolas en Singapur](/psicologa-espanola-singapur/) y [españolas en Hong Kong](/psicologa-espanola-hong-kong/).
 
 cuando_acudir:
   title: "Motivos frecuentes de consulta desde Ámsterdam y Países Bajos"
-  subtitle: "Realidades cotidianas que abordamos juntas en sesión online:"
-  cta_title: "Tu espacio clínico en español sin pasar por listas de espera"
-  cta_subtitle: "Escríbeme desde tu número neerlandés (+31) por WhatsApp y agendamos tu valoración gratuita de 15 minutos en tu mismo horario."
+  subtitle: "Situaciones reales que acompañamos juntas en sesión online:"
+  cta_title: "Tu espacio clínico en español desde Países Bajos"
+  cta_subtitle: "Escríbeme por WhatsApp desde tu número neerlandés (+31) o español e indica tu ciudad para consultar la disponibilidad."
   items:
-    - title: "Bloqueo entre huisarts y GGZ"
-      description: "Desgaste al sentir que el médico de cabecera minimiza tu malestar o al enfrentarte a meses de wachtlijsten en la GGZ."
+    - title: "Bloqueo entre huisarts, POH-GGZ y listas de espera"
+      description: "Desgaste al sentir que tu malestar se minimiza en consulta o al enfrentarte a meses de wachtlijsten en la Basis-GGZ o Specialistische GGZ."
       icon: "alert"
-    - title: "Duelo migratorio y vida partida"
-      description: "Nostalgia persistente, culpa por no estar en España en momentos familiares clave y dudas sobre dónde está tu hogar."
+    - title: "Duelo migratorio y vida entre dos países"
+      description: "Nostalgia persistente, culpa por la distancia con tu familia en España y dificultad para sentir pertenencia en Países Bajos."
       icon: "globe"
-    - title: "Clima gris y bajón estacional"
-      description: "Cansancio emocional, apatía, aislamiento social y dificultad para sostener el ánimo durante los meses de lluvia y poca luz."
+    - title: "Soledad, clima gris y agenda social cerrada"
+      description: "Aislamiento afectivo en Ámsterdam o el Randstad, agotamiento por los meses de lluvia y desgaste en la burbuja expat de alta rotación."
       icon: "moon"
-    - title: "Maternidad tras el kraamzorg"
-      description: "Ansiedad en el seguimiento con verloskundige, miedo al parto o soledad profunda cuando termina la semana de kraamzorg."
+    - title: "Embarazo con verloskundige y posparto tras kraamzorg"
+      description: "Incertidumbre ante el parto en casa (thuisbevalling), soledad cuando se marcha la kraamverzorgster y ansiedad tras las 16 semanas de zwangerschapsverlof."
       icon: "baby"
-    - title: "Fertilidad, FIV y pérdidas en NL"
-      description: "Sobrecarga emocional en reproducción asistida, betaesperas o duelos gestacionales vividos entre Países Bajos y España."
+    - title: "Fertilidad, FIV y viajes médicos a España"
+      description: "Acompañamiento independiente de tu clínica durante la betaespera, las derivaciones neerlandesas o los tratamientos de fertilidad en España."
       icon: "refresh"
-    - title: "Pareja intercultural y apego"
-      description: "Choque en formas de expresar afecto, heridas de apego o sensación de depender emocionalmente solo de tu pareja."
-      icon: "link"
-    - title: "Trauma y EMDR en tu idioma"
-      description: "Reprocesamiento seguro de experiencias obstétricas difíciles, trauma relacional o heridas de infancia en lengua materna."
+    - title: "Parto difícil, duelo gestacional y EMDR"
+      description: "Reprocesamiento clínico seguro de experiencias obstétricas dolorosas o pérdidas gestacionales vividas lejos de tu red familiar."
       icon: "heart"
-    - title: "Autoexigencia en entorno expat"
-      description: "Estrés sostenido, perfeccionismo y fatiga por rendir en entornos internacionales exigentes en inglés o neerlandés."
+    - title: "Pareja intercultural y heridas de apego"
+      description: "Choque en la comunicación directa, diferencias en crianza, sobrecarga emocional sobre la pareja y dinámicas vinculares reactivadas al migrar."
+      icon: "link"
+    - title: "Autoexigencia y presión laboral internacional"
+      description: "Desgaste crónico, síndrome de la impostora y fatiga por rendir cada día en entornos corporativos, tecnológicos o académicos en inglés o neerlandés."
       icon: "briefcase"
 
 enfoque:
-  title: "Cómo trabajamos juntas desde Ámsterdam o cualquier ciudad de Países Bajos"
+  title: "Cómo funciona la consulta privada online desde España"
   content: |
-    Como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, te ofrezco una psicoterapia 1 a 1 con formación clínica hospitalaria de cuatro años —equivalente en rigor a la especialidad de *Klinisch Psycholoog*— unida a la cercanía de un espacio confidencial en tu lengua materna y sin intermediarios administrativos.
+    Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una acreditación sanitaria pública obtenida tras cuatro años de residencia hospitalaria con sólida formación clínica. Trabajo en consulta confidencial 1 a 1, sin plataformas intermediarias ni rotación de profesionales, integrando psicoterapia basada en evidencia, teoría del apego y **terapia EMDR**.
 
-    ### Claves de este acompañamiento desde Países Bajos
+    ### Claves de la consulta online
 
-    - **Continuidad clínica real 1 a 1:** Siempre trabajas directamente conmigo en sesiones de 50 minutos por videollamada cifrada, adaptando el ritmo a tu jornada laboral o a los horarios de tu bebé, con exactamente la misma hora (CET/CEST).
-    - **Abordaje integrador y EMDR en lengua materna:** Al trabajar en español, tu memoria emocional y corporal responde sin el filtro de traducir lo que sientes, potenciando tanto la psicoterapia integradora como el reprocesamiento con [terapia EMDR](/terapia-emdr/) y el trabajo en [trauma y apego](/trauma-apego/).
-    - **Especialización en salud mental de la mujer:** Continuidad terapéutica si atraviesas procesos de [psicología perinatal](/psicologia-perinatal/), [infertilidad y reproducción asistida](/infertilidad/), [duelo gestacional](/duelo-gestacional/) o duelo migratorio.
+    Cuando la atención online está disponible para tu ubicación, el proceso terapéutico se estructura en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real. Compartir el mismo huso horario que España peninsular y trabajar sin intermediarios administrativos facilita sostener el espacio terapéutico a medio y largo plazo:
 
-    > **Aviso informativo y sanitario:** La información de esta página tiene fines divulgativos y orientativos, y no sustituye una evaluación clínica presencial de urgencia. La psicoterapia online no es el recurso adecuado ante crisis agudas o riesgo inminente. Si necesitas atención urgente en Países Bajos, recurre a los servicios públicos locales: **112** (Emergencias en Países Bajos y la Unión Europea), **113** o **0800-0113** (*113 Zelfmoordpreventie*, atención gratuita 24/7 en Países Bajos) o la ***Huisartsenpost*** (urgencias médicas fuera de horario). En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Otros recursos europeos: **999 / 111 NHS** y *Samaritans* **116 123** (Reino Unido), y *TelefonSeelsorge* **0800 111 0 111** (Alemania).
+    - **Confidencialidad clínica 1 a 1 sin intermediarios:** Siempre trabajas directamente conmigo en sesiones completas de 50 minutos. Al tratarse de una consulta privada fuera del seguro básico neerlandés (*basisverzekering / zorgverzekering*) y de la red GGZ, no requiere volante (*verwijsbrief*) del *huisarts*.
+    - **Mismo huso horario todo el año (CET/CEST):** Cero horas de diferencia (UTC+1 en invierno y UTC+2 en verano) entre Ámsterdam, Róterdam, La Haya, Utrecht o Eindhoven y España peninsular, para encajar tu sesión con naturalidad en tu jornada.
+    - **Continuidad clínica en salud mental de la mujer:** Integración en un único espacio terapéutico de [psicología perinatal](/psicologia-perinatal/), [infertilidad y reproducción asistida](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
+
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. En caso de urgencia en Países Bajos, llama al **112** (emergencias) o contacta con la *huisartsenpost* fuera de horario; para crisis emocionales o ideación suicida, el **113 / 0800-0113** (*113 Zelfmoordpreventie*) ofrece atención gratuita las 24 horas en Países Bajos. En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza).
 
 prueba_social:
-  quote: "Poder hablar de tu posparto, tu duelo migratorio o tu ansiedad en español desde Ámsterdam, sin esperar meses de GGZ ni traducir tus emociones, alivia desde la primera sesión."
+  quote: "Desde mi consulta en España, trabajo en español con personas que buscan apoyo en maternidad, fertilidad o duelo migratorio."
   highlights:
-    - "Experiencia clínica directa acompañando a mujeres españolas residentes en Ámsterdam, Róterdam, La Haya, Utrecht y toda Europa."
-    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR acreditada."
-    - "Mismo huso horario (CET/CEST), sin necesidad de volante del huisarts y pago cómodo en euros."
+    - "Acompañamiento en español en maternidad, fertilidad, EMDR y duelo migratorio."
+    - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
+    - "Mismo huso horario (CET/CEST), consulta privada en euros (€) y factura sanitaria oficial PIR."
 
 articulos_relacionados:
-  - title: "Ser madre en el extranjero sin tribu ni familia cerca: posparto y choque sanitario"
-    description: "Cómo cuidar tu salud mental materna afrontando embarazo, parto y posparto lejos de tu red familiar."
-    url: "/blog/maternidad-en-el-extranjero-sin-tribu-posparto/"
-  - title: "Reproducción asistida y FIV viviendo en el extranjero (o viajando a España)"
-    description: "Claves clínicas para sostener la betaespera, las dudas médicas y la logística emocional desde Países Bajos."
-    url: "/blog/reproduccion-asistida-fiv-viviendo-en-el-extranjero/"
+  - title: "Psicólogo en Países Bajos: huisarts, GGZ y terapia en español"
+    description: "Cómo funcionan el filtro del huisarts, el POH-GGZ, las listas de espera en la GGZ, el eigen risico y las opciones reales para hacer terapia en español."
+    url: "/blog/psicologo-en-paises-bajos-huisarts-ggz-terapia-en-espanol/"
+  - title: "Embarazo, parto y posparto en Países Bajos: verloskundige y kraamzorg"
+    description: "Seguimiento con matrona, parto en casa vs hospital, la semana de kraamzorg, las 16 semanas de baja y cuidado emocional posparto."
+    url: "/blog/embarazo-parto-posparto-paises-bajos-verloskundige-kraamzorg/"
+  - title: "FIV y fertilidad en España viviendo en Países Bajos: guía emocional"
+    description: "Diferencias entre la reproducción asistida neerlandesa y viajar a España, donación no anónima e impacto emocional del proceso."
+    url: "/blog/fiv-fertilidad-espana-viviendo-en-paises-bajos/"
+  - title: "Soledad en Ámsterdam y Países Bajos siendo española: duelo migratorio"
+    description: "Choque con la agenda social cerrada, clima gris, presión de vivienda y claves clínicas para reconstruir pertenencia."
+    url: "/blog/soledad-amsterdam-paises-bajos-espanola-duelo-migratorio/"
   - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
-    description: "Señales del duelo migratorio complicado y pautas clínicas para habitar tu presente en Países Bajos."
+    description: "Claves clínicas para comprender el duelo migratorio y aliviar la culpa por la distancia viviendo en Países Bajos."
     url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
 
 faq:
   title: "Preguntas Frecuentes desde Ámsterdam y Países Bajos"
-  subtitle: "Horarios CET, WhatsApp +31, pagos en euros y funcionamiento sin huisarts"
+  subtitle: "Horarios CET, WhatsApp +31, pagos en euros (€) y factura sanitaria PIR"
   items:
     - question: "¿Hay diferencia horaria entre Países Bajos y tu consulta online?"
-      answer: "Ninguna: compartimos exactamente el mismo huso horario todo el año (CET en invierno y CEST en verano, 0h de diferencia). Así resulta muy sencillo encajar sesiones antes de empezar a trabajar, a mediodía o al terminar tu jornada en Ámsterdam o cualquier ciudad neerlandesa."
-    - question: "¿Necesito volante del huisarts o tiene coste llamarte desde un móvil +31?"
-      answer: "No necesitas ningún volante (verwijsbrief) del huisarts ni pasar por listas de espera de la GGZ. Puedes escribirme directamente por WhatsApp desde tu número neerlandés (+31) o español y agendamos tu primera valoración gratuita de 15 minutos por WhatsApp o videollamada sin ningún coste internacional."
-    - question: "¿Cómo se realizan los pagos desde Países Bajos y entregas factura sanitaria?"
-      answer: "Al operar ambos países en euros dentro de la zona SEPA, puedes abonar las sesiones por transferencia SEPA sin comisiones o mediante enlace seguro con tarjeta bancaria europea. Siempre emito factura sanitaria oficial con mis datos fiscales y número de colegiada especialista (CV-13539)."
-    - question: "¿Qué áreas clínicas atiendes y qué hago si atravieso una urgencia en Países Bajos?"
-      answer: "Acompaño a mujeres españolas en Países Bajos en duelo migratorio, ansiedad, trauma y apego con terapia EMDR, fertilidad/FIV, embarazo y posparto (psicología perinatal) y duelo gestacional. La terapia online es para procesos programados; ante una crisis aguda o emergencia en Países Bajos, debes acudir de inmediato al 112, a la Huisartsenpost o llamar gratis 24/7 al 113 / 0800-0113 (113 Zelfmoordpreventie)."
+      answer: "Ninguna: España peninsular y Países Bajos comparten exactamente el mismo huso horario todo el año (CET/CEST, UTC+1 en invierno y UTC+2 en verano, 0 horas de diferencia). Esto facilita mantener una franja estable desde Ámsterdam, Róterdam, La Haya, Utrecht o Eindhoven."
+    - question: "¿Necesito un volante (verwijsbrief) del huisarts o tiene coste escribirte desde un móvil +31?"
+      answer: "Escribirme por WhatsApp no tiene coste internacional. Tampoco necesitas volante (verwijsbrief) del huisarts ni derivación del POH-GGZ porque se trata de una consulta privada desde España, fuera de la red GGZ y del seguro básico neerlandés. Escríbeme indicando tu ciudad en Países Bajos para consultar la disponibilidad según tu ubicación."
+    - question: "¿Cubre el basisverzekering / zorgverzekering o la GGZ la terapia online contigo?"
+      answer: "No. Mi consulta se realiza desde España, es de pago privado y no factura al seguro básico neerlandés (basisverzekering / zorgverzekering) ni a la red GGZ. Si necesitas cobertura pública o concertada, seguimiento psiquiátrico o atención presencial en Países Bajos, la vía adecuada es consultar con tu huisarts para valorar una derivación a la GGZ."
+    - question: "¿Cómo se paga desde Países Bajos y sirve la factura sanitaria para seguros privados o internacionales?"
+      answer: "Las sesiones se abonan en euros (€) mediante transferencia SEPA o tarjeta bancaria. Emito siempre factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), que puedes presentar si tienes una póliza privada o internacional de expatriados. El posible reembolso se valora según las condiciones particulares de cada póliza, sin garantía, por lo que conviene confirmarlo antes con tu aseguradora."
+    - question: "¿Puedo encontrar psicólogo o psicóloga en español si vivo en Ámsterdam, Róterdam, La Haya, Utrecht o Eindhoven?"
+      answer: "Sí, puedes elegir entre buscar un psicólogo o psicóloga dentro de la red GGZ con atención en español —habitualmente con oferta limitada y espera—, acudir a una consulta privada local o valorar terapia en español online desde España. Para saber si puedo atenderte desde tu localidad, consulta la disponibilidad según tu ubicación."
+    - question: "¿Qué especialidades atiendes y qué debo hacer ante una urgencia sanitaria en Países Bajos?"
+      answer: "Mis áreas de consulta incluyen duelo migratorio, ansiedad, trauma y apego con terapia EMDR, infertilidad y FIV, psicología perinatal (embarazo, posparto y conciliación) y duelo gestacional. La terapia online es un servicio ambulatorio programado y no cubre emergencias agudas: ante una urgencia en Países Bajos llama al 112 o contacta con la huisartsenpost fuera de horario; para apoyo en crisis emocional o riesgo suicida llama gratis las 24 horas al 113 / 0800-0113 (113 Zelfmoordpreventie). En España: 024 y 717 003 717."
 
 cta_final:
-  title: "Empieza tu terapia en español desde Países Bajos hoy"
-  subtitle: "Escríbeme un mensaje breve por WhatsApp desde Ámsterdam o cualquier ciudad neerlandesa y agendamos tu valoración gratuita en tu mismo horario."
+  title: "Consulta la disponibilidad de terapia en español"
+  subtitle: "Escríbeme por WhatsApp e indica tu ciudad en Países Bajos para consultar la disponibilidad según tu ubicación."

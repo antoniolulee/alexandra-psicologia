@@ -1,141 +1,174 @@
 ---
 # ============================================
-# PSICÓLOGA ESPAÑOLA EN FRANCIA Y PARÍS - Landing Geo-SEO & CRO
+# PSICÓLOGA ESPAÑOLA EN FRANCIA (PARÍS, LYON, TOULOUSE, BURDEOS) - Landing Geo-SEO & CRO
 # ============================================
 
 seo:
-  title: "Psicóloga Española en Francia y París | Alexandra Barroso"
-  description: "Psicóloga Clínica PIR (CV-13539) online en español en Francia y París. Mismo huso horario (CET). Fertilidad, perinatal, EMDR y duelo migratorio."
-  breadcrumb: "Psicóloga Española en Francia y París"
+  title: "Psicóloga en Español en Francia Online: París y Lyon"
+  description: "Psicóloga clínica PIR online en español en Francia (París, Lyon, Toulouse, Burdeos). Mismo horario CET. Perinatal, PMA y EMDR. Valoración gratuita."
+  breadcrumb: "Psicóloga Española en Francia (París y otras ciudades)"
   keywords:
-    - "psicóloga española en parís online"
-    - "psicólogo español francia"
-    - "terapia online en español francia"
-    - "psicóloga en español parís"
+    - "psicóloga española en francia online"
+    - "psicólogo en francia en español"
+    - "psicóloga española parís"
+    - "psicólogo español parís"
+    - "terapia en español francia"
+    - "terapia online en español parís"
+    - "psicóloga hispanohablante francia"
     - "psicóloga perinatal español parís"
     - "terapia emdr en español francia"
-    - "duelo migratorio psicóloga francia"
+    - "duelo migratorio francia"
+    - "psicóloga en lyon en español"
+    - "psicóloga en toulouse en español"
+    - "psicóloga en burdeos en español"
+    - "psicóloga en marsella en español"
+    - "psicóloga en estrasburgo en español"
+    - "mon soutien psy español"
   area_served:
     - "@type": "City"
       name: "París"
+    - "@type": "City"
+      name: "Lyon"
+    - "@type": "City"
+      name: "Toulouse"
+    - "@type": "City"
+      name: "Burdeos"
+    - "@type": "City"
+      name: "Marsella"
+    - "@type": "City"
+      name: "Estrasburgo"
     - "@type": "Country"
       name: "Francia"
 
 hero:
-  badge: "Españolas en Francia y París · Mismo Huso Horario (CET)"
-  headline: "Psicoterapia clínica en español desde París y Francia, sin traducir lo que sientes"
+  badge: "Españolas en París, Lyon, Toulouse, Burdeos, Marsella y Estrasburgo · CET"
+  headline: "Terapia en español si vives en París o cualquier ciudad de Francia"
   headline_seo: "Psicóloga Clínica Española Online para Mujeres en París y Francia"
-  subtitle: "Atención 1 a 1 con Psicóloga Especialista Clínica (vía PIR) y terapeuta EMDR para acompañarte en duelo migratorio, ansiedad, fertilidad (PMA), maternidad en Francia y apego desde tu casa."
+  subtitle: "Consulta privada en español desde España con una Psicóloga Especialista en Psicología Clínica (vía PIR) y terapeuta EMDR. Si resides en Francia, consulta la disponibilidad según tu ubicación."
   image: "/assets/images/alexandra-hero.webp"
   cta_text: "Pedir valoración gratuita"
-  microcopy: "Misma hora que París y Francia (CET/CEST) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
-  whatsapp_msg: "Hola Alexandra, soy española viviendo en Francia / París y me gustaría solicitar una primera valoración gratuita online."
+  microcopy: "Misma hora que París y Francia (CET/CEST, UTC+1/+2) · 1.ª valoración gratuita por WhatsApp o videollamada · Colegiada CV-13539"
+  whatsapp_msg: "Hola Alexandra, soy española viviendo en Francia (París / otra ciudad) y me gustaría consultar la disponibilidad según mi ubicación para una primera valoración gratuita."
 
 que_es:
-  title: "¿Por qué muchas españolas en Francia y París eligen psicoterapia clínica en español?"
-  bluf: "La terapia online con una psicóloga clínica española (vía PIR) ofrece a las mujeres residentes en París y Francia psicoterapia especializada de 50 minutos en su lengua materna y en el mismo huso horario (CET/CEST), superando el límite de sesiones breves de Mon Soutien Psy y la escasa disponibilidad de especialistas clínicos hispanohablantes en consulta privada."
+  title: "¿Por qué tantas personas españolas en Francia buscan psicólogo o psicóloga en español?"
+  bluf: "La consulta de Alexandra Barroso se realiza desde España, en español y exactamente en el mismo huso horario que Francia metropolitana (CET/CEST, UTC+1/+2). Es de pago privado y no factura a la Assurance Maladie (Ameli) ni al dispositivo Mon Soutien Psy. Si vives en Francia, consulta la disponibilidad según tu ubicación."
   content: |
-    Vivir en Francia —ya sea en París y su área metropolitana o en ciudades como Lyon, Toulouse, Burdeos, Marsella o Estrasburgo— suele proyectar desde fuera una sensación de cercanía con España que no siempre se corresponde con cómo se vive por dentro. Las jornadas exigentes, la presión cotidiana de expresarte con precisión en francés, la gestión administrativa y la distancia con tu red afectiva generan un desgaste acumulado. Cuando buscas apoyo psicológico, el sistema francés presenta limitaciones claras: el dispositivo público **Mon Soutien Psy** de la *Assurance Maladie* está diseñado para malestar leve o moderado, con sesiones breves de 30 a 40 minutos, un tope anual de citas reembolsadas, en francés y con orientación generalista; mientras que acudir a un psicólogo privado en París suele rondar los **70€–110€ por sesión** con muy poca oferta clínica especializada en español.
+    Vivir en Francia —ya sea en París y su región (*Île-de-France*) o en Lyon, Toulouse, Burdeos, Marsella o Estrasburgo— suele generar desde fuera el espejismo de estar muy cerca de España. Sin embargo, la exigencia cotidiana de desenvolverte en francés, los ritmos laborales intensos, los códigos sociales más reservados y la distancia real con tu red familiar pesan con el paso de los meses. Cuando buscas psicólogo o psicóloga para empezar terapia en español, conviene conocer bien las opciones disponibles. El dispositivo público **Mon Soutien Psy** de la *Assurance Maladie* (*Ameli*) contempla, desde su reforma de junio de 2024, **hasta 12 sesiones anuales** con tarifa *conventionnée*, acceso directo o mediante *médecin traitant* (o *sage-femme*), y está orientado a cuadros leves o moderados con psicólogos adheridos al programa. Es una vía valiosa si necesitas cobertura pública o atención presencial en francés, aunque encontrar disponibilidad en español y continuidad más allá del cupo anual puede resultar difícil. Mi consulta privada online se realiza desde España: no factura a *Ameli* ni a *Mon Soutien Psy*, y emito factura sanitaria oficial PIR (**CV-13539**) presentable a *mutuelles* privadas o pólizas internacionales según las condiciones particulares de cada póliza, sin garantía.
 
     ### Comparativa real para pacientes españolas en Francia
 
-    Elegir entre el dispositivo público francés *Mon Soutien Psy*, un psicólogo privado en París o una psicóloga clínica española online depende de la duración de las sesiones, el idioma terapéutico y el grado de especialización. Esta comparativa resume las diferencias prácticas en continuidad clínica, formación sanitaria y acompañamiento en salud mental de la mujer.
+    Elegir entre el dispositivo público *Mon Soutien Psy* (*Ameli*), un psicólogo privado en París u otra ciudad francesa o una psicóloga clínica española online depende de la urgencia, la cobertura que busques, el idioma terapéutico y la especialización clínica. Esta comparativa resume las diferencias prácticas en continuidad asistencial, trámites previos y coste.
 
-    | Aspecto | Mon Soutien Psy (*Assurance Maladie*) | Psicólogo privado en París | Alexandra Barroso (Online PIR) |
+    | Aspecto | Mon Soutien Psy (*Assurance Maladie / Ameli*) | Psicólogo privado en Francia | Alexandra Barroso (Online PIR) |
     |---|---|---|---|
-    | **Duración y continuidad** | Sesiones cortas (30–40 min) con tope anual | 45–50 min; sin límite público | **50 minutos completos con continuidad clínica real** |
-    | **Idioma y código cultural** | Francés | Mayoritariamente francés | **Español nativo y código cultural compartido** |
-    | **Cualificación clínica** | Enfoque generalista para cuadros leves/moderados | Formación variable; poca oferta en español | **Especialista en Psicología Clínica (vía PIR) + EMDR** |
-    | **Especialización mujer** | No específica | Fragmentada por áreas | **Fertilidad/PMA, Salud Perinatal, Trauma EMDR y Duelo Migratorio** |
-    | **Coste y reembolso** | Reembolsado dentro del cupo anual | 70 €–110 € por sesión; según *mutuelle* | **Tarifa clara + factura sanitaria oficial en euros (CV-13539)** |
+    | **Acceso y requisitos** | Acceso directo o vía *médecin traitant*/*sage-femme* con psicólogo *conventionné*; hasta 12 sesiones/año para cuadros leves/moderados | Sin derivación previa; pago privado | **Consulta privada fuera de Ameli y Mon Soutien Psy: sin prescripción; inicio tras valoración gratuita según ubicación** |
+    | **Idioma y código cultural** | Francés mayoritariamente | Depende de cada profesional; poca oferta especializada en español | **Español nativo y código sociocultural compartido** |
+    | **Duración y continuidad** | Orientado a seguimiento breve con tope de 12 sesiones anuales | Depende de cada consulta (habitualmente 45–50 min) | **50 minutos completos con continuidad clínica directa 1 a 1** |
+    | **Coste y reembolso** | Tarifa *conventionnée* cubierta parcialmente por *Ameli* y la *mutuelle* según normativa vigente | Tarifa libre; algunas *mutuelles* reembolsan un paquete anual limitado | **Pago privado en euros (€) por transferencia SEPA o tarjeta. Factura oficial PIR (CV-13539) presentable a *mutuelles* privadas o pólizas internacionales según las condiciones particulares de cada póliza, sin garantía** |
+    | **Especialización mujer** | Enfoque generalista según disponibilidad | Depende de cada profesional | **Clínica PIR + EMDR + Perinatal, Fertilidad/PMA y Duelo Migratorio** |
 
-    ### Maternidad, fertilidad (PMA) y salud emocional viviendo en Francia
+    ### París y las principales ciudades de Francia
 
-    Las mujeres españolas residentes en París y otras ciudades de Francia suelen consultar en etapas reproductivas y vitales de alta demanda donde el choque cultural y sanitario se intensifica. Combinar el seguimiento médico francés con psicoterapia clínica especializada en español permite procesar miedos, duelo y exigencia laboral sin traducir tus emociones:
+    Tanto si resides en París y la *petite couronne* como si vives en Lyon, Toulouse, Burdeos, Marsella o Estrasburgo, puedes consultar la disponibilidad según tu ubicación e indicar desde qué ciudad te conectarías. Si trabajas en zona fronteriza (por ejemplo, en el *Pays de Gex* o *Haute-Savoie* cerca de Ginebra, o en la frontera con España), especifica igualmente tu lugar de residencia.
 
-    - **Embarazo en la *maternité*, seguimiento con *sage-femme* y posparto temprano:** Aunque el seguimiento obstétrico en Francia está bien estructurado, vivir el embarazo y el puerperio sin tu familia cerca despierta miedos y soledad. Además, la vuelta temprana al trabajo tras el *congé maternité* (16 semanas en los dos primeros hijos) y la adaptación del bebé a la *crèche* o a una *assistante maternelle* suelen activar culpa intensa, ansiedad y agotamiento. El trabajo en [psicología perinatal online](/psicologia-perinatal/) te ofrece un espacio seguro para transitarlo sin juicios.
-    - **Reproducción asistida (*PMA*) y pérdidas gestacionales:** Tanto si realizas un proceso de *Procréation Médicalement Assistée* (PMA) en Francia como si viajas a España para ciclos de FIV o preservación, contar con acompañamiento especializado en [infertilidad y reproducción asistida](/infertilidad/) o en [duelo gestacional](/duelo-gestacional/) mantiene tu estabilidad emocional entre consultas, esperas y desplazamientos.
-    - **Trauma obstétrico, apego y heridas emocionales:** Reprocesar un parto difícil o heridas vinculares en tu lengua materna mediante [terapia EMDR online](/terapia-emdr/) y trabajo especializado en [trauma y apego](/trauma-apego/) evita el filtro cognitivo de traducir emociones profundas al francés.
+    ### Maternidad, fertilidad (PMA) y vida profesional en Francia
 
-    También puedes explorar nuestro [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/) o las páginas específicas para [españolas en Londres y Reino Unido](/psicologa-espanola-londres/), [Berlín y Alemania](/psicologa-espanola-berlin/), [Países Bajos](/psicologa-espanola-paises-bajos/) y [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/).
+    Transitar un embarazo, una búsqueda reproductiva o una etapa de agotamiento laboral en Francia multiplica el desgaste cuando tienes que traducir lo que sientes. Contar con terapia en español especializada te permite sostener tu salud mental sin fragmentar tu historia ni adaptar tus emociones a otro idioma:
+
+    - **Baja maternal (*congé maternité*), *sage-femme* y vuelta con *crèche*:** En Francia, el *congé maternité* estándar para el primer y segundo hijo es de **16 semanas** (6 prenatales y 10 posnatales). Aunque el seguimiento en la *maternité*, con *sage-femme* y la *rééducation du périnée* aportan estructura sanitaria, la reincorporación temprana al trabajo, la adaptación a la *crèche* o a una *assistante maternelle* y la falta de tribu familiar suelen disparar culpa silenciosa y ansiedad posparto. El acompañamiento en [psicología perinatal online](/psicologia-perinatal/) ofrece un espacio clínico seguro y sin juicios.
+    - **Reproducción asistida (*PMA / AMP*) y viajes a España:** Tanto si realizas un tratamiento de *PMA* en Francia (bajo la *loi de bioéthique* de 2021 y los tiempos de espera en *CECOS* si hay donación) como si viajas a España para ciclos de FIV u ovodonación, te acompaño de forma **100 % independiente de tu clínica** en [apoyo psicológico en infertilidad](/infertilidad/) y [duelo gestacional y perinatal](/duelo-gestacional/).
+    - **Trauma obstétrico, exigencia y heridas de apego:** Reprocesar un parto difícil en una *maternité* francesa, el desgaste por autoexigencia profesional o patrones vinculares dolorosos en tu lengua materna mediante [terapia EMDR online](/terapia-emdr/) y trabajo especializado en [trauma y apego](/trauma-apego/) evita la barrera emocional de hablar en francés en sesiones profundas.
+
+    También puedes recorrer nuestro [hub europeo para españolas en el extranjero](/psicologa-espanola-extranjero/), volver a esta [página de psicóloga española en Francia](/psicologa-espanola-francia/) o consultar los otros destinos europeos: [españolas en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/), [españolas en Londres y Reino Unido](/psicologa-espanola-londres/), [españolas en Berlín y Alemania](/psicologa-espanola-berlin/) y [españolas en Ámsterdam y Países Bajos](/psicologa-espanola-paises-bajos/). Además, si tu recorrido migratorio pasa por Asia-Pacífico, dispones de las guías específicas para [españolas en Tokio y Japón](/psicologa-espanola-tokio/), [españolas en Singapur](/psicologa-espanola-singapur/) y [españolas en Hong Kong](/psicologa-espanola-hong-kong/).
 
 cuando_acudir:
-  title: "Motivos frecuentes de consulta desde Francia y París"
-  subtitle: "Realidades cotidianas que acompañamos en sesión online:"
-  cta_title: "Tu espacio clínico en español sin desplazamientos por París"
-  cta_subtitle: "Escríbeme por WhatsApp desde tu número francés (+33) y agendamos tu valoración gratuita de 15 minutos en tu mismo horario."
+  title: "Motivos frecuentes de consulta desde París, Lyon, Toulouse y toda Francia"
+  subtitle: "Situaciones reales que acompañamos juntas en sesión online:"
+  cta_title: "Tu espacio clínico en español sin cruzar París"
+  cta_subtitle: "Escríbeme por WhatsApp desde tu número francés (+33) o español para consultar la disponibilidad según tu ubicación."
   items:
-    - title: "Estrés laboral y exigencia en francés"
-      description: "Desgaste mental por trabajar a alto ritmo en otro idioma, síndrome de la impostora y dificultad para desconectar al terminar la jornada."
+    - title: "Estrés laboral y carga mental del idioma"
+      description: "Desgaste profesional, autoexigencia y fatiga de pensar, negociar y defender tus límites cada día en francés."
       icon: "briefcase"
-    - title: "Duelo migratorio y cercanía engañosa"
-      description: "Sentir que «estás cerca de España» pero arrastrar nostalgia, culpa familiar y sensación de no pertenecer del todo a ningún lugar."
+    - title: "Duelo migratorio y mito de la cercanía"
+      description: "Nostalgia acumulada y culpa familiar aunque «estés a un vuelo corto» de España, junto con sensación de no pertenecer del todo."
       icon: "globe"
-    - title: "Congé maternité y vuelta temprana"
-      description: "Ansiedad, tristeza posparto o culpa al reincorporarte tras las 16 semanas y dejar a tu bebé en la crèche o con una assistante maternelle."
+    - title: "Congé maternité de 16 semanas y crèche"
+      description: "Culpa silenciosa, ansiedad o tristeza posparto al volver pronto al trabajo y organizar la crianza con crèche o assistante maternelle."
       icon: "baby"
-    - title: "Fertilidad, PMA y betaespera"
-      description: "Sostén clínico durante tratamientos de PMA en Francia o compaginando viajes médicos a clínicas de fertilidad en España."
+    - title: "PMA en Francia o FIV en España"
+      description: "Sostén emocional independiente de tu clínica durante esperas en CECOS, dossier de Sécurité sociale y vuelos médicos a España."
       icon: "refresh"
-    - title: "Parto difícil y reprocesamiento EMDR"
-      description: "Abordaje seguro de secuelas emocionales tras un parto medicalizado o traumático vivido en una maternité francesa."
-      icon: "star"
-    - title: "Soledad y vínculos en la gran ciudad"
-      description: "Aislamiento emocional en París u otras ciudades francesas, dificultad para intimar en otro idioma y desgaste por desplazamientos largos."
-      icon: "moon"
-    - title: "Pareja intercultural y apego"
-      description: "Choque de códigos familiares o de crianza con pareja francesa/internacional, heridas de apego o crisis relacionales sin red propia cerca."
-      icon: "link"
-    - title: "Duelos vividos a distancia"
-      description: "Acompañamiento ante un duelo gestacional o la pérdida de un ser querido en España lejos de tus referentes afectivos."
+    - title: "Parto difícil en maternité y EMDR"
+      description: "Reprocesamiento clínico seguro de un parto traumático o una pérdida gestacional vivida lejos de tus referentes afectivos."
       icon: "heart"
+    - title: "Soledad y códigos sociales en Francia"
+      description: "Dificultad para crear amistades profundas en París o provincias, vivienda pequeña y agotamiento por los desplazamientos diarios."
+      icon: "moon"
+    - title: "Pareja intercultural y heridas de apego"
+      description: "Diferencias en crianza o cultura familiar, sobrecarga emocional sobre la pareja y dinámicas vinculares reactivadas lejos de casa."
+      icon: "link"
+    - title: "Dudas entre Mon Soutien Psy y vía privada"
+      description: "No sabes si encaja mejor el dispositivo público Mon Soutien Psy, una consulta en Francia o terapia privada en español: lo revisamos con honestidad."
+      icon: "alert"
 
 enfoque:
-  title: "Cómo trabajamos juntas desde París o cualquier ciudad de Francia"
+  title: "Cómo funciona la consulta privada online desde España"
   content: |
-    Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una formación sanitaria pública de cuatro años de residencia hospitalaria con rigor clínico consolidado. Trabajo en consulta boutique 1 a 1, sin plataformas intermediarias ni rotación de profesionales, combinando psicoterapia integradora, teoría del apego y **terapia EMDR**.
+    Soy **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, una acreditación sanitaria pública de cuatro años de residencia hospitalaria con sólida formación clínica. Trabajo en consulta confidencial 1 a 1, sin plataformas intermediarias ni rotación de profesionales, integrando psicoterapia basada en evidencia, teoría del apego y **terapia EMDR**.
 
-    ### Claves de tu proceso terapéutico desde Francia
+    ### Claves de la consulta online desde Francia
 
-    El proceso terapéutico online desde Francia se organiza en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con seguimiento directo y sin rotación de terapeutas. Compartir el mismo huso horario que España peninsular y emitir factura sanitaria oficial en euros facilita sostener la continuidad clínica a medio y largo plazo:
+    Cuando la atención online está disponible para tu ubicación, el proceso se organiza en sesiones semanales o quincenales de 50 minutos por videollamada cifrada, con atención directa y continuidad clínica real. Compartir exactamente el mismo huso horario que España peninsular y abonar las sesiones en euros facilita sostener el acompañamiento a medio y largo plazo:
 
-    - **Sesiones completas de 50 minutos en tu lengua materna:** Sin los límites de duración ni de número de citas de *Mon Soutien Psy*, avanzando al ritmo que realmente requiere tu historia emocional.
-    - **Exactamente el mismo huso horario (CET/CEST):** Cero diferencia horaria entre París, Lyon, Toulouse o Burdeos y mi consulta, para encajar tu sesión online en tu pausa del mediodía, al salir del trabajo o mientras tu bebé descansa.
-    - **Continuidad clínica en salud mental de la mujer:** Integración en un mismo espacio de [psicología perinatal](/psicologia-perinatal/), [infertilidad y PMA](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
+    - **Confidencialidad clínica 1 a 1 sin intermediarios:** Trabajas siempre directamente conmigo en sesiones completas de 50 minutos. Al tratarse de una consulta privada fuera de *Ameli* y *Mon Soutien Psy*, no necesitas *médecin traitant* ni derivación médica previa.
+    - **Mismo huso horario todo el año (CET/CEST, UTC+1/+2):** Cero horas de diferencia entre París, Lyon, Toulouse, Burdeos, Marsella o Estrasburgo y mi consulta, para encajar tu sesión con naturalidad en tu jornada laboral o en la rutina de tu bebé.
+    - **Continuidad clínica en salud mental de la mujer:** Integración en un único espacio terapéutico de [psicología perinatal](/psicologia-perinatal/), [infertilidad y PMA](/infertilidad/), [duelo gestacional](/duelo-gestacional/), [terapia EMDR](/terapia-emdr/) y [trauma y apego](/trauma-apego/).
 
-    > **Aviso informativo y sanitario:** La información de esta página tiene fines divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. Si atraviesas una crisis aguda o necesitas atención inmediata en Francia o España, contacta con los servicios públicos de emergencia: **112** (Emergencias en la Unión Europea y España), **15** (SAMU — urgencias médicas en Francia), **3114** (número nacional de prevención del suicidio en Francia, 24/7 y gratuito), o **024** / **717 003 717** (España).
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Ante una urgencia médica o riesgo inmediato en Francia, llama al **15** (SAMU) o al **112** (emergencias UE). Para prevención del suicidio y apoyo en crisis en Francia, el **3114** (línea nacional francesa de prevención del suicidio, 24h gratuita) está disponible todo el año. En España: **024** (línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza).
 
 prueba_social:
-  quote: "Poder hablar de tu ansiedad, tu vuelta al trabajo tras el congé maternité o tu historia en español, sin tener que traducir ni sentir que te faltan minutos, cambia por completo la profundidad de la terapia desde Francia."
+  quote: "Desde mi consulta en España, acompaño en español a personas en Francia que buscan apoyo clínico en duelo migratorio, maternidad, fertilidad o ansiedad."
   highlights:
-    - "Experiencia clínica acompañando a mujeres españolas residentes en París y otras ciudades de Francia."
+    - "Acompañamiento en español en duelo migratorio, maternidad, PMA y ansiedad."
     - "Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539) y terapeuta EMDR."
-    - "Mismo huso horario (CET/CEST), valoración inicial gratuita y factura sanitaria oficial en euros."
+    - "Mismo huso horario (CET/CEST), pagos en euros (€) y factura sanitaria oficial PIR."
 
 articulos_relacionados:
-  - title: "Dar a luz en otro idioma en el extranjero: parto traumático y terapia EMDR"
-    description: "Por qué la barrera lingüística durante el parto aumenta la vulnerabilidad emocional y cómo reprocesar el trauma obstétrico con EMDR en español."
-    url: "/blog/dar-a-luz-otro-idioma-extranjero-parto-traumatico-emdr/"
+  - title: "Psicólogo en Francia: Mon Soutien Psy, mutuelle y terapia en español"
+    description: "Cómo funciona Mon Soutien Psy de Ameli (hasta 12 sesiones anuales), qué reembolsan las mutuelles y qué vías existen para hacer terapia en español."
+    url: "/blog/psicologo-en-francia-mon-soutien-psy-mutuelle-terapia-en-espanol/"
+  - title: "Baja maternal en Francia (congé maternité), crèche y culpa posparto"
+    description: "Las 16 semanas de congé maternité, la rééducation du périnée, la vuelta temprana al trabajo y cómo diferenciar cansancio de depresión posparto."
+    url: "/blog/baja-maternal-francia-conge-maternite-creche-culpa-posparto/"
+  - title: "PMA en Francia vs FIV u ovodonación en España: impacto emocional"
+    description: "Loi de bioéthique 2021, tiempos de espera en CECOS, no anonimato de donantes y sostén psicológico independiente entre ambos países."
+    url: "/blog/pma-fiv-espana-viviendo-en-francia-impacto-emocional/"
+  - title: "Soledad en París y Francia siendo española: duelo migratorio"
+    description: "El mito de la cercanía con España, los códigos sociales franceses, la carga mental del idioma y estrategias clínicas para vincular sin agotarte."
+    url: "/blog/soledad-paris-francia-espanola-duelo-migratorio/"
   - title: "Duelo migratorio en mujeres españolas en el extranjero: vida partida y culpa familiar"
-    description: "Claves clínicas para identificar el duelo migratorio y aliviar la culpa por la distancia viviendo en Francia."
+    description: "Claves clínicas para comprender el duelo migratorio y aliviar la culpa por la distancia viviendo en Francia."
     url: "/blog/duelo-migratorio-mujeres-espanolas-extranjero/"
-  - title: "Ser madre en el extranjero sin tribu ni familia cerca: posparto y choque sanitario"
-    description: "Cómo cuidar tu salud mental materna afrontando el embarazo, el posparto y la crianza temprana lejos de tu red."
-    url: "/blog/maternidad-en-el-extranjero-sin-tribu-posparto/"
 
 faq:
-  title: "Preguntas Frecuentes desde Francia y París"
-  subtitle: "Horarios CET, WhatsApp +33, factura sanitaria para mutuelle y alcance clínico"
+  title: "Preguntas Frecuentes desde París, Lyon y toda Francia"
+  subtitle: "Horarios CET, WhatsApp +33, pagos en euros (€), Mon Soutien Psy y factura PIR"
   items:
-    - question: "¿Hay alguna diferencia horaria entre Francia y tu consulta?"
-      answer: "Ninguna: España peninsular y Francia comparten exactamente el mismo huso horario todo el año (CET en invierno y CEST en verano, 0 horas de diferencia). Esto facilita mantener una franja semanal estable sin desajustes."
-    - question: "¿Tiene coste internacional pedir la valoración gratuita desde un móvil francés (+33)?"
-      answer: "Ninguno. Puedes escribirme directamente por WhatsApp desde tu número francés (+33) o español y agendamos tu valoración inicial gratuita de 15 minutos por videollamada cifrada o llamada de WhatsApp, sin coste telefónico internacional."
-    - question: "¿Entregas factura sanitaria oficial y puedo solicitar reembolso en mi mutuelle francesa?"
-      answer: "Sí, emito siempre factura sanitaria oficial en euros con mis datos fiscales y número de colegiada (CV-13539), y puedes abonar las sesiones mediante tarjeta bancaria o transferencia SEPA sin comisiones. Algunas mutuelles francesas contemplan reembolso parcial de psicoterapia privada según el nivel de cobertura de tu póliza; te recomiendo consultar previamente las condiciones concretas de tu seguro."
-    - question: "¿Qué motivos de consulta atiendes y qué ocurre si necesito atención de urgencia en Francia?"
-      answer: "Acompaño a mujeres españolas en Francia en duelo migratorio, ansiedad, apego, trauma con EMDR, fertilidad/PMA, embarazo, posparto y duelo gestacional. La terapia online es un proceso ambulatorio programado y no cubre emergencias agudas: ante una crisis urgente en Francia debes acudir al 3114 (prevención del suicidio 24/7), al 15 (SAMU) o al 112 (Emergencias UE)."
+    - question: "¿Hay alguna diferencia horaria entre Francia y tu consulta online?"
+      answer: "Ninguna: Francia metropolitana y España peninsular comparten exactamente el mismo huso horario todo el año (CET en invierno, UTC+1, y CEST en verano, UTC+2). Esto facilita mantener una franja semanal estable desde París, Lyon, Toulouse, Burdeos, Marsella o Estrasburgo sin desajustes."
+    - question: "¿Necesito pasar por mi médecin traitant o tengo coste si escribo desde un +33?"
+      answer: "No. Escribirme por WhatsApp desde tu número francés (+33) o español no tiene coste internacional. Tampoco necesitas pasar por tu médecin traitant ni pedir derivación médica, porque esta es una consulta privada fuera de Ameli y Mon Soutien Psy. Puedes consultarme la disponibilidad según tu ubicación indicando desde qué ciudad te conectarías."
+    - question: "¿Cómo pago desde Francia y sirve la factura para mi mutuelle o seguro internacional?"
+      answer: "Las sesiones se abonan en euros (€) mediante transferencia SEPA o tarjeta bancaria. Tras cada sesión emito factura sanitaria oficial como Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539), que puedes presentar a tu mutuelle privada o póliza internacional. El eventual reembolso depende de las condiciones particulares de cada póliza, sin garantía, por lo que conviene confirmarlo antes con tu aseguradora."
+    - question: "¿Me cubre la Assurance Maladie (Ameli) o Mon Soutien Psy la terapia online contigo?"
+      answer: "No. Mi consulta se realiza desde España, es de pago privado y no factura a la Assurance Maladie (Ameli) ni al dispositivo Mon Soutien Psy. Si necesitas cobertura pública, seguimiento psiquiátrico o atención presencial en Francia, la vía conventionnée (hasta 12 sesiones anuales en Mon Soutien Psy para cuadros leves/moderados) o tu médico de cabecera son la opción adecuada. Si buscas terapia en español con psicóloga clínica PIR y continuidad 1 a 1, podemos valorarlo juntas."
+    - question: "¿Busco psicólogo o psicóloga en español en Lyon, Toulouse, Burdeos, Marsella o Estrasburgo: atiendes ahí?"
+      answer: "Puedes consultar la disponibilidad según tu ubicación indicando la ciudad francesa desde la que te conectarías. La disponibilidad de la consulta online en español depende de los requisitos aplicables en tu lugar de residencia. Si tu duda es sobre reembolsos de mutuelle, consúltalo directamente con tu aseguradora."
+    - question: "¿Qué especialidades atiendes y qué debo hacer ante una urgencia sanitaria en Francia?"
+      answer: "Acompaño procesos de duelo migratorio, ansiedad, trauma y apego con terapia EMDR, infertilidad/PMA, psicología perinatal (embarazo, congé maternité, posparto y conciliación) y duelo gestacional. La terapia online es un servicio ambulatorio programado y no cubre emergencias agudas: ante una urgencia en Francia llama al 15 (SAMU) o al 112 (emergencias UE), y para crisis emocional o prevención del suicidio al 3114 (línea nacional gratuita 24h). En España: 024 y 717 003 717."
 
 cta_final:
-  title: "Empieza tu terapia clínica en español desde Francia hoy"
-  subtitle: "Escríbeme un mensaje breve por WhatsApp desde tu número francés o español y agendamos tu valoración gratuita en tu mismo horario."
+  title: "Consulta la disponibilidad de terapia en español"
+  subtitle: "Escríbeme por WhatsApp e indica desde qué ciudad de Francia te conectarías para consultar la disponibilidad según tu ubicación."

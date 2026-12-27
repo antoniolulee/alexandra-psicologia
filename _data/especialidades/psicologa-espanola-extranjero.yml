@@ -34,6 +34,12 @@ seo:
       name: "Francia"
     - "@type": "Country"
       name: "Estados Unidos"
+    - "@type": "Country"
+      name: "Japón"
+    - "@type": "Country"
+      name: "Singapur"
+    - "@type": "Country"
+      name: "Hong Kong"
 
 hero:
   badge: "Psicoterapia Clínica PIR en Español · Europa (CET / GMT)"
@@ -70,6 +76,14 @@ que_es:
     - **[Psicóloga española online en Suiza (Zúrich y Ginebra)](/psicologa-espanola-suiza/):** Mismo huso horario (`CET/CEST`), atención confidencial 1 a 1 sin necesidad de *Anordnung* previa y factura sanitaria oficial PIR compatible con seguros privados de reembolso (según condiciones de tu póliza).
     - También acompaño habitualmente a mujeres españolas en **Dublín, Bruselas, Múnich y Luxemburgo**, manteniendo total sincronía horaria.
     - **Costa Este de Estados Unidos (`EST/EDT`, `-6h`):** Compatibilidad horaria en horario de tarde en España (`15:00–20:00 CET`) para mujeres españolas e hispanohablantes residentes en Nueva York, Miami, Boston o Washington D. C. (`09:00–14:00 EST`).
+
+    ### Asia-Pacífico: tu tarde-noche coincide con nuestra mañana en España
+
+    Si vives en Asia Oriental o el Sudeste Asiático, la diferencia horaria juega a favor de tu rutina: tu tarde-noche (`17:00–21:00` local) coincide con la franja de **mañana en España (`09:00–15:00 CET/CEST`)**, ideal para conectarte al terminar tu jornada laboral o cuando los niños duermen. Consulta la disponibilidad según tu ubicación:
+
+    - **[Psicóloga española online en Tokio y Japón](/psicologa-espanola-tokio/):** Diferencia de `+8h` en invierno (`CET`) / `+7h` en verano (`CEST`) — tu tarde en Tokio (`17:00–21:00 JST`) = mañana en España (`09:00–14:00 CET/CEST`). Atención privada en español fuera del seguro público NHI/*Shakai Hoken*.
+    - **[Psicóloga española online en Singapur](/psicologa-espanola-singapur/):** Diferencia de `+7h` en invierno / `+6h` en verano — tu tarde en Singapur (`17:00–21:00 SGT`) = mañana en España (`10:00–15:00 CET/CEST`). Pago en SGD o euros y factura sanitaria PIR para pólizas internacionales según condiciones.
+    - **[Psicóloga española online en Hong Kong](/psicologa-espanola-hong-kong/):** Diferencia de `+7h` en invierno / `+6h` en verano — tu tarde en Hong Kong (`17:00–21:00 HKT`) = mañana en España (`10:00–15:00 CET/CEST`). Alternativa clínica en español fuera del *Hospital Authority*.
 
 cuando_acudir:
   title: "¿Cuándo ayuda contar con una psicóloga española en el extranjero?"
@@ -114,7 +128,7 @@ enfoque:
     - **[Terapia EMDR Online](/terapia-emdr/) y [Trauma y Apego](/trauma-apego/):** Reprocesamiento de trauma relacional, heridas de apego, duelos a distancia o trauma obstétrico vivido en hospitales extranjeros, siempre en tu lengua materna.
     - **Psicoterapia integradora para el duelo migratorio:** Validación de la ambivalencia migratoria, regulación de la ansiedad y reconstrucción de tu identidad y red emocional en Europa.
 
-    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si necesitas atención urgente en Europa, recurre al **112** (Emergencias en la Unión Europea y España). En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Recursos locales: **999 / 111 NHS** y *Samaritans* **116 123** (Reino Unido); *TelefonSeelsorge* **0800 111 0 111** (Alemania); **3114** y **15** SAMU (Francia); **113 / 0800-0113** (Países Bajos); **143** y **144** (Suiza). Si resides en **Estados Unidos**, llama o envía SMS al **988** (*Suicide & Crisis Lifeline*, atención gratuita 24/7) o al **911** (emergencias).
+    > **Aviso informativo y sanitario:** La información de esta página tiene fines exclusivamente divulgativos y orientativos, y no sustituye una evaluación clínica individualizada ni un servicio de urgencias médicas. La psicoterapia online es un proceso ambulatorio programado y no resulta adecuada ante crisis agudas o riesgo inminente. Si necesitas atención urgente en Europa, recurre al **112** (Emergencias en la Unión Europea y España). En España: **024** (Línea de atención a la conducta suicida) y **717 003 717** (Teléfono de la Esperanza). Recursos locales en Europa: **999 / 111 NHS** y *Samaritans* **116 123** (Reino Unido); *TelefonSeelsorge* **0800 111 0 111** (Alemania); **3114** y **15** SAMU (Francia); **113 / 0800-0113** (Países Bajos); **143** y **144** (Suiza). Si resides en **Estados Unidos**, llama o envía SMS al **988** (*Suicide & Crisis Lifeline*, atención gratuita 24/7) o al **911** (emergencias). Recursos en **Asia-Pacífico**: **119** / **110**, *TELL Lifeline* **0800-300-8355** y *Yorisoi Hotline* **0120-279-338** (Japón: 24h en japonés; idiomas extranjeros incl. español 10:00–22:00 JST, opción 2); **995** / **999**, *SOS* **1-767** y *National Mindline* **1771** (WhatsApp +65 6669 1771, Singapur); **999**, *The Samaritans* **2896 0000**, *HA Mental Health Direct* **2466 7350** y línea gubernamental **18111** (Hong Kong).
 
 prueba_social:
   quote: "Hacer terapia en tu lengua materna te permite dejar de traducir lo que sientes y trabajar directamente en lo que necesitas sanar, sin listas de espera ni barreras culturales."
