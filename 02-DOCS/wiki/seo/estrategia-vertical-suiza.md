@@ -69,7 +69,7 @@ Documentos relacionados: [estrategia-captacion-espanolas-europa.md](estrategia-c
 
 ### Palanca 3 — Autoridad externa específica de Suiza
 Orden recomendado (detalle y estado en el plan off-page):
-1. **Guías y medios de españoles en Suiza:** `roadtoswiss.com` (plantilla lista en el kit, 6.4), **`espanoles.ch`** (medio veterano con directorio de asociaciones), **`suizaespanol.com`**, **`noticiassuiza.ch`**.
+1. **Directorios y medios de españoles en Suiza (verificados en Top 10 `gl=ch&hl=es` el 27 dic 2026):** **`mas41.ch/directorio/psicologos/`** (pos. #7–#8 en SERP), **`suizaespanol.com`** (`suizaespanol.com/blog/psicologo-espanol-suiza/`, pos. #9 en SERP), `roadtoswiss.com` (plantilla lista en el kit, 6.4), **`espanoles.ch`** (medio veterano con directorio de asociaciones) y **`noticiassuiza.ch`**.
 2. **Directorios expat con sección Suiza:** `psico.org` (ficha lista) y `expat.com` (ficha lista). Comprobar antes que el alta sigue siendo gratuita.
 3. **Digital PR:** **SWI swissinfo.ch en español** (medio público suizo) a través de propuestas de tema o de plataformas de fuentes expertas, con el recurso enlazable de seguros como gancho.
 4. **Asociaciones y comunidad (charlas gratuitas con enlace):** Ateneo Popular de Zúrich, Centro Español de Zúrich, Casa de España en Ginebra, ACECH (Asociación de Científicos Españoles en Suiza) y las aulas ALCE de lengua y cultura española (familias). Plantilla de charla en el kit (6.5).
