@@ -27,7 +27,16 @@ status: done
 - [x] Guardar [auditoria-interlinking-canibalizacion-2026-12-27.md](../seo/auditoria-interlinking-canibalizacion-2026-12-27.md).
 - [x] Confirmar auditoría deontológica independiente 6/6 `APROBADO`.
 - [x] `bundle exec jekyll build` y `node 01-TOOLS/audit-seo-health.mjs --strict-length` con 0 errores y 0 avisos.
-- [ ] Publicar en GitHub Pages (`git push`) y verificar HTTP 200 + canónica + `sitemap.xml` en producción.
+- [x] Publicar en GitHub Pages (`git push`) y verificar HTTP 200 + canónica + `sitemap.xml` en producción.
+
+## Evidence (actualización producción)
+- **Commit `dd8ae39`:** GitHub Pages `✓` (`48 s`).
+- **`https://alexandrabarroso.com/sitemap.xml`:** HTTP 200 (`92` URLs).
+- **Verificación en vivo:** **6/6 URLs** con HTTP 200, `<link rel="canonical">` exacto y presencia confirmada en `sitemap.xml`.
+
+## Next
+- Regenerar las **26 portadas WebP temporales acumuladas** (14 expansión internacional + 6 Lote 1 MOFU + 6 Lote 2 MOFU) cuando se restablezca la cuota HTTP 429 de `image-generator`.
+- Solicitar indexación manual en Search Console para las landings de Asia y los artículos MOFU nuevos mientras avanzan los backlinks externos.
 
 ## Evidence
 - **Lote 2 MOFU (`task-364`):** 6 artículos entre `1.664` y `1.853` palabras (`seo_title ≤ 56`, `seo_description ≤ 150`).
