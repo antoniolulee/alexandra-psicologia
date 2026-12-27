@@ -2,7 +2,7 @@
 author: Antonio Lu Lee
 branch: main
 date: "2026-12-27"
-status: active
+status: done
 ---
 # Expansión de Verticales Internacionales — Europa (4) + Asia-Pacífico (3) (27 dic 2026)
 
@@ -43,15 +43,27 @@ Replicar el estándar clínico, SEO/GEO, deontológico y de *topic cluster* de `
 14. `estres-soledad-hong-kong-espanola.webp` ← `apego-ansioso-relaciones.webp`
 
 ## Checklist
-- [ ] Completar redacción de 7 mercados + 28 artículos satélite (`task-99`).
+- [x] Completar redacción de 7 mercados + 28 artículos satélite (`task-99`).
 - [x] Completar 28/28 portadas `1200x675` WebP (14 nuevas + 14 copias temáticas temporales).
 - [x] Integrar `_data/site.yml`, `llms.txt`, `psicologa-espanola-extranjero.yml`, `psicologa-espanola-suiza.yml`, `audit-seo-health.mjs` y estrategia en wiki.
-- [ ] `bundle exec jekyll build` y `node 01-TOOLS/audit-seo-health.mjs --strict-length` con 0 errores y 0 avisos.
-- [ ] Auditoría deontológica independiente 7/7 `APROBADO`.
-- [ ] Publicar en GitHub Pages (`git push`) y verificar HTTP 200 + canónica + `sitemap.xml` en producción.
+- [x] `bundle exec jekyll build` y `node 01-TOOLS/audit-seo-health.mjs --strict-length` con 0 errores y 0 avisos.
+- [x] Auditoría deontológica independiente 7/7 `APROBADO`.
+- [x] Publicar en GitHub Pages (`git push`) y verificar HTTP 200 + canónica + `sitemap.xml` en producción.
 
 ## Evidence
-*(Se completará tras finalizar compilación, auditoría deontológica y despliegue).*
+- **Compilación y auditoría SEO estricta (`--strict-length`):** `JEKYLL_ENV=production ~/.rbenv/shims/bundle exec jekyll build` completado en `0.422 s` (exit 0). `node 01-TOOLS/audit-seo-health.mjs --strict-length` → **`ALL_SEO_HEALTH_CHECKS_PASSED`** con `0` errores y `0` avisos: **89 páginas indexables**, **80 URLs en `sitemap.xml`**, **331 bloques JSON-LD validados**, **417 etiquetas `<img>` verificadas** y **5.269 enlaces internos sin roturas**.
+- **Auditoría deontológica independiente (`7/7 APROBADO`):**
+  - Primera pasada: **4/4 mercados europeos `APROBADO`** (Londres, Berlín, París, Países Bajos) con 0 bloqueantes.
+  - Hallazgos corregidos en Asia-Pacífico: Tokio (*Yorisoi Hotline* `0120-279-338`: `24h en japonés; idiomas extranjeros incl. español: 10:00–22:00 JST, opción 2`, errata `Maternar`, DOI `10.7565/landp.2013.005`); Singapur (`National Mindline 1771` / WhatsApp `+65 6669 1771` sustituyendo el discontinuado `6389 2222`, y redacción `desde tu número de Singapur (+65) o de España`); Hong Kong (reforma **CHRT** vigente desde el `1 dic 2025` que eliminó el límite estatutario de 10 años para uso propio y fijó *counselling* desde los 5 años, línea gubernamental `18111`, y suavizado `"ofrece alta seguridad médica"`). Sincronizado también `_data/especialidades/psicologa-espanola-extranjero.yml`.
+  - Segunda pasada de cierre sobre Asia-Pacífico: **Tokio `APROBADO`**, **Singapur `APROBADO`**, **Hong Kong `APROBADO`** (`0` blockers en los 3).
+- **Commits y despliegue en GitHub Pages:**
+  - `e210543` — `docs(seo): añadir fuentes de backlinks de Suiza al plan off-page`
+  - `23f263a` — `feat(seo): replicar vertical Suiza en Europa (Londres, Berlín, Francia, Países Bajos) y Asia-Pacífico (Tokio, Singapur, Hong Kong)` (74 archivos, +5.464 / -323 líneas).
+  - Workflow de GitHub Pages completado con éxito en `47 s` (`✓`).
+- **Verificación en vivo en producción (`https://alexandrabarroso.com`):**
+  - `https://alexandrabarroso.com/sitemap.xml` → **HTTP 200 | 80 URLs**.
+  - **35/35 URLs** (7 landings + 28 artículos satélite) → **HTTP 200 + etiqueta `<link rel="canonical">` exacta + presencia confirmada en `sitemap.xml`**.
 
 ## Next
-*(Se completará al cerrar el despliegue).*
+- Regenerar las **14 portadas temporales** listadas arriba con `image-generator` cuando se restablezca la cuota HTTP 429 (~5 h), manteniendo los mismos nombres de archivo `.webp`.
+- Ejecutar las altas externas/backlinks (a cargo del usuario) usando las guías de seguros/sistemas sanitarios locales como *linkable assets*.
