@@ -15,6 +15,7 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 - [ ] **Sociedad Española de Fertilidad — SEF (`sefertilidad.net`):** *Grupo de Interés en Psicología* en medicina reproductiva (revisar requisitos de membresía y redes de derivación clínica).
 - [ ] **Asociación Red Nacional de Infértiles (`redinfertiles.com`) — Alta prioridad Fertilidad/Valencia:** Dispone de **directorio público de gabinetes psicológicos colaboradores** en España (incluida **Valencia**) ofreciendo condiciones preferentes a asociadas. Backlink hiper-temático + captación directa para `/infertilidad/`.
 - [ ] **Reproducción Asistida ORG (`reproduccionasistida.org`):** Portal médico líder en fertilidad en español con **directorio filtrable de especialistas en Psicología** y posibilidad de publicar artículos firmados con bio profesional. Enlazar a `https://alexandrabarroso.com/infertilidad/`.
+- [ ] **Instituto Europeo de Salud Mental Perinatal (`saludmentalperinatal.es`) — Detectado en competidores (2026-12-28):** Directorio profesional de psicólogas perinatales donde figuran `mitribuperinatal.com` y `belensanchezpsicologia.es`. Verificar si exige haber cursado sus formaciones propias antes de solicitar inclusión.
 - [ ] **Asociaciones de duelo gestacional y perinatal (derivación + recursos):** **Nubesma** (fuerte arraigo en la **Comunidad Valenciana**), **Umamanita** (`umamanita.es`), **FEDUP** (`fedupduelo.org`), **Petits amb Llum** (`petitsambllum.org`) y **Red El Hueco de mi Vientre** (`redelhuecodemivientre.es`). Aunque son redes de apoyo mutuo (no directorios comerciales), mantienen listados de psicólogas perinatales colaboradoras y páginas de recursos recomendados → empuje directo a `/duelo/` y `/duelo-gestacional/`.
 
 ### B. Portales Sanitarios Españoles con Alta Autoridad de Dominio
@@ -22,7 +23,8 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 - [x] **Doctoralia (España) — Aprobada, en vivo y enlazada en `schema.sameAs` (verificado 2026-12-28):** Perfil profesional gratuito **publicado y verificado** en **`https://www.doctoralia.es/perfil/alexandra-barroso-diaz`** (HTTP `200`, check de verificación activo, `Núm. Colegiado: CV-13539`, foto, 4 subespecialidades, 13 patologías, **Consulta online** con 6 servicios incluida `Primera entrevista telefónica` gratuita, LinkedIn `nofollow` y **cero dirección privada expuesta**). Ya añadida a `schema.sameAs` en `_data/seo.yml` (`2026-12-28`). Nota: la web propia no aparece como enlace clicable en el perfil gratuito (el cierre de la bio queda en texto plano).
 - [ ] **MundoPsicólogos (`mundopsicologos.com`) — En moderación (revisado 2026-12-28: sigue HTTP `404`):** Perfil profesional gratuito completado el `2026-12-22` (`com=489065`, plan básico sin coste, sin exponer dirección privada): nombre `Alexandra Barroso Díaz`, `CV13539` (COPCV), foto de perfil, bio canónica de 1.015 caracteres con `https://alexandrabarroso.com/`, modalidad `Consulta online` (`Valencia`), 9 especialidades (`Psicología Perinatal`, `EMDR`, `Trauma`, `Duelo`, `TOC`, `Ansiedad`, `Depresión`, `Psicoterapia`, `Terapias de adultos`), formación completa (UCM, PIR Arnau de Vilanova, UAH, EMDR España, Vithas Valencia al Mar), LinkedIn enlazado, primera consulta gratuita y franja orientativa `De 40 a 80 euros`. Comprobado el `2026-12-28` que `/procard/alexandra-barroso-diaz`, `/procard/alexandra-barroso-diaz/social` y `/centros/alexandra-barroso-diaz` siguen devolviendo HTTP `404` (revisar panel/correo por si falta confirmación; añadir a `schema.sameAs` solo al confirmar HTTP `200`).
 - [ ] **`psicologos.org.es` (Directorio de Psicólogos España):** Alta básica **gratuita** de perfil profesional con enlace directo a `https://alexandrabarroso.com/` y bio canónica (10 min).
-- [ ] **`cliini.es` (Directorio de Psicólogos en España):** Alta básica **gratuita** con modalidad online y contacto directo por WhatsApp (alineado con el flujo CRO de la web).
+- [ ] **`cliini.ai` (antes referenciado como `cliini.es` · Directorio de Psicólogos en España):** Alta básica **gratuita** con modalidad online y contacto directo por WhatsApp (alineado con el flujo CRO de la web; contacto verificado `hola@cliini.ai`). Detectado en competidora de Valencia (`silviapinaspsicologa.com`).
+- [ ] **`omlista.com` / `winred.es` (Directorios gratuitos secundarios · detectados en competidores 2026-12-28):** `omlista.com` ofrece perfil gratuito (`belensanchezpsicologia.es`), aunque su enfoque es holístico/bienestar — valorar solo si encaja con el posicionamiento clínico PIR. `winred.es` detectado en `landanaterapia.com`.
 - [ ] **Psicología y Mente / TopDoctors:** Evaluar alta en perfiles con enlace a web y posibilidad de publicar 1–2 artículos de divulgación clínica firmados con bio y enlace a `alexandrabarroso.com`.
 
 ### C. Directorios y Portales de Españoles en Europa (Suiza, Francia, Reino Unido, Alemania)
@@ -43,7 +45,7 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 - **Descartados por exigir homologación/colegiación local:** FSP (Suiza), HCPC/BACP/Counselling Directory (UK), *Kassenzulassung* (Alemania) y Doctolib (Francia, exige RPPS/ADELI).
 
 ### D. Entidad Académica, Docente y de Marca (Recuperación pos. 1 en `alexandra barroso`)
-- [ ] **Perfiles de docencia y alumni:** Solicitar/actualizar menciones con enlace a `https://alexandrabarroso.com/sobre-mi/` en páginas de docente de academias PIR donde se impartió clase, ponencias o directorios de antiguos alumnos (Universidad Complutense de Madrid, Universidad de Alcalá).
+- [ ] **Perfiles de docencia y alumni:** Solicitar/actualizar menciones con enlace a `https://alexandrabarroso.com/sobre-mi/` en páginas de docente de academias PIR donde se impartió clase, ponencias, **seminarios/másteres de reproducción asistida o perinatal** (patrón detectado en `martarialpsicologos.com` → `eunip.es`) o directorios de antiguos alumnos (Universidad Complutense de Madrid, Universidad de Alcalá).
 - [ ] **ORCID / ResearchGate / Google Scholar / Dialnet:** Si existen comunicaciones, pósteres de congresos PIR o publicaciones clínicas, crear/actualizar perfil canónico enlazando a `https://alexandrabarroso.com/sobre-mi/` para reforzar la entidad YMYL y la citabilidad GEO/AEO.
 
 ## Últimas comprobaciones
@@ -61,7 +63,7 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 > 2. **Red Nacional de Infértiles (`redinfertiles.com`)** — Match directo con Valencia + `/infertilidad/`.
 > 3. **AEPP (`asociacionpsicologiaperinatal.es`)** — Backlink temático #1 en psicología perinatal (si encaja asociarse).
 > 4. **Nubesma (Comunidad Valenciana) + Umamanita / FEDUP** — Empuje directo a `/duelo/` y `/duelo-gestacional/`.
-> 5. **`psicologos.org.es` + `cliini.es` + `roadtoswiss.com`** — Altas rápidas y gratuitas para empezar a sumar dominios limpios esta semana.
+> 5. **`psicologos.org.es` + `cliini.ai` + `roadtoswiss.com`** — Altas rápidas y gratuitas para empezar a sumar dominios limpios esta semana.
 
 | # | Perfil / Categoría | Nombre / Centro | Ciudad / País | Canal / Contacto | Plantilla usada | Fecha 1.er contacto | Estado | Colaboración / Enlace obtenido |
 |---:|---|---|---|---|---|---|---|---|
@@ -71,7 +73,7 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 | 4 | Asociación perinatal | **AEPP (`asociacionpsicologiaperinatal.es`)** | España (online) | Alta socia + Directorio | Bio corta/media PIR | `[AAAA-MM-DD]` | Pendiente | — |
 | 5 | Asociación duelo perinatal | **Nubesma** | Comunidad Valenciana | Web / email | Colaboración / recurso duelo | `[AAAA-MM-DD]` | Pendiente | — |
 | 6 | Asociación duelo perinatal | **Umamanita / FEDUP / Petits amb Llum / El Hueco de mi Vientre** | España | Web / email | Colaboración / recurso duelo | `[AAAA-MM-DD]` | Pendiente | — |
-| 7 | Directorios gratuitos ES | **`psicologos.org.es` y `cliini.es`** | España (online) | Registro gratuito | Bio media PIR + WhatsApp | `[AAAA-MM-DD]` | Pendiente | — |
+| 7 | Directorios gratuitos ES | **`psicologos.org.es` y `cliini.ai`** | España (online) | Registro gratuito | Bio media PIR + WhatsApp | `[AAAA-MM-DD]` | Pendiente | — |
 | 8 | Medios salud/crianza ES | **Webconsultas / CuídatePlus / Bebés y Más / Infocop** | España (online) | Redacción / contacto editorial | Propuesta 2–3 titulares + bio PIR | `[AAAA-MM-DD]` | Pendiente | — |
 | 9 | Medios y directorios diáspora Europa | **`mas41.ch` / `suizaespanol.com` / `roadtoswiss.com` / `berlinamateurs.com` / *El Ibérico*** | Suiza / Berlín / Londres | Directorio psicólogos / contacto editorial | Plantilla 2 (expat) + recurso LAMal | `[AAAA-MM-DD]` | Pendiente | — |
 | 10 | Digital PR internacional | **Qwoted / Featured** | Internacional (ES/EN) | Registro experto | Bio canónica PIR (ángulo expat) | `[AAAA-MM-DD]` | Pendiente | — |
@@ -82,8 +84,8 @@ Son los enlaces de mayor retorno inicial: validan la identidad sanitaria ante Go
 | 15 | Ginecología privada | `[Por completar]` | Valencia | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
 | 16 | Clínica FIV (apoyo externo) | `[Por completar]` | Valencia / España | Web / email | Derivación externa | `[AAAA-MM-DD]` | Pendiente | — |
 | 17 | Entidad académica / marca | **ORCID / ResearchGate / Dialnet / Alumni UCM-UAH** | España (online) | Perfiles académicos/docentes | Bio canónica → `/sobre-mi/` | `[AAAA-MM-DD]` | Pendiente | — |
-| 18 | Podcast maternidad | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #1 | `[AAAA-MM-DD]` | Pendiente | — |
-| 19 | Podcast fertilidad / FIV | `[Por completar]` | España (audio) | Email / formulario | Pitch podcast #2 | `[AAAA-MM-DD]` | Pendiente | — |
+| 18 | Podcast maternidad | **Madresfera (*Buenos Días Madresfera*)** · *La hora de maternarte* | España (audio) | Email / formulario | Pitch podcast #1 (modelo competidoras) | `[AAAA-MM-DD]` | Pendiente | — |
+| 19 | Podcast fertilidad / FIV | *Somos Estupendas* · *Ágora sin miedo* (y podcasts FIV) | España (audio) | Email / formulario | Pitch podcast #2 (modelo Marta Rial) | `[AAAA-MM-DD]` | Pendiente | — |
 | 20 | Podcast expat | `[Por completar]` | Europa (audio) | Email / formulario | Pitch podcast #3 | `[AAAA-MM-DD]` | Pendiente | — |
 
 ### Checkpoints de Revisión `30 / 60 / 90` Días en GSC

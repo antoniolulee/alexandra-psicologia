@@ -151,7 +151,7 @@ No. Esta consulta se realiza desde España, es de pago privado y no factura a la
 
 ---
 
-*No hace falta «aguantar» en silencio solo porque elegiste venir a Francia o porque España quede cerca en el mapa. Si buscas un espacio terapéutico en tu idioma, puedes consultar la disponibilidad según tu ubicación en la página de [psicóloga española en Francia](/psicologa-espanola-francia/).*
+*No hace falta «aguantar» en silencio solo porque elegiste venir a Francia o porque España quede cerca en el mapa. Si buscas un espacio terapéutico en tu idioma, puedes consultar la disponibilidad según tu ubicación en [psicóloga española en Francia](/psicologa-espanola-francia/) o conocer cómo trabajo el [proceso de duelo online](/duelo/).*
 
 ---
 

@@ -11,7 +11,7 @@ seo_keywords:
   - "ambivalencia materna posparto"
   - "identidad materna y neuroplasticidad"
 date: 2026-12-10
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/matrescencia-crisis-identidad-posparto-duelo/
 categories: [Salud Perinatal]
 tags: [matrescencia, posparto, psicologia-perinatal, identidad-materna, terapia-emdr]
@@ -86,6 +86,8 @@ Diferenciar una **matrescencia normativa** de una **depresión posparto** requie
 | **Duración y evolución** | Transición gradual durante los primeros años con altibajos que tienden a integrarse conforme encuentras nuevos equilibrios y red de apoyo. | Síntomas continuos durante más de dos semanas consecutivas sin mejoría espontánea o con empeoramiento progresivo. |
 | **Cuándo buscar valoración clínica** | Siempre que desees un espacio preventivo para elaborar el duelo identitario, poner límites y transitar el cambio acompañada. | De forma prioritaria en cuanto notes pérdida persistente de disfrute, desesperanza, bloqueo diario o pensamientos de autolesión. |
 
+{% include post-cta-inline.html heading="¿No te reconoces tras ser madre y necesitas un espacio sin juicios?" copy="Acompañamiento en psicología perinatal online desde casa, incluso con tu bebé en brazos. Empieza con una valoración gratuita de 15 minutos." pilar_url="/psicologia-perinatal/" pilar_label="Ver Psicología Perinatal Online" %}
+
 ---
 
 ## Cuando la matrescencia reactiva heridas de la infancia o un trauma obstétrico
@@ -134,7 +136,7 @@ Conviene consultar cuando la culpa resulta paralizante, sientes que te has borra
 
 ---
 
-*Transitar el duelo por la mujer que fuiste mientras aprendes a habitar la madre que estás siendo no tiene por qué hacerse en silencio ni cargando con una culpa que no te pertenece. Si sientes que necesitas un espacio clínico cálido, riguroso y libre de juicios para ordenar tus emociones —estés en España o viviendo tu posparto en el extranjero—, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/) o [consultar cómo funciona la primera sesión online](/#como-funciona) para empezar a cuidarte a tu ritmo.*
+*Transitar el duelo por la mujer que fuiste mientras aprendes a habitar la madre que estás siendo no tiene por qué hacerse en silencio ni cargando con una culpa que no te pertenece. Si sientes que necesitas un espacio clínico cálido, riguroso y libre de juicios para ordenar tus emociones —estés en España o viviendo tu posparto en el extranjero—, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/), explorar el [acompañamiento psicológico en el duelo](/duelo/) o [consultar cómo funciona la primera sesión online](/#como-funciona) para empezar a cuidarte a tu ritmo.*
 
 ---
 

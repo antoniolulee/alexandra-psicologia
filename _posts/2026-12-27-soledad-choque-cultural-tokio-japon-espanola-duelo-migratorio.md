@@ -130,7 +130,7 @@ Si atraviesas una crisis aguda, ideas de suicidio o riesgo inmediato, la terapia
 
 ---
 
-*Sentir soledad en Tokio no significa que estés fracasando en tu proyecto en Japón, sino que eres humana y necesitas un lugar donde bajar la guardia. Si deseas un espacio confidencial en tu idioma al final del día, puedes conocer mi consulta como [psicóloga española online en Tokio y Japón](/psicologa-espanola-tokio/) y consultar la disponibilidad según tu ubicación.*
+*Sentir soledad en Tokio no significa que estés fracasando en tu proyecto en Japón, sino que eres humana y necesitas un lugar donde bajar la guardia. Si deseas un espacio confidencial en tu idioma para elaborar tu [proceso de duelo](/duelo/) y la adaptación cultural al final del día, puedes conocer mi consulta como [psicóloga española online en Tokio y Japón](/psicologa-espanola-tokio/).*
 
 ---
 

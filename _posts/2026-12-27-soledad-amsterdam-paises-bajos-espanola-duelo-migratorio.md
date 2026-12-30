@@ -138,7 +138,7 @@ Cuando la tristeza, la ansiedad, el sentimiento de no encajar, la culpa por la d
 
 ---
 
-*Sentirte sola viviendo en Ámsterdam o en otra ciudad neerlandesa no significa que hayas fracasado ni que tengas que volver corriendo. Si buscas un espacio terapéutico privado en español para cuidar tu duelo migratorio y tu apego, visita la página de [psicóloga española online en Países Bajos](/psicologa-espanola-paises-bajos/) y consulta la disponibilidad según tu ubicación.*
+*Sentirte sola viviendo en Ámsterdam o en otra ciudad neerlandesa no significa que hayas fracasado ni que tengas que volver corriendo. Si buscas un espacio terapéutico privado en español para cuidar tu [acompañamiento en procesos de duelo](/duelo/) y tu apego, visita [psicóloga española online en Países Bajos](/psicologa-espanola-paises-bajos/) y consulta la disponibilidad según tu ubicación.*
 
 ---
 

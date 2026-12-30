@@ -138,7 +138,7 @@ Una pausa terapéutica tiene sentido cuando persiste el deseo de intentar otra v
 
 ---
 
-*No tienes que cargar sola con la duda de si seguir o cerrar esta etapa ni decidir bajo la presión de un resultado reciente. Si buscas un espacio clínico riguroso, cálido e independiente de tu clínica de fertilidad, puedes conocer mi área de [psicología en fertilidad, infertilidad y FIV online](/infertilidad/) o completar la [orientación clínica de 1 minuto para solicitar tu primera valoración gratuita](/?etapa=infertilidad#autoevaluacion).*
+*No tienes que cargar sola con la duda de si seguir o cerrar esta etapa ni decidir bajo la presión de un resultado reciente. Si buscas un espacio clínico riguroso, cálido e independiente de tu clínica de fertilidad, puedes conocer mi área de [psicología en fertilidad, infertilidad y FIV online](/infertilidad/), leer sobre la [infertilidad secundaria y la culpa ante otros embarazos](/blog/infertilidad-secundaria-envidia-embarazos-culpa/) o completar la [orientación clínica de 1 minuto para solicitar tu primera valoración gratuita](/?etapa=infertilidad#autoevaluacion).*
 
 ---
 

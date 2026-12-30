@@ -5,17 +5,19 @@ seo_description: "¿Buscas psicólogo en Suiza en español? Guía clara sobre LA
 seo_keywords:
   - "psicólogo en suiza"
   - "psicólogo en español suiza"
+  - "psicólogo para españoles suiza"
+  - "psicólogo para hispanohablantes suiza"
   - "lamal psicoterapia"
   - "kvg psicoterapia anordnung"
   - "psicólogo suiza seguro"
   - "psicólogo en zúrich en español"
   - "psicóloga en ginebra en español"
 date: 2026-12-22
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/psicologo-en-suiza-lamal-kvg-terapia-en-espanol/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, suiza, duelo-migratorio, terapia-online]
-cta_cluster: extranjero
+cta_cluster: suiza
 about:
   - "Modelo de prescripción de psicoterapia psicológica en Suiza (Anordnungsmodell)"
   - "Seguro básico de enfermedad suizo LAMal/KVG"
@@ -37,7 +39,7 @@ faq:
 
 Te mudaste a Zúrich, Ginebra, Basilea o Lausana con un contrato bajo el brazo y, meses después, notas que algo pesa: insomnio, ansiedad, tristeza que no se va o un duelo migratorio que no esperabas. Buscas "psicólogo en Suiza" y te encuentras con siglas (*LAMal*, *KVG*, *LCA*, *VVG*), palabras en alemán o francés (*Anordnung*, *prescription*, *Selbstbehalt*, *quote-part*) y la duda de fondo: ¿puedo hacer terapia en mi idioma y qué me va a costar?
 
-Como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, explico aquí cómo funciona el sistema suizo y qué opciones tienes. Puedes consultar la guía de [terapia en español para residentes en el extranjero](/psicologa-espanola-extranjero/) o la página de [psicóloga española online en Suiza](/psicologa-espanola-suiza/).
+Como **Psicóloga Especialista en Psicología Clínica (vía PIR · Colegiada CV-13539)**, explico aquí cómo funciona el sistema suizo y qué opciones tienes si buscas psicólogo en español para españoles e hispanohablantes en Suiza. Puedes consultar la guía de [terapia en español para residentes en el extranjero](/psicologa-espanola-extranjero/) o la página de [psicóloga española online en Suiza](/psicologa-espanola-suiza/).
 
 > **Puntos clave del artículo (Resumen práctico):**
 > - **Desde el 1 de julio de 2022** rige el modelo de prescripción (*Anordnungsmodell* / *modèle de prescription*): el seguro básico cubre la psicoterapia prescrita por un médico habilitado si la presta un profesional admitido para facturarle.
@@ -92,6 +94,8 @@ Si vives en Suiza y quieres hacer terapia en español, hay tres vías realistas:
 | **Psicoterapeuta en Suiza con español (vía LAMal/KVG)** | Seguro básico con prescripción, menos franquicia y copago del 10 %. | Coste final menor una vez superada la franquicia; coordinación directa con tu médico o psiquiatra; posibilidad de sesiones presenciales. | La oferta en español es reducida y puede haber listas de espera; requiere prescripción y su renovación; el número de sesiones está pautado. |
 | **Consulta privada en Suiza** | Pago privado; el complementario puede cubrir una parte según la póliza. | Acceso más directo, sin prescripción; posibilidad de presencial; profesional que conoce el contexto local. | Tarifas privadas que pueden ser elevadas; poca oferta en español fuera de las grandes ciudades. |
 | **Terapia online con psicóloga clínica española** | Pago privado; factura sanitaria oficial presentable a pólizas privadas o internacionales, con reembolso sujeto a cada póliza y sin garantía. | Terapia en tu lengua materna y en tu marco cultural; mismo huso horario que Suiza (CET/CEST), sin desplazamientos. | No factura a la LAMal/KVG; no es presencial ni apta para crisis agudas; no sustituye la atención psiquiátrica o médica local cuando hace falta. |
+
+{% include post-cta-inline.html heading="¿Prefieres empezar terapia en español sin esperas ni prescripción?" copy="Consulta privada online desde España (mismo horario CET, fuera de la LAMal/KVG). Primera valoración gratuita de 15 minutos por WhatsApp (+41) o videollamada." pilar_url="/psicologa-espanola-suiza/" pilar_label="Ver consulta online para Suiza" %}
 
 Ninguna de estas opciones es "la buena" por definición. Hay personas que combinan dos: por ejemplo, seguimiento psiquiátrico y medicación con su médico en Suiza y psicoterapia en español online, con conocimiento de ambas partes.
 

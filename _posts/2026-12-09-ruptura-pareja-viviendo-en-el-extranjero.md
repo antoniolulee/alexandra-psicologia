@@ -9,7 +9,7 @@ seo_keywords:
   - "pareja intercultural crisis idioma"
   - "apego ansioso pareja extranjero"
 date: 2026-12-09
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/ruptura-pareja-viviendo-en-el-extranjero/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, trauma-apego, duelo, psicologa-espanola-extranjero, psicologa-espanola-berlin]
@@ -59,6 +59,8 @@ Una ruptura de pareja en el extranjero genera un desgaste emocional más intenso
 | **Identidad y pertenencia** | Tu vínculo con la ciudad y tu historia personal permanecen intactos tras la separación. | Se cuestiona todo el proyecto migratorio: *"¿Qué hago yo en este país si ya no estamos juntos?"*. |
 | **Expresión emocional** | Desahogo espontáneo en tu lengua materna y en códigos culturales compartidos. | Tendencia a minimizar el dolor en llamadas a España y dificultad para intimar en otro idioma. |
 
+{% include post-cta-inline.html heading="¿Atraviesas una ruptura o crisis lejos de casa?" copy="Un espacio clínico 100 % online en español (horario europeo CET/GMT) para regularte y decidir con calma. Primera valoración gratuita." pilar_url="/psicologa-espanola-extranjero/" pilar_label="Ver Terapia en el Extranjero" %}
+
 ---
 
 ## Apego ansioso, apego evitativo y pareja intercultural bajo estrés migratorio
@@ -74,7 +76,7 @@ En contextos migratorios es habitual que la pareja asuma sin darse cuenta el pap
 En consulta observo dos escenarios muy frecuentes:
 
 - **Hiperactivación ansiosa:** Cuando tu estabilidad emocional depende casi por completo de tu pareja en el país de acogida, cualquier distancia, retraso en responder o desacuerdo enciende una alarma desproporcionada. Si te reconoces en esta dinámica de vigilancia constante y miedo al rechazo, puedes profundizar en cómo se manifiesta el [apego ansioso en las relaciones de pareja](/relaciones/2026/01/05/apego-ansioso-relaciones/).
-- **Desactivación evitativa:** La persona que percibe que toda la vida social y afectiva del otro recae sobre sus hombros puede sentirse abrumada, retraerse emocionalmente o refugiarse en el trabajo, alimentando el ciclo perseguidor-distanciador hasta el agotamiento de ambos.
+- **Desactivación evitativa:** La persona que percibe que toda la vida social y afectiva del otro recae sobre sus hombros puede sentirse abrumada, retraerse emocionalmente o refugiarse en el trabajo, alimentando el ciclo perseguidor-distanciador hasta el agotamiento de ambos. Para entender mejor este mecanismo defensivo, puedes leer la guía sobre [apego evitativo en la pareja y cómo sanarlo en terapia](/blog/apego-evitativo-en-la-pareja-causas-como-sanarlo-terapia/).
 
 ### El desgaste silencioso de discutir en otro idioma
 

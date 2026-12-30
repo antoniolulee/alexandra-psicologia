@@ -145,7 +145,7 @@ La terapia psicológica posparto online se realiza por videollamada segura desde
 
 ---
 
-*Si han pasado más de dos semanas desde el parto y sientes que la tristeza, la culpa o el agotamiento no te dejan respirar, no tienes que sostenerlo sola ni esperar a tocar fondo. Puedes conocer mi enfoque especializado en [salud perinatal online y psicoterapia posparto](/psicologia-perinatal/) o realizar la [autoevaluación orientativa para pedir tu primera valoración gratuita](/#autoevaluacion).*
+*Si han pasado más de dos semanas desde el parto y sientes que la tristeza, la culpa o el agotamiento no te dejan respirar, no tienes que sostenerlo sola ni esperar a tocar fondo. Puedes conocer mi enfoque especializado en [salud perinatal online y psicoterapia posparto](/psicologia-perinatal/), leer sobre la [ansiedad nocturna en el posparto](/blog/ansiedad-nocturna-posparto-miedo-quedarse-sola-bebe/) o realizar la [autoevaluación orientativa para pedir tu primera valoración gratuita](/#autoevaluacion).*
 
 ---
 

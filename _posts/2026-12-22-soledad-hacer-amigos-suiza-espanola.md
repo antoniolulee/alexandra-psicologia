@@ -1,7 +1,7 @@
 ---
 title: "Soledad en Suiza siendo española: por qué cuesta tanto hacer amigos y cómo cuidar tu salud mental"
-seo_title: "Soledad en Suiza: Por Qué Cuesta Hacer Amigos (Española)"
-seo_description: "¿Te sientes sola en Suiza? Guía clínica PIR sobre por qué cuesta hacer amigos siendo española, el invierno, la culpa de quejarte y cuándo pedir ayuda."
+seo_title: "Soledad en Suiza: Por Qué Cuesta Hacer Amigos y Qué Hacer"
+seo_description: "¿Te sientes sola en Suiza aunque todo vaya bien? Claves clínicas PIR sobre por qué cuesta hacer amigos siendo española, el invierno y cómo cuidarte."
 seo_keywords:
   - "hacer amigos en suiza"
   - "soledad en suiza"
@@ -10,11 +10,11 @@ seo_keywords:
   - "deprimida en suiza"
   - "integración en suiza española"
 date: 2026-12-22
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/soledad-hacer-amigos-suiza-espanola/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, suiza, duelo-migratorio, trauma-apego]
-cta_cluster: extranjero
+cta_cluster: suiza
 about:
   - "Soledad y aislamiento social en mujeres españolas en Suiza"
   - "Hacer amigos e integración social en Suiza"
@@ -107,6 +107,8 @@ Un bajón estacional leve suele implicar algo más de sueño, ganas de comida re
 | **Sueño, apetito y energía** | Algo de cansancio, sobre todo en invierno. | Insomnio o hipersomnia marcados, cambios de apetito, agotamiento constante. |
 | **Funcionamiento** | Mantienes trabajo, autocuidado y proyectos. | Dificultad clara para rendir, cuidarte o tomar decisiones. |
 | **Pensamientos** | *"Me gustaría tener más gente cerca."* | Desesperanza, culpa intensa o pensamientos de muerte (requieren ayuda urgente). |
+
+{% include post-cta-inline.html pilar_url="/psicologa-espanola-suiza/" pilar_label="Ver psicóloga española en Suiza" %}
 
 ---
 

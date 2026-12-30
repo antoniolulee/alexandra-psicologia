@@ -11,7 +11,7 @@ seo_keywords:
   - "apoyo psicologico betaespera fiv"
   - "progesterona sintomas betaespera"
 date: 2026-12-18
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 permalink: /blog/ansiedad-betaespera-como-sobrellevar-sintomas-fiv/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, fiv, betaespera, psicologia-perinatal]
@@ -76,6 +76,8 @@ Esta tabla resume las sensaciones físicas más consultadas durante la betaesper
 | **Ausencia total de síntomas** | Fisiología habitual en las dos primeras semanas post-transferencia. | *"Si no noto nada es imposible que esté embarazada."* | Un porcentaje muy elevado de betas positivas cursa sin ningún síntoma físico inicial. |
 | **Pequeño manchado rosado o marrón** | Irritación cervical por óvulos de progesterona, restos de transferencia o implantación. | *"Estoy sangrando, todo está perdido."* | Solo el equipo médico puede valorar un manchado; no sustituye a la analítica pautada. |
 | **Cansancio, sueño o labilidad emocional** | Efecto sedante de la progesterona sumado al agotamiento del sistema de alerta. | *"Estoy demasiado estresada y voy a arruinar la transferencia."* | El agotamiento es esperable y no impide la implantación embrionaria. |
+
+{% include post-cta-inline.html heading="¿Necesitas sostén clínico independiente durante tu betaespera?" copy="Acompaño procesos de FIV e infertilidad 100 % online, fuera de tu clínica de reproducción asistida. Solicita tu primera valoración gratuita sin compromiso." pilar_url="/infertilidad/" pilar_label="Ver Apoyo en Infertilidad y FIV" %}
 
 ---
 

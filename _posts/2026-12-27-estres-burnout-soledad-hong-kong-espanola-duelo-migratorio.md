@@ -126,7 +126,7 @@ La terapia online no sustituye a los servicios de urgencias ante una crisis inme
 
 ---
 
-*No hace falta tocar fondo ni abandonar tu vida en Hong Kong para empezar a cuidarte. Si necesitas un espacio confidencial en español para parar, respirar y entender lo que estás viviendo, conoce mi consulta de [psicóloga española online en Hong Kong](/psicologa-espanola-hong-kong/) y consulta la disponibilidad según tu ubicación.*
+*No hace falta tocar fondo ni abandonar tu vida en Hong Kong para empezar a cuidarte. Si necesitas un espacio confidencial en español para parar, respirar y trabajar tu [duelo migratorio o personal en terapia online](/duelo/), conoce mi consulta de [psicóloga española online en Hong Kong](/psicologa-espanola-hong-kong/).*
 
 ---
 

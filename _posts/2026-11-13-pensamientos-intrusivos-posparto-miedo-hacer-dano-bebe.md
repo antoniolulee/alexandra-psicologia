@@ -2,7 +2,7 @@
 title: "Pensamientos intrusivos en el posparto: por qué tienes miedo a hacer daño a tu bebé (y por qué no lo harás)"
 seo_title: "Pensamientos Intrusivos Posparto: Causas y Alivio Clínico"
 seo_description: "¿Miedo a hacer daño a tu bebé? Tener pensamientos intrusivos posparto (fobias de impulsión) no significa que vayas a hacerlo. Causas y alivio clínico."
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 seo_keywords:
   - "pensamientos intrusivos posparto"
   - "miedo a hacer daño a mi bebe pensamientos"
@@ -90,6 +90,8 @@ Este diagnóstico diferencial es la información que más alivio produce en cons
 | **Prevalencia estimada** | Pensamientos intrusivos aislados en el 70%-90% de madres; TOC perinatal clínico en torno al 2%-9%. | Poco frecuente: alrededor de 1 a 2 casos por cada 1.000 nacimientos. |
 | **Intervención clínica indicada** | Psicoeducación, terapia cognitivo-conductual, regulación emocional y terapia perinatal especializada. | Urgencia psiquiátrica inmediata en servicios hospitalarios especializados. |
 
+{% include post-cta-inline.html heading="¿Te da miedo contar estos pensamientos por temor a ser juzgada?" copy="En psicoterapia perinatal online diferenciamos con rigor clínico (PIR) el TOC posparto sin juzgarte. Primera valoración gratuita por WhatsApp o videollamada." pilar_url="/psicologia-perinatal/" pilar_label="Ver Psicología Perinatal Online" %}
+
 Cuando los pensamientos intrusivos conviven con agotamiento emocional profundo, tristeza persistente o sensación de incapacidad materna, también evaluamos si coexiste un cuadro del estado de ánimo revisando las [diferencias entre baby blues y depresión posparto](/blog/baby-blues-vs-depresion-posparto-diferencias/) para ofrecer un plan terapéutico ajustado a cada síntoma.
 
 ---
@@ -144,7 +146,7 @@ No, en una consulta de psicología perinatal especializada diferenciamos con rig
 
 ---
 
-*No tienes que cargar en silencio con el miedo a tu propia mente ni esperar a que la ansiedad te impida disfrutar de tu bebé. Si necesitas un espacio clínico confidencial, riguroso y libre de juicios donde comprender lo que te ocurre y recuperar la calma, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/#autoevaluacion).*
+*No tienes que cargar en silencio con el miedo a tu propia mente ni esperar a que la ansiedad te impida disfrutar de tu bebé. Si necesitas un espacio clínico confidencial, riguroso y libre de juicios donde comprender lo que te ocurre y recuperar la calma, puedes conocer cómo trabajo en [psicología perinatal online](/psicologia-perinatal/), profundizar en la [ansiedad nocturna posparto y el miedo a quedarse sola con el bebé](/blog/ansiedad-nocturna-posparto-miedo-quedarse-sola-bebe/) o realizar la [autoevaluación orientativa para solicitar tu primera valoración gratuita](/#autoevaluacion).*
 
 ---
 

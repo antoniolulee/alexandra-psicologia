@@ -129,7 +129,7 @@ No existe un número cerrado de sesiones porque el trauma relacional se tejió d
 
 ---
 
-*No necesitas haber vivido una tragedia extrema para merecer un espacio clínico donde aflojar la hiperalerta, la culpa y la exigencia de poder siempre con todo. Si te reconoces en estas señales y buscas un acompañamiento riguroso y cercano —vivas en España o en cualquier país de Europa—, puedes explorar cómo trabajo en [terapia para el trauma y el apego](/trauma-apego/), profundizar en la [terapia EMDR online](/terapia-emdr/) o [ver cómo funciona la primera sesión de valoración](/#como-funciona) para dar el paso a tu ritmo.*
+*No necesitas haber vivido una tragedia extrema para merecer un espacio clínico donde aflojar la hiperalerta, la culpa y la exigencia de poder siempre con todo. Si te reconoces en estas señales y buscas un acompañamiento riguroso y cercano —vivas en España o en cualquier país de Europa—, puedes explorar cómo trabajo en [terapia para el trauma y el apego](/trauma-apego/), profundizar en la [terapia EMDR online](/terapia-emdr/) o en el patrón de [apego evitativo en la pareja](/blog/apego-evitativo-en-la-pareja-causas-como-sanarlo-terapia/) antes de [ver cómo funciona la primera sesión de valoración](/#como-funciona).*
 
 ---
 

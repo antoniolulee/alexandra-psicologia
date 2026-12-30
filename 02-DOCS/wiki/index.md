@@ -26,7 +26,7 @@ Mapa central de conocimiento y gobernanza del proyecto bajo `02-DOCS/wiki/`.
 
 - [Estado SEO y próximos pasos](seo/estado-actual.md)
 - [Índice de auditorías de Search Console](seo/auditorias/index.md)
-- Autoridad externa: [estrategia](seo/offpage/estrategia.md) · [tracker](seo/offpage/tracker.md) · [plantillas](seo/offpage/plantillas.md)
+- Autoridad externa: [estrategia](seo/offpage/estrategia.md) · [tracker](seo/offpage/tracker.md) · [plantillas](seo/offpage/plantillas.md) · [competencia y backlinks (28 dic 2026)](seo/offpage/analisis-competencia-backlinks-2026-12-28.md)
 
 | Documento | Descripción |
 |---|---|

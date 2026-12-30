@@ -134,7 +134,7 @@ Conviene consultar cuando las conversaciones derivan repetidamente en culpa o si
 
 ---
 
-*La infertilidad pone a prueba el vínculo, pero no tenéis que atravesar este desgaste en silencio ni solos. Si buscas un espacio clínico riguroso, cálido e independiente de tu clínica de fertilidad, puedes conocer mi área de [psicología en fertilidad, infertilidad y FIV online](/infertilidad/) o completar la [orientación clínica de 1 minuto para solicitar tu primera valoración gratuita](/?etapa=infertilidad#autoevaluacion).*
+*La infertilidad pone a prueba el vínculo, pero no tenéis que atravesar este desgaste en silencio ni solos. Si buscas un espacio clínico riguroso, cálido e independiente de tu clínica de fertilidad, puedes conocer mi área de [psicología en fertilidad, infertilidad y FIV online](/infertilidad/), explorar qué ocurre cuando llega una [infertilidad secundaria con culpa o distancia hacia otros embarazos](/blog/infertilidad-secundaria-envidia-embarazos-culpa/) o completar la [orientación clínica de 1 minuto para solicitar tu primera valoración gratuita](/?etapa=infertilidad#autoevaluacion).*
 
 ---
 

@@ -9,11 +9,11 @@ seo_keywords:
   - "tratamiento de fertilidad en españa desde suiza"
   - "psicóloga fertilidad suiza español"
 date: 2026-12-22
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/fiv-ovodonacion-espana-viviendo-en-suiza/
 categories: [Salud Perinatal]
 tags: [infertilidad, reproduccion-asistida, ovodonacion, extranjero, suiza]
-cta_cluster: infertilidad
+cta_cluster: suiza
 about:
   - "Reproducción asistida transfronteriza entre Suiza y España"
   - "Ovodonación y duelo genético"

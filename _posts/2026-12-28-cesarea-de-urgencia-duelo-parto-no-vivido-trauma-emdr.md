@@ -131,7 +131,7 @@ No existe un calendario cerrado. Muchas mujeres notan alivio durante los primero
 
 ---
 
-*No tienes que elegir entre agradecer la salud de tu bebé y cuidar la herida de tu parto. Si necesitas un espacio seguro para elaborar tu cesárea de urgencia, puedes conocer mi trabajo en [terapia EMDR online](/terapia-emdr/) y [psicología perinatal online](/psicologia-perinatal/).*
+*No tienes que elegir entre agradecer la salud de tu bebé y cuidar la herida de tu parto. Si necesitas un espacio seguro para elaborar tu cesárea de urgencia, puedes conocer mi trabajo en [terapia EMDR online](/terapia-emdr/), [psicología perinatal online](/psicologia-perinatal/) y [acompañamiento en procesos de duelo](/duelo/).*
 
 ---
 

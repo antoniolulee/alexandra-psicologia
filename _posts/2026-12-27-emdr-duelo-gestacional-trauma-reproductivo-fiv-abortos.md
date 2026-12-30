@@ -149,7 +149,7 @@ Sí, tras una primera evaluación individualizada. Muchas personas buscan este t
 
 ---
 
-*No tienes que acostumbrarte a vivir cada recuerdo o revisión médica con el corazón en un puño. Si buscas un espacio independiente de tu clínica, puedes conocer cómo trabajo en [terapia EMDR online](/terapia-emdr/) o en [duelo gestacional y perinatal](/duelo-gestacional/).*
+*No tienes que acostumbrarte a vivir cada recuerdo o revisión médica con el corazón en un puño. Si buscas un espacio independiente de tu clínica, puedes conocer cómo trabajo en [terapia EMDR online](/terapia-emdr/), en [duelo gestacional y perinatal](/duelo-gestacional/) o en [terapia de duelo online](/duelo/).*
 
 ---
 

@@ -10,11 +10,11 @@ seo_keywords:
   - "depresion posparto suiza espanol"
   - "maternidad en suiza sin familia"
 date: 2026-12-22
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 permalink: /blog/baja-maternal-14-semanas-suiza-culpa-posparto/
 categories: [Españolas en el Extranjero]
 tags: [extranjero, psicologia-perinatal, posparto, duelo-migratorio, suiza]
-cta_cluster: extranjero
+cta_cluster: suiza
 about:
   - "Baja maternal de 14 semanas en Suiza"
   - "Culpa posparto y separación temprana en Kita"

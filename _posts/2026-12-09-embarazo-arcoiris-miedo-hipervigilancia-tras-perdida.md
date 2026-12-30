@@ -12,7 +12,7 @@ seo_keywords:
   - "terapia duelo gestacional online"
   - "terapia emdr embarazo tras perdida"
 date: 2026-12-09
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 permalink: /blog/embarazo-arcoiris-miedo-hipervigilancia-tras-perdida/
 categories: [Salud Perinatal]
 tags: [duelo-gestacional, psicologia-perinatal, embarazo-arcoiris, terapia-emdr]
@@ -35,7 +35,7 @@ faq:
 
 Miras el test de embarazo positivo y, en lugar de la euforia que imaginabas hace años, sientes un golpe seco en el pecho. Antes incluso de contárselo a nadie, tu mente ya calcula semanas, busca síntomas físicos y se prepara para lo peor. Cada visita al baño se convierte en un pequeño examen silencioso y cada ecografía despierta un pánico difícil de explicar a quienes no han pasado por una pérdida.
 
-Como **Psicóloga Especialista en Psicología Clínica (vía PIR, Colegiada CV-13539)**, acompaño en consulta online a muchas mujeres que transitan un embarazo arcoíris entre el deseo profundo de que todo salga bien y el terror de volver a romperse. Contar con apoyo especializado en [psicología perinatal online](/psicologia-perinatal/) y [terapia de duelo gestacional y perinatal](/duelo-gestacional/) permite comprender estas reacciones sin culpa y devolver margen de calma a tu sistema nervioso.
+Como **Psicóloga Especialista en Psicología Clínica (vía PIR, Colegiada CV-13539)**, acompaño en consulta online a muchas mujeres que transitan un embarazo arcoíris entre el deseo profundo de que todo salga bien y el terror de volver a romperse. Contar con apoyo especializado en [psicología perinatal online](/psicologia-perinatal/), [terapia de duelo gestacional y perinatal](/duelo-gestacional/) y [acompañamiento en procesos de duelo](/duelo/) permite comprender estas reacciones sin culpa y devolver margen de calma a tu sistema nervioso.
 
 > **Puntos clave del artículo (Resumen Clínico):**
 > - **Respuesta de protección, no falta de amor:** La hipervigilancia y la contención emocional en un embarazo arcoíris son mecanismos adaptativos de un cerebro que intenta anticipar una amenaza ya vivida.
@@ -81,6 +81,8 @@ Distinguir entre la preocupación habitual de cualquier embarazo, la **hipervigi
 | **Reacción ante ecografías** | Nerviosismo manejable mezclado con ilusión y alivio duradero tras la cita. | Pánico anticipatorio intenso; el alivio tras ver el latido dura apenas horas o días. | *Flashbacks*, disociación, llanto incontrolable o bloqueo físico al entrar en consulta. |
 | **Impacto en descanso y rutina** | Sueño y funcionamiento diario conservados en líneas generales. | Agotamiento mental y tensión corporal, pero mantienes tu rutina con esfuerzo. | Insomnio severo, pesadillas intrusivas o deterioro claro del funcionamiento cotidiano. |
 | **Abordaje clínico sugerido** | Psicoeducación perinatal y red de apoyo cercana. | Psicoterapia perinatal enfocada en regulación, duelo y desculpabilización. | Evaluación clínica PIR y reprocesamiento focalizado de trauma (p. ej., EMDR adaptado). |
+
+{% include post-cta-inline.html heading="¿Vives tu embarazo arcoíris en alerta constante?" copy="Acompañamiento clínico especializado en duelo gestacional, embarazo tras pérdida y EMDR online. Solicita tu primera valoración gratuita." pilar_url="/duelo-gestacional/" pilar_label="Ver Terapia de Duelo Gestacional" %}
 
 ---
 

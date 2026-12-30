@@ -130,7 +130,7 @@ No. Esta consulta privada online se realiza desde España, no factura al seguro 
 
 ---
 
-*Echar de menos el sol, la espontaneidad o el idioma propio no es un fracaso migratorio: es una respuesta humana al desarraigo. Si quieres un espacio seguro y en español para cuidarte este invierno o elaborar tu duelo migratorio, puedes consultar la disponibilidad según tu ubicación en [psicóloga española online en Berlín y Alemania](/psicologa-espanola-berlin/).*
+*Echar de menos el sol, la espontaneidad o el idioma propio no es un fracaso migratorio: es una respuesta humana al desarraigo. Si quieres un espacio seguro y en español para cuidarte este invierno o elaborar tu [acompañamiento psicológico en el duelo](/duelo/), puedes consultar la disponibilidad en [psicóloga española online en Berlín y Alemania](/psicologa-espanola-berlin/) o leer cómo sostener una [ruptura de pareja viviendo en el extranjero](/blog/ruptura-pareja-viviendo-en-el-extranjero/).*
 
 ---
 

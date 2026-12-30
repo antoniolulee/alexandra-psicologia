@@ -130,7 +130,7 @@ La terapia online es un proceso ambulatorio y no atiende crisis agudas ni riesgo
 
 ---
 
-*Echar de menos y sentirte cansada de una ciudad intensa no significa que hayas fracasado en tu proyecto migratorio. Si te apetece valorar un acompañamiento en tu idioma, puedes visitar la guía de [psicóloga española online en Londres y Reino Unido](/psicologa-espanola-londres/) y consultar la disponibilidad según tu ubicación.*
+*Echar de menos y sentirte cansada de una ciudad intensa no significa que hayas fracasado en tu proyecto migratorio. Si te apetece valorar un acompañamiento en tu idioma, puedes visitar la guía de [psicóloga española online en Londres y Reino Unido](/psicologa-espanola-londres/), conocer el área de [terapia de duelo online](/duelo/) o revisar qué ocurre cuando además se atraviesa una [ruptura de pareja viviendo en el extranjero](/blog/ruptura-pareja-viviendo-en-el-extranjero/).*
 
 ---
 
